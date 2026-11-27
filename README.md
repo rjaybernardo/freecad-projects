@@ -1,22 +1,28 @@
 # FreeCAD bedroom projects — start here
 
-## Current wardrobe and makeup cabinet v15 · 2090 × 2390 mm opening
+## Current wardrobe and makeup cabinet v16 · 2090 × 2390 mm opening
 
-| Exterior | Hanging bays | LED placement detail |
-| --- | --- | --- |
-| ![Cabinet v15 exterior](Bedroom%20Cabinet/screenshots/cabinet_v15_perspective.png) | ![Cabinet v15 interior](Bedroom%20Cabinet/screenshots/cabinet_v15_interior.png) | ![LED profiles at the vanity and both wardrobes](Bedroom%20Cabinet/screenshots/cabinet_v15_led_detail.png) |
+| Exterior | Hanging bays |
+| --- | --- |
+| ![Cabinet v16 exterior](Bedroom%20Cabinet/screenshots/cabinet_v16_perspective.png) | ![Cabinet v16 interior](Bedroom%20Cabinet/screenshots/cabinet_v16_interior.png) |
 
-Cabinet v15 retains the **2080 × 2380 mm** carcass for the finished opening, with **10 mm nominal allowance at the right wall and ceiling**. It includes two clothes rails and **five LED profile positions**. The existing recessed vanity strip stays under the TV ledge. V15 adds two **420 mm** vertical mirror-side profiles and one **900 mm** vertical profile inside each wardrobe, on the pull-side panel near the front.
+| Closed rectangular plinths | LED placement |
+| --- | --- |
+| ![Three cabinet plinths with end crosspieces](Bedroom%20Cabinet/screenshots/cabinet_v16_plinth_detail.png) | ![LED profiles at the vanity and both wardrobes](Bedroom%20Cabinet/screenshots/cabinet_v16_led_detail.png) |
+
+Cabinet v16 retains the **2080 × 2380 mm** carcass for the finished opening, with **10 mm nominal allowance at the right wall and ceiling**. It includes two clothes rails and **five LED profile positions**. The existing recessed vanity strip stays under the TV ledge. Two of the vertical lights are **420 mm** mirror-side profiles. Each wardrobe has one **900 mm** vertical profile on its pull-side panel near the front.
+
+The left wardrobe, right wardrobe and drawer tower each have a **closed rectangular plinth**, 80 mm high and 340.4 mm deep, with the front set back 50 mm. The six **301.2 × 80 × 19.6 mm** end pieces fit between the existing rails. Assemble each frame square, level it on the floor, and secure it to the supported cabinet. The three frames keep the makeup knee space clear.
 
 The TV sits on its **factory feet on the ledge**. The model uses the measured **48 in (1219.2 mm) width** and **29.5 in (749.3 mm) assembled height**, leaving **30.7 mm** above it in the **780 mm** niche. The foot span and depth are provisional. Verify the actual stand footprint, TV weight, shelf support and manufacturer's ventilation clearance before installation. The plywood backs are retained and the tall cabinet needs its own anti-tip fixing into verified framing or backing.
 
 The **TV_Ledge** cut-list row calls for a **762 × 10.5 mm stopped groove, 6 mm deep**, on the underside. Start **19 mm from the left finished end**, with the groove centreline **55 mm behind the finished front edge**. The panel stays **1300 × 450.4 × 19.6 mm** before routing. Trial-fit the actual casing and select the wire exit on site.
 
-[FreeCAD model](Bedroom%20Cabinet/models/cabinet/Bedroom_Cabinet_Modern_v15.FCStd) · [Panel cut list](Bedroom%20Cabinet/schedules/cabinet/cut_list_v15.csv) · [Hardware schedule](Bedroom%20Cabinet/schedules/cabinet/hardware_cabinet_v15.csv) · [Concealed-hinge layout](Bedroom%20Cabinet/workshop/cabinet/Hinges_v12.md)
+[FreeCAD model](Bedroom%20Cabinet/models/cabinet/Bedroom_Cabinet_Modern_v16.FCStd) · [Panel cut list](Bedroom%20Cabinet/schedules/cabinet/cut_list_v16.csv) · [Hardware schedule](Bedroom%20Cabinet/schedules/cabinet/hardware_cabinet_v16.csv) · [Concealed-hinge layout](Bedroom%20Cabinet/workshop/cabinet/Hinges_v12.md)
 
-The four new profiles surface-mount to existing panels. Their locations are marked in the panel cut list. The trial panel layout remains **8 sheets of 2440 × 1220 mm**. Verify grain direction and edge-band deductions before buying or cutting. See the [v15 LED layout and wiring notes](Bedroom%20Cabinet/LIGHTING_AND_WIRING.md#cabinet-v15-led-placement).
+The four vertical profiles surface-mount to existing panels. Their locations are marked in the panel cut list. The trial layout fit all **101 plywood parts on 8 sheets of 2440 × 1220 mm stock**, using 5 mm trim per edge, 4 mm kerf and part rotation. Verify grain direction and edge-band deductions before buying or cutting. See the [v15 LED layout and wiring notes](Bedroom%20Cabinet/LIGHTING_AND_WIRING.md#cabinet-v15-led-placement).
 
-The panel schedule uses an **18 mm plywood core** with **0.8 mm laminate per face**. Measure actual stock and edge band before preparing saw blanks. The older wardrobe nesting, module worksheets and drawings are historical references. V12 still needs its own final sheet nesting and fabrication drawings.
+The panel schedule uses an **18 mm plywood core** with **0.8 mm laminate per face**. Measure actual stock and edge band before preparing saw blanks. The older wardrobe nesting, module worksheets and drawings are historical references. V16 still needs its own final sheet nesting and fabrication drawings.
 
 **Build one complete module, then move to the next.**
 

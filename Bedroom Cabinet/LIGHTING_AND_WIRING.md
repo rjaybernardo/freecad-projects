@@ -2,9 +2,11 @@
 
 ## Cabinet v15 LED placement
 
+The lighting positions carry forward to cabinet v16.
+
 | Position | Profile length | Mounting |
 | --- | ---: | --- |
-| Above the makeup mirror | 760 mm | Recessed under the TV ledge. See the TV_Ledge row in the v15 cut list. |
+| Above the makeup mirror | 760 mm | Recessed under the TV ledge. See the TV_Ledge row in the v16 cut list. |
 | Left and right sides of the mirror | 420 mm each | Surface mount to the facing vertical panels, from 815 to 1235 mm above the floor. Profile centreline is 360 mm behind the cabinet front plane. |
 | Inside each wardrobe | 900 mm each | Surface mount to the pull-side panel, from 710 to 1610 mm above the floor. Profile centreline is 56 mm behind the cabinet front plane. |
 
@@ -12,7 +14,7 @@ The four vertical casings use a provisional **10 × 6 mm** envelope. The wardrob
 
 For the low-voltage leads, plan an exit at the top of each vertical profile and a route along the panel faces to an accessible, ventilated driver position. Check the route with actual doors, shelves and end caps installed before drilling or choosing cable lengths. Final cable passages, supply and driver locations depend on the hardware and outlet position.
 
-[Current cabinet model](models/cabinet/Bedroom_Cabinet_Modern_v15.FCStd) · [Panel cut list](schedules/cabinet/cut_list_v15.csv) · [Hardware schedule](schedules/cabinet/hardware_cabinet_v15.csv)
+[Current cabinet model](models/cabinet/Bedroom_Cabinet_Modern_v16.FCStd) · [Panel cut list](schedules/cabinet/cut_list_v16.csv) · [Hardware schedule](schedules/cabinet/hardware_cabinet_v16.csv)
 
 The cabinet v9 surface-mount layout below is historical.
 
