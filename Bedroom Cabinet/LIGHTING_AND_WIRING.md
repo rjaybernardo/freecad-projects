@@ -1,6 +1,6 @@
 # Cabinet LED lighting — bed v8 / TV and makeup cabinet v9
 
-**Cabinet v12:** The current cabinet uses a recessed vanity casing. See the [v12 groove dimensions, model and cut list](README.md#current-wardrobe-and-makeup-cabinet-v12--2090--2390-mm-opening). The cabinet v9 surface-mount layout below is historical.
+**Cabinet v13:** The current cabinet uses a recessed vanity casing. See the [v13 groove dimensions, model and cut list](README.md#current-wardrobe-and-makeup-cabinet-v13--2090--2390-mm-opening). The cabinet v9 surface-mount layout below is historical.
 
 **Build one complete module, then move to the next.**
 

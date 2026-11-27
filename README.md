@@ -1,16 +1,18 @@
 # FreeCAD bedroom projects — start here
 
-## Current wardrobe and makeup cabinet v12 · 2090 × 2390 mm opening
+## Current wardrobe and makeup cabinet v13 · 2090 × 2390 mm opening
 
 | Exterior | Hanging bays | LED casing under TV ledge |
 | --- | --- | --- |
-| ![Cabinet v12 exterior](Bedroom%20Cabinet/screenshots/cabinet_v12_perspective.png) | ![Cabinet v12 interior](Bedroom%20Cabinet/screenshots/cabinet_v12_interior.png) | ![LED casing viewed from the underside of the TV ledge](Bedroom%20Cabinet/screenshots/cabinet_v12_led_detail.png) |
+| ![Cabinet v13 exterior](Bedroom%20Cabinet/screenshots/cabinet_v13_perspective.png) | ![Cabinet v13 interior](Bedroom%20Cabinet/screenshots/cabinet_v13_interior.png) | ![LED casing viewed from the underside of the TV ledge](Bedroom%20Cabinet/screenshots/cabinet_v13_led_detail.png) |
 
-Cabinet v12 retains the **2080 × 2380 mm** carcass for the finished opening, with **10 mm nominal allowance at the right wall and ceiling**. It includes the two clothes rails and adds a generic **760 × 10 × 6 mm** recessed aluminium LED casing above the makeup mirror.
+Cabinet v13 retains the **2080 × 2380 mm** carcass for the finished opening, with **10 mm nominal allowance at the right wall and ceiling**. It includes the two clothes rails and adds a generic **760 × 10 × 6 mm** recessed aluminium LED casing above the makeup mirror.
+
+The TV sits on its **factory feet on the ledge**. The model uses the reported **48 × 28 in** dimensions as a conservative screen envelope and shows provisional feet. Verify the actual assembled height, foot span and front-to-back footprint, TV weight and shelf support before installation. The plywood backs are retained and the tall cabinet still needs its own anti-tip fixing into verified framing or backing.
 
 The **TV_Ledge** cut-list row calls for a **762 × 10.5 mm stopped groove, 6 mm deep**, on the underside. Start **19 mm from the left finished end**, with the groove centreline **55 mm behind the finished front edge**. The panel stays **1300 × 450.4 × 19.6 mm** before routing. Trial-fit the actual casing and select the wire exit on site.
 
-[FreeCAD model](Bedroom%20Cabinet/models/cabinet/Bedroom_Cabinet_Modern_v12.FCStd) · [Panel cut list](Bedroom%20Cabinet/schedules/cabinet/cut_list_v12.csv) · [Hardware schedule](Bedroom%20Cabinet/schedules/cabinet/hardware_cabinet_v12.csv) · [Concealed-hinge layout](Bedroom%20Cabinet/workshop/cabinet/Hinges_v12.md)
+[FreeCAD model](Bedroom%20Cabinet/models/cabinet/Bedroom_Cabinet_Modern_v13.FCStd) · [Panel cut list](Bedroom%20Cabinet/schedules/cabinet/cut_list_v13.csv) · [Hardware schedule](Bedroom%20Cabinet/schedules/cabinet/hardware_cabinet_v13.csv) · [Concealed-hinge layout](Bedroom%20Cabinet/workshop/cabinet/Hinges_v12.md)
 
 The panel schedule uses an **18 mm plywood core** with **0.8 mm laminate per face**. Measure actual stock and edge band before preparing saw blanks. The older wardrobe nesting, module worksheets and drawings are historical references. V12 still needs its own final sheet nesting and fabrication drawings.
 
