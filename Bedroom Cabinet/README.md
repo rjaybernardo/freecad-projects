@@ -1,5 +1,17 @@
 # Bedroom projects — start here
 
+## Current wardrobe and makeup cabinet v10 · 2090 mm wall
+
+| Exterior | Hanging bays |
+| --- | --- |
+| ![2090 mm wardrobe and makeup cabinet exterior](screenshots/cabinet_v10_perspective.png) | ![2090 mm wardrobe interior with clothes rails on both sides](screenshots/cabinet_v10_interior.png) |
+
+The cabinet is **2080 mm wide** with a **10 mm nominal right-hand scribe allowance** for the **2090 mm finished wall**. Two **390 mm outside-width** wardrobes flank the **1300 mm TV and makeup section**. Each has **350.8 mm clear width** between the side panels, and both rails are centred at **1650 mm above the floor**. The right tower has one shelf above the rail and two below, with **938.3 mm** from the underside of the rail to the highest lower shelf.
+
+[FreeCAD model](Bedroom_Cabinet_Modern_v10.FCStd) · [Revised panel schedule](cut_list_v10.csv) · [Hardware schedule](hardware_cabinet_v10.csv)
+
+The revised panel schedule records modeled sizes using an **18 mm plywood core** and **0.8 mm laminate per face**, for **19.6 mm finished thickness**. Measure the stock and edge banding before preparing saw blanks. The older wardrobe nesting, module worksheets and drawings below are historical references. The 2090 mm revision still needs its own sheet nesting and fabrication drawings.
+
 **Build one complete module, then move to the next.**
 
 [Bed — module-by-module assembly PDF](workshop/bed/Module_by_Module.pdf) · [Cabinet — module-by-module assembly PDF](workshop/cabinet/Module_by_Module.pdf)
@@ -24,7 +36,7 @@ Sheet nesting remains a separate cutting-batch plan: gather labelled parts from 
 
 **Updated 2026-11-17 — bed v9: wheels mount directly under the drawer bottoms.** All 24 plywood wheel pads are removed. The six drawer bottoms are 19.6 mm lower, with taller sides/backs; fronts and travel stay in place. Wheel diameter is 25.4 mm; the assumed 35 mm overall mounting height and actual fixings still need checking.
 
-| Current bed v9 — full design | TV / makeup / wardrobe v9 — current design |
+| Current bed v9 — full design | TV / makeup / wardrobe v9 — history |
 | --- | --- |
 | ![Bed v9 full design](screenshots/bedframe_v9_perspective.png) | ![Cabinet v9 full design](screenshots/cabinet_v9_perspective.png) |
 
