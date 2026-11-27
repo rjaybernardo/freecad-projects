@@ -1,6 +1,20 @@
 # Cabinet LED lighting — bed v8 / TV and makeup cabinet v9
 
-**Cabinet v14:** The current cabinet uses a recessed vanity casing. See the [v14 groove dimensions, model and cut list](README.md#current-wardrobe-and-makeup-cabinet-v14--2090--2390-mm-opening). The cabinet v9 surface-mount layout below is historical.
+## Cabinet v15 LED placement
+
+| Position | Profile length | Mounting |
+| --- | ---: | --- |
+| Above the makeup mirror | 760 mm | Recessed under the TV ledge. See the TV_Ledge row in the v15 cut list. |
+| Left and right sides of the mirror | 420 mm each | Surface mount to the facing vertical panels, from 815 to 1235 mm above the floor. Profile centreline is 360 mm behind the cabinet front plane. |
+| Inside each wardrobe | 900 mm each | Surface mount to the pull-side panel, from 710 to 1610 mm above the floor. Profile centreline is 56 mm behind the cabinet front plane. |
+
+The four vertical casings use a provisional **10 × 6 mm** envelope. The wardrobe profiles sit on the side opposite the hinges, above the shelves or drawer stack. The physical hinge, rail sockets and door sensors still need dry-fitting. The hardware schedule includes two provisional door sensors.
+
+For the low-voltage leads, plan an exit at the top of each vertical profile and a route along the panel faces to an accessible, ventilated driver position. Check the route with actual doors, shelves and end caps installed before drilling or choosing cable lengths. Final cable passages, supply and driver locations depend on the hardware and outlet position.
+
+[Current cabinet model](models/cabinet/Bedroom_Cabinet_Modern_v15.FCStd) · [Panel cut list](schedules/cabinet/cut_list_v15.csv) · [Hardware schedule](schedules/cabinet/hardware_cabinet_v15.csv)
+
+The cabinet v9 surface-mount layout below is historical.
 
 **Build one complete module, then move to the next.**
 
