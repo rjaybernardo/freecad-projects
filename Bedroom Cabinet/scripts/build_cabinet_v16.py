@@ -443,7 +443,10 @@ with open(hardware_path, "w", newline="") as f:
         ("Plinth frame and carcass fixing set", 3,
          "One per closed plinth; fasten four corners and secure the level frame to the carcass; choose fasteners after dry-fit"),
         ("Clothes rail with end sockets", 2, "350.8 mm clear span each; cut rail to suit actual socket dimensions"),
-        ("Side-mount drawer runner pair 400 mm", 6, "two wardrobe internal drawers, makeup drawer and three-drawer tower"),
+        ("Side-mount drawer runner pair, makeup drawer and drawer tower", 4,
+         "400 mm nominal candidate; verify actual installation drawing and side clearance"),
+        ("Side-mount drawer runner pair, internal wardrobe drawers", 2,
+         "HOLD: 381.2 mm modeled depth from drawer body front to inside back. Nominal 400 mm runners exceed that depth by 18.8 mm from that datum. Confirm mounting setback and choose actual runner before cutting drawer parts."),
         ("Half-overlay soft-close concealed hinge", 12, "two tall doors x4; side top-box doors x2"),
         ("Full-overlay soft-close concealed hinge", 4, "centre top-box doors x2"),
         ("Plywood channel joining/fixing set", 1, "L/C members are included in cut list; confirm actual joinery details before fabrication")])

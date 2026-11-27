@@ -20,9 +20,13 @@ The **TV_Ledge** cut-list row calls for a **762 × 10.5 mm stopped groove, 6 mm 
 
 [FreeCAD model](models/cabinet/Bedroom_Cabinet_Modern_v16.FCStd) · [Panel cut list](schedules/cabinet/cut_list_v16.csv) · [Hardware schedule](schedules/cabinet/hardware_cabinet_v16.csv) · [Concealed-hinge layout](workshop/cabinet/Hinges_v12.md)
 
-The four vertical profiles surface-mount to existing panels. Their locations are marked in the panel cut list. The trial layout fit all **101 plywood parts on 8 sheets of 2440 × 1220 mm stock**, using 5 mm trim per edge, 4 mm kerf and part rotation. Verify grain direction and edge-band deductions before buying or cutting. See the [v15 LED layout and wiring notes](LIGHTING_AND_WIRING.md#cabinet-v15-led-placement).
+[Print the v16 cut list by plywood sheet](workshop/cabinet/v16_per_sheet/README.md) · [Complete Letter-size PDF](workshop/cabinet/v16_per_sheet/Cabinet_v16_Cut_List_Per_Plywood_Sheet.pdf)
 
-The panel schedule uses an **18 mm plywood core** with **0.8 mm laminate per face**. Measure actual stock and edge band before preparing saw blanks. The older wardrobe nesting, module worksheets and drawings are historical references. V16 still needs its own final sheet nesting and fabrication drawings.
+The four vertical profiles surface-mount to existing panels. Their locations are marked in the panel cut list. The trial layout fit all **101 plywood parts on 8 sheets of 2440 × 1220 mm stock**, with **L aligned to the stock length**, 5 mm trim per edge and 4 mm kerf. Confirm the grain on visible parts and the assumed 1 mm edge band. Allow **one matching spare sheet** for recuts, for **9 sheets to buy** if starting from scratch. See the [v15 LED layout and wiring notes](LIGHTING_AND_WIRING.md#cabinet-v15-led-placement).
+
+[v16 fabrication and installation checks](workshop/cabinet/V16_Fabrication_Checks.md) covers the two wardrobe runner holds, TV shelf support and ventilation, concealed hinges, LEDs, gypsum anchoring, and upright installation.
+
+The panel schedule uses an **18 mm plywood core** with **0.8 mm laminate per face**. Measure actual stock and edge band before preparing saw blanks. The older wardrobe nesting, module worksheets and drawings are historical references. The v16 print packet includes sheet nesting and saw steps. Hardware-specific fabrication details still require dry-fit.
 
 **Build one complete module, then move to the next.**
 
