@@ -1,16 +1,16 @@
 # Bedroom projects — start here
 
-## Current wardrobe and makeup cabinet v10 · 2090 mm wall
+## Current wardrobe and makeup cabinet v11 · 2090 × 2390 mm opening
 
 | Exterior | Hanging bays |
 | --- | --- |
-| ![2090 mm wardrobe and makeup cabinet exterior](screenshots/cabinet_v10_perspective.png) | ![2090 mm wardrobe interior with clothes rails on both sides](screenshots/cabinet_v10_interior.png) |
+| ![2090 mm wardrobe and makeup cabinet exterior](screenshots/cabinet_v11_perspective.png) | ![2090 mm wardrobe interior with clothes rails on both sides](screenshots/cabinet_v11_interior.png) |
 
-The cabinet is **2080 mm wide** with a **10 mm nominal right-hand scribe allowance** for the **2090 mm finished wall**. Two **390 mm outside-width** wardrobes flank the **1300 mm TV and makeup section**. Each has **350.8 mm clear width** between the side panels, and both rails are centred at **1650 mm above the floor**. The right tower has one shelf above the rail and two below, with **938.3 mm** from the underside of the rail to the highest lower shelf.
+The finished opening is **2090 mm wide × 2390 mm high**. The cabinet carcass is **2080 mm wide × 2380 mm high**, with **10 mm nominal allowance at the right wall and 10 mm at the ceiling**. Fit both scribes on site. Two **390 mm outside-width** wardrobes flank the **1300 mm TV and makeup section**. Each has **350.8 mm clear width** between the side panels, and both rails are centred at **1650 mm above the floor**. The right tower has one shelf above the rail and two below, with **938.3 mm** from the underside of the rail to the highest lower shelf.
 
-[FreeCAD model](Bedroom_Cabinet_Modern_v10.FCStd) · [Revised panel schedule](cut_list_v10.csv) · [Hardware schedule](hardware_cabinet_v10.csv)
+[FreeCAD model](Bedroom_Cabinet_Modern_v11.FCStd) · [Revised panel schedule](cut_list_v11.csv) · [Hardware schedule](hardware_cabinet_v11.csv)
 
-The revised panel schedule records modeled sizes using an **18 mm plywood core** and **0.8 mm laminate per face**, for **19.6 mm finished thickness**. Measure the stock and edge banding before preparing saw blanks. The older wardrobe nesting, module worksheets and drawings below are historical references. The 2090 mm revision still needs its own sheet nesting and fabrication drawings.
+The revised panel schedule records modeled sizes using an **18 mm plywood core** and **0.8 mm laminate per face**, for **19.6 mm finished thickness**. Measure the stock and edge banding before preparing saw blanks. The older wardrobe nesting, module worksheets and drawings below are historical references. Cabinet v11 still needs its own sheet nesting and fabrication drawings.
 
 **Build one complete module, then move to the next.**
 
