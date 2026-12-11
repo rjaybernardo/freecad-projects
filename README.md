@@ -1,6 +1,20 @@
 # FreeCAD bedroom projects — start here
 
-## Current wardrobe and makeup cabinet v16 · 2090 × 2390 mm opening
+## Current wardrobe and makeup cabinet v17
+
+| Full cabinet | Makeup drawers open |
+| --- | --- |
+| ![Cabinet v17 exterior](Bedroom%20Cabinet/screenshots/cabinet_v17/Cabinet_v17_Exterior.png) | ![Cabinet v17 drawer grip detail](Bedroom%20Cabinet/screenshots/cabinet_v17/Cabinet_v17_Drawer_Detail.png) |
+
+| Wardrobe interior | Full-width bevel and strip section |
+| --- | --- |
+| ![Cabinet v17 interior](Bedroom%20Cabinet/screenshots/cabinet_v17/Cabinet_v17_Interior.png) | ![Cabinet v17 grip machining drawing](Bedroom%20Cabinet/screenshots/cabinet_v17/Cabinet_v17_Grip_Section.png) |
+
+The four makeup fronts have a **full-width 45° top bevel**. Each backing strip spans the inside of its drawer and uses the same laminated plywood, machined to 6 mm. Match the edge band on all four front edges and both long strip edges. The v17 cutting packet nests **97 pieces on 8 sheets**.
+
+[FreeCAD model](Bedroom%20Cabinet/models/cabinet/Bedroom_Cabinet_Modern_v17.FCStd) · [Printable cut list](Bedroom%20Cabinet/workshop/cabinet/v17_per_sheet/Cabinet_v17_Cut_List_Per_Plywood_Sheet.pdf) · [Sheet index and hardware quantities](Bedroom%20Cabinet/workshop/cabinet/v17_per_sheet/README.md) · [Hardware CSV](Bedroom%20Cabinet/schedules/cabinet/hardware_cabinet_v17.csv) · [Grip drawing](Bedroom%20Cabinet/workshop/cabinet/v17_per_sheet/Drawer_Grip_Section.pdf)
+
+## Previous wardrobe and makeup cabinet v16 · 2090 × 2390 mm opening
 
 | Exterior | Hanging bays |
 | --- | --- |

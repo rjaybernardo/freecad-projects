@@ -1,0 +1,80 @@
+"""Capture v17 exterior, drawer detail, and interior from a disposable copy."""
+from pathlib import Path
+import shutil
+import tempfile
+
+import FreeCAD as App
+import FreeCADGui as Gui
+from pivy import coin
+
+PROJECT = Path('/home/rjaybernardo/Documents/FreeCAD/Bedroom Cabinet')
+OUTPUT = PROJECT / 'screenshots' / 'cabinet_v17'
+MODEL = PROJECT / 'models/cabinet/Bedroom_Cabinet_Modern_v17.FCStd'
+
+
+def capture(doc, filename, eye, width=1600, height=1200):
+    view = Gui.activeDocument().activeView()
+    view.setCameraType('Orthographic')
+    direction = App.Vector(*eye)
+    direction.normalize()
+    right = App.Vector(0, 0, 1).cross(direction)
+    right.normalize()
+    up = direction.cross(right)
+    bounds = App.BoundBox()
+    for obj in doc.Objects:
+        if obj.isDerivedFrom('Part::Feature') and obj.ViewObject.Visibility:
+            bounds.add(obj.Shape.BoundBox)
+    corners = [App.Vector(x, y, z) for x in (bounds.XMin, bounds.XMax)
+               for y in (bounds.YMin, bounds.YMax) for z in (bounds.ZMin, bounds.ZMax)]
+    projected_w = max(v.dot(right) for v in corners) - min(v.dot(right) for v in corners)
+    projected_h = max(v.dot(up) for v in corners) - min(v.dot(up) for v in corners)
+    distance = bounds.DiagonalLength * 3
+    position = bounds.Center + direction * distance
+    camera = view.getCameraNode()
+    camera.orientation.setValue(coin.SbRotation(*App.Rotation(right, up, direction, 'ZXY').Q))
+    camera.position.setValue(*position)
+    camera.focalDistance.setValue(distance)
+    camera.nearDistance.setValue(1)
+    camera.farDistance.setValue(distance * 3)
+    camera.height.setValue(max(projected_h, projected_w * height / width) * 1.10)
+    Gui.updateGui()
+    view.saveImage(str(OUTPUT / filename), width, height, 'White')
+
+
+def main():
+    OUTPUT.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as folder:
+        disposable = Path(folder) / MODEL.name
+        shutil.copy2(MODEL, disposable)
+        doc = App.openDocument(str(disposable))
+        try:
+            Gui.getMainWindow().resize(1400, 960)
+            doc.recompute()
+            objects = [o for o in doc.Objects if o.isDerivedFrom('Part::Feature')]
+            room = set(doc.Reference_Room.OutListRecursive)
+            g = doc.Drawer_Tower
+            tower_parts = set(g.OutListRecursive)
+            centre_parts = set(doc.Centre_TV_Makeup.Group)
+            for obj in objects:
+                obj.ViewObject.Visibility = obj not in room
+                obj.ViewObject.DisplayMode = 'Flat Lines'
+                obj.ViewObject.LineColor = (0.30, 0.28, 0.25)
+            capture(doc, 'Cabinet_v17_Exterior.png', (.57, -1, .32))
+            for obj in objects:
+                if obj.Name.startswith('Door'):
+                    obj.ViewObject.Visibility = False
+            capture(doc, 'Cabinet_v17_Interior.png', (.30, -1, .29))
+            strokes = {"Table_Drawer": 190, "Drawer_1": 150, "Drawer_2": 0, "Drawer_3": 285}
+            for obj in objects:
+                moving = next((prefix for prefix in strokes if obj.Name.startswith(prefix + '_')), None)
+                is_drawer = moving and (obj in tower_parts or obj in centre_parts)
+                obj.ViewObject.Visibility = obj in tower_parts or obj.Name == 'Table_Top' or bool(is_drawer)
+                if is_drawer:
+                    obj.Placement.Base += App.Vector(0, -strokes[moving], 0)
+            doc.recompute()
+            capture(doc, 'Cabinet_v17_Drawer_Detail.png', (.60, -1, .58))
+        finally:
+            App.closeDocument(doc.Name)
+
+
+main()

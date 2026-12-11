@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="11in" height="8.5in" viewBox="0 0 880 680">
+  <rect width="880" height="680" fill="#fff"/>
+  <g font-family="sans-serif" fill="#292924">
+    <text x="38" y="54" font-size="30" font-weight="bold">Cabinet v17 · full-width drawer grip</text>
+    <text x="39" y="85" font-size="16">Vanity drawer and three tower drawers · dimensions in mm · use written sizes</text>
+    <text x="68" y="133" font-size="19" font-weight="bold">Side section through the grip</text>
+    <text x="142" y="175" font-size="16">Desktop or drawer front above</text>
+    <path d="M130 188h225v78H130z" fill="#e8d8c1" stroke="#503e31" stroke-width="2"/>
+    <path d="M130 362h16l62.4 62.4V538H130z" fill="#e8d8c1" stroke="#503e31" stroke-width="2"/>
+    <path d="M208.4 282h24v216h-24z" fill="#bc8a5f" stroke="#503e31" stroke-width="2"/>
+    <path d="M84 266h35M84 362h35M96 266v96M90 274l6-8 6 8M90 354l6 8 6-8" fill="none" stroke="#503e31"/>
+    <text x="41" y="318" font-size="15">24 mm</text>
+    <path d="M289 318h-50M286 421l-104-35M148 345l-10 17" fill="none" stroke="#503e31"/>
+    <text x="293" y="323" font-size="16">6 mm backing strip</text>
+    <text x="291" y="430" font-size="16">45° bevel</text>
+    <text x="140" y="338" font-size="14">4 mm flat</text>
+    <text x="130" y="565" font-size="16">Front</text>
+    <text x="265" y="565" font-size="16">Drawer interior</text>
+    <path d="M465 118v459" stroke="#bbb3a8"/>
+    <text x="490" y="133" font-size="19" font-weight="bold">Across the drawer front</text>
+    <text x="490" y="182" font-size="16" font-weight="bold">Vanity · 1 drawer</text>
+    <text x="490" y="210" font-size="15">796 mm full-width bevel</text>
+    <text x="490" y="234" font-size="15">735.4 × 54 × 6 mm finished strip</text>
+    <text x="490" y="284" font-size="16" font-weight="bold">Tower · 3 drawers</text>
+    <text x="490" y="312" font-size="15">497 mm full-width bevel on each front</text>
+    <text x="490" y="336" font-size="15">396.2 × 54 × 6 mm finished strip per drawer</text>
+    <text x="490" y="388" font-size="15">Cut strip blanks from the same 19.6 mm</text>
+    <text x="490" y="410" font-size="15">laminated plywood. Machine the back to</text>
+    <text x="490" y="432" font-size="15">6 mm and keep the laminated grip face.</text>
+    <text x="490" y="485" font-size="15">Band all four edges of the front, including</text>
+    <text x="490" y="507" font-size="15">the bevel and flat. Band both long edges</text>
+    <text x="490" y="529" font-size="15">of the strip. Keep screws below the bevel.</text>
+    <path d="M39 609h802" stroke="#bbb3a8"/>
+    <text x="39" y="638" font-size="14">Dry-fit the grip and strip screws in matching offcuts before machining the four fronts.</text>
+  </g>
+</svg>
