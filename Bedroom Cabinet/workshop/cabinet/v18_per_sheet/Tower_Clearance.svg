@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="10in" height="7in" viewBox="0 0 800 560">
+  <rect width="800" height="560" fill="#fbfaf7"/>
+  <g font-family="sans-serif" fill="#252923">
+    <text x="34" y="49" font-size="28" font-weight="bold">Makeup drawer tower · 10 mm open gap</text>
+    <text x="35" y="79" font-size="15">Front elevation · gap enlarged for clarity · dimensions in mm</text>
+    <path d="M54 131h301v20H54z" fill="#e9d5b9" stroke="#4a3b2e" stroke-width="2"/>
+    <text x="56" y="122" font-size="15">Underside of desktop · 700.4 mm above floor</text>
+    <path d="M76 182h257v268H76z" fill="#ede6d7" stroke="#4a3b2e" stroke-width="2"/>
+    <path d="M86 200h237v72H86zM86 282h237v72H86zM86 364h237v75H86z" fill="#faf6ea" stroke="#8f8270"/>
+    <path d="M103 450h203v39H103z" fill="#af8463" stroke="#4a3b2e" stroke-width="2"/>
+    <path d="M54 489h307" stroke="#4a3b2e" stroke-width="2"/>
+    <path d="M339 151h43m-43 31h43m-13-31v31" fill="none" stroke="#2a6752" stroke-width="2"/>
+    <text x="390" y="172" font-size="20" font-weight="bold" fill="#2a6752">10 mm gap</text>
+    <text x="135" y="474" font-size="15" font-weight="bold">70 mm plinth</text>
+    <text x="422" y="265" font-size="19" font-weight="bold">620.4 mm tower carcass</text>
+    <text x="422" y="299" font-size="17">70 mm recessed plinth</text>
+    <path d="M421 318h305" stroke="#b6b1a4"/>
+    <text x="422" y="351" font-size="18" font-weight="bold">690.4 mm assembled height</text>
+    <text x="423" y="411" font-size="15">Slide the tower in upright.</text>
+    <text x="423" y="435" font-size="15">Leave the space above it open.</text>
+  </g>
+</svg>

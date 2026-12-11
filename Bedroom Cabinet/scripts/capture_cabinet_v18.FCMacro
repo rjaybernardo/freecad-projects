@@ -1,0 +1,8 @@
+"""Capture views of cabinet v18 in its fitting position."""
+from pathlib import Path
+from runpy import run_path
+
+project = Path('/home/rjaybernardo/Documents/FreeCAD/Bedroom Cabinet')
+capture = run_path(str(project / 'scripts/capture_cabinet_v17.FCMacro'))
+capture['main'](project / 'models/cabinet/Bedroom_Cabinet_Modern_v18.FCStd',
+                project / 'screenshots/cabinet_v18', 'v18')

@@ -1,5 +1,19 @@
 # START HERE — bedroom project file index
 
+## Current wardrobe and makeup cabinet v18
+
+| Full cabinet | Tower clearance drawing |
+| --- | --- |
+| ![Cabinet v18 exterior](screenshots/cabinet_v18/Cabinet_v18_Exterior.png) | ![10 mm gap above the makeup drawer tower only](screenshots/cabinet_v18/Cabinet_v18_Tower_Clearance.png) |
+
+| Makeup drawer detail | Wardrobe interior |
+| --- | --- |
+| ![Cabinet v18 drawers open](screenshots/cabinet_v18/Cabinet_v18_Drawer_Detail.png) | ![Cabinet v18 hanging bays](screenshots/cabinet_v18/Cabinet_v18_Interior.png) |
+
+The makeup tower sits on a **70 mm floor-standing rectangular plinth**. The plinth and tower total **690.4 mm**, leaving **10 mm above the tower** under the desktop. The same-width v17 drawer fronts and backing strips carry forward. The updated packet nests **97 pieces on 8 sheets**.
+
+[FreeCAD model](models/cabinet/Bedroom_Cabinet_Modern_v18.FCStd) · [Printable cut list](workshop/cabinet/v18_per_sheet/Cabinet_v18_Cut_List_Per_Plywood_Sheet.pdf) · [Sheet index](workshop/cabinet/v18_per_sheet/README.md) · [Tower clearance drawing](workshop/cabinet/v18_per_sheet/Tower_Clearance.pdf) · [Hardware CSV](schedules/cabinet/hardware_cabinet_v18.csv)
+
 **Build one complete module, then move to the next.**
 
 [Bed — module-by-module assembly PDF](workshop/bed/Module_by_Module.pdf) · [Cabinet — module-by-module assembly PDF](workshop/cabinet/Module_by_Module.pdf)

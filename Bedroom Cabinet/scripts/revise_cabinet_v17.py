@@ -191,38 +191,38 @@ def schedules(panels):
     return cut, hardware
 
 
-def print_packet(panels):
+def print_packet(panels, workshop=WORKSHOP, revision="v17"):
     app = QtGui.QGuiApplication.instance() or QtGui.QGuiApplication([])
     settings = dict(DEFAULTS, AllowRotation=0)
-    WORKSHOP.mkdir(parents=True, exist_ok=True)
+    workshop.mkdir(parents=True, exist_ok=True)
     sheets = nest(panels, settings)
     panel_by_id = {p["id"]: p for p in panels}
     paths, rows = [], []
     original_start = readable_cutlists.start
 
     def start(title, subtitle, footer):
-        return original_start(title, subtitle, "Letter landscape | Cabinet v17 | L parallel to face grain")
+        return original_start(title, subtitle, f"Letter landscape | Cabinet {revision} | L parallel to face grain")
 
     readable_cutlists.start = start
     try:
-        with tempfile.TemporaryDirectory(dir=WORKSHOP) as folder:
+        with tempfile.TemporaryDirectory(dir=workshop) as folder:
             scratch = Path(folder)
             for index, sheet in enumerate(sheets, 1):
-                pages = readable_cutlists.sheet_pack(scratch, index, sheet, panels, settings, len(sheets), "Cabinet v17")
-                pdf = WORKSHOP / f"Sheet_{index:02d}.pdf"
+                pages = readable_cutlists.sheet_pack(scratch, index, sheet, panels, settings, len(sheets), f"Cabinet {revision}")
+                pdf = workshop / f"Sheet_{index:02d}.pdf"
                 export_letter(pages, pdf)
                 paths.append(pdf)
                 for number, placement in enumerate(sheet["panels"], 1):
                     assert not placement["rotated"]
                     rows.append(dict(Sheet=index, Number=number, Grain="L along sheet length",
                                      Rotated=False, **panel_by_id[placement["id"]]))
-            combined = WORKSHOP / "Cabinet_v17_Cut_List_Per_Plywood_Sheet.pdf"
+            combined = workshop / f"Cabinet_{revision}_Cut_List_Per_Plywood_Sheet.pdf"
             subprocess.run(["pdfunite", *map(str, paths), str(scratch / combined.name)], check=True)
             (scratch / combined.name).replace(combined)
     finally:
         readable_cutlists.start = original_start
     assert len(rows) == len(panels) == 97
-    write_csv(WORKSHOP / "CutSchedule.csv", list(rows[0]), (row.values() for row in rows))
+    write_csv(workshop / "CutSchedule.csv", list(rows[0]), (row.values() for row in rows))
     print(f"{len(rows)} panels nested on {len(sheets)} sheets")
 
 
