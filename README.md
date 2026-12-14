@@ -1,6 +1,26 @@
 # FreeCAD bedroom projects — start here
 
-## Current wardrobe and makeup cabinet v19
+## Current wardrobe and makeup cabinet v20
+
+| Complete cabinet | Wardrobe interior |
+| --- | --- |
+| ![Complete cabinet](Bedroom%20Cabinet/screenshots/cabinet_v20/Cabinet_v20_Exterior.png) | ![Wardrobe interior](Bedroom%20Cabinet/screenshots/cabinet_v20/Cabinet_v20_Interior.png) |
+
+| Six ACP bottoms | Vanity underside and centre support |
+| --- | --- |
+| ![Six ACP bottoms](Bedroom%20Cabinet/screenshots/cabinet_v20/Cabinet_v20_Drawers.png) | ![Vanity underside and centre support](Bedroom%20Cabinet/screenshots/cabinet_v20/Cabinet_v20_Vanity_Base.png) |
+
+| Woodtek TV ribs | Full-height drawers and moving grips |
+| --- | --- |
+| ![Woodtek TV ribs](Bedroom%20Cabinet/screenshots/cabinet_v20/Cabinet_v20_TV_Ribs.png) | ![Full-height drawers and moving grips](Bedroom%20Cabinet/screenshots/cabinet_v20/Cabinet_v20_Grips.png) |
+
+[FreeCAD v20](Bedroom%20Cabinet/models/cabinet/Bedroom_Cabinet_Modern_v20.FCStd) · [Workshop packet](Bedroom%20Cabinet/workshop/cabinet/v20_per_sheet/Cabinet_v20_Workshop.pdf) · [Panel list](Bedroom%20Cabinet/schedules/cabinet/cut_list_v20.csv) · [Hardware](Bedroom%20Cabinet/schedules/cabinet/hardware_cabinet_v20.csv) · [Offcuts](Bedroom%20Cabinet/workshop/cabinet/v20_per_sheet/Offcut_List.pdf)
+
+**Wardrobe complete · makeup cabinet in progress.** All six cabinet drawers use 3 mm ACP on 18 mm Woodtek perimeter strips. S01 runs 320.8 mm between crosspieces beneath one continuous vanity bottom. Four upright Woodtek ribs support the TV ledge. The four square makeup fronts carry their own recessed grips, occupying the first 42 mm of each box. Their full-height sides restore 40.4 mm in the vanity and top box and 80 mm in each lower box. Keep the 10 mm gap above the tower open.
+
+**Before cutting** measure the stock. The case assumes 19.6 mm finished and the scraps assume 18 mm finished. Clear heights above the ACP are 67 mm in the vanity and 159.7, 177.8 and 156.7 mm in the tower from bottom to top. Check slide mounting, ACP support and retention, TV bearing, ventilation and anchoring before use. The eight case sheets include completed modules. The separate bed remains v9.
+
+## History — wardrobe and makeup cabinet v19
 
 | Complete cabinet | Wardrobe interior |
 | --- | --- |
