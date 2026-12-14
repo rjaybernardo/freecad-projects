@@ -1,5 +1,31 @@
 # Bedroom lighting
 
+## Lighting v24 • both projects
+
+The bed cabinet is built and unlit. The wardrobe, TV and makeup cabinet has not been started. One rechargeable bar goes in each drawer and one behind each concealed-hinge door. The mirror has a separate constant-light kit. The TV ledge remains solid.
+
+Select **Motion sensor + Rechargeable + Magnetic**. Enter the number in your project column. The last column is the combined cart quantity when buying for both.
+
+| Option | Bed cabinet | Wardrobe and makeup | Combined cart |
+|---|---:|---:|---:|
+| 20cm 2 pieces | 5 | 3 | 8 |
+| 30cm 2 pieces | 2 | 1 | 3 |
+| 50cm 2 pieces | 1 | 2 | 3 |
+| Constant light, 4 layers × 80 cm | 0 | 1 | 1 |
+
+**Bed cabinet** — 16 bars. Four nightstand and six under-bed drawers use 20 cm bars. Each of the four bridge doors gets a 30 cm bar under the shelf. Both tall side doors get vertical 50 cm bars below the shelf. The upper levels may remain dark. No headboard strip, niche lights or additional wood cuts.
+
+**Wardrobe and makeup** — 12 bars. Six drawers use 20 cm bars. The two outer overhead doors use 30 cm bars. Both tall wardrobes and the two central overhead doors use 50 cm bars.
+
+**Fit before bulk purchase.** All 16 drawer bars move with their boxes, facing in from a side panel. The trial location starts 65 mm behind the inside front and 8 mm below the rim. Allow 40 mm width and 17 mm total projection with mounts. Check the actual bar, magnet, charging access, hinge sweep and retention. Test a 20 cm sample with the shallow vanity and a loaded drawer. Verify daylight response and timeout. Motion sensors respond to movement and may time out while a door is open.
+
+**Mirror** — four separately wired 80 cm cuttable strips with one independent manual switch. Prefer 4000 K and CRI 90+. Four surface profiles around the 680 × 450 glass. Two 716 mm rails and two 454 mm uprights, 2 mm glass gap and 14 mm top clearance. Trial profile 16 × 8 with 12 × 5 cavity. Check opal cover, cut intervals, leads and switch, cable route and accessible matched adapter before purchase. Profile lengths are not strip cutting instructions.
+
+
+## Lighting history
+
+# Bedroom lighting
+
 ## Cabinet v22 lighting
 
 **Leave the TV ledge C039 solid.** Do not route a light into the ledge, divider or mirror-bay sides. Use four front-facing diffused bars around the 680 × 450 glass. Fit to the back panels with 2 mm around the mirror. A trial 16 × 8 mm surface profile gives an outside frame of 716 × 486 mm and 14 mm clearance above. Fit the two 454 mm uprights between the two 716 mm rails. Confirm the diffuser and cap details before cutting. Keep clips clear of the joint between the backs.

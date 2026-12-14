@@ -1,0 +1,73 @@
+import FreeCAD as App, FreeCADGui as Gui, tempfile,shutil,traceback
+from pathlib import Path
+from runpy import run_path
+from PySide import QtCore
+root=Path(__file__).resolve().parents[1]
+out=root/'screenshots/cabinet_v24'
+out.mkdir(exist_ok=True)
+capture=run_path(str(root/'scripts/capture_cabinet_v17.FCMacro'))['capture']
+def run24():
+    with tempfile.TemporaryDirectory() as tmp:
+        doc=App.openDocument(shutil.copy2(root/'models/cabinet/Bedroom_Cabinet_Modern_v24.FCStd',tmp))
+        try:
+            parts=[o for o in doc.Objects if o.isDerivedFrom('Part::Feature')]
+            room=set(doc.Reference_Room.OutListRecursive)
+            for o in parts:
+                v=o.ViewObject
+                v.Visibility=o not in room
+                v.DisplayMode='Flat Lines'
+                v.LineColor=(.19,.18,.17)
+                color=(.84,.75,.62)
+                n=o.Name
+                if 'Door' in n or 'Front' in n and 'Drawer' in n:color=(.96,.93,.87)
+                if 'Bottom' in n and 'Drawer' in n:color=(.24,.65,.72)
+                if 'Bearer' in n or 'TV_Rib' in n:color=(.93,.49,.17)
+                if 'Grip_Strip' in n:color=(.39,.27,.2)
+                if n.startswith('TV_') and 'Rib' not in n and 'Ledge' not in n:color=(.12,.16,.21)
+                if 'Mirror_4' in n:color=(.72,.82,.85)
+                if 'LED' in n:color=(1.,.90,.62) if 'Diffuser' in n else (.41,.39,.33)
+                if n.startswith('Motion_'):
+                    color=(1.,.85,.48) if 'Diffuser' in n else (.19,.28,.32)
+                    if 'Sensor' in n:color=(.87,.96,1.)
+                v.ShapeColor=color
+            def snap(title,eye):
+                capture(doc,'Cabinet_v24_'+title+'.png',eye,output=out)
+            snap('Exterior',(.44,-1,.22))
+            for o in parts:
+                if o.Name.startswith('Door'):o.Visibility=False
+            snap('Interior',(.12,-1,-.11))
+            for o in parts:
+                o.Visibility=(o.Name.startswith('Motion_U') or (o not in room and o.Shape.BoundBox.ZMin>=2079 and not o.Name.startswith(('Door','Scribe'))))
+            snap('Upper_Motion',(.08,-1,-.34))
+            for o in parts:
+                o.Visibility=o.Name.startswith('Motion_W1') or (o in doc.Wardrobe_Left_Hanging.Group and not o.Name.startswith('Door'))
+            snap('Wardrobe_Motion',(-.29,-1,.03))
+            for o in parts:
+                o.Visibility=o.Name.startswith(('TV_Rib','TV_Ledge','TV_Foot','Divider','Mirror_LED_','Makeup_Shelf','Mirror_4mm'))
+            snap('TV_Ribs',(.48,-1,-.68))
+            for o in parts:o.Visibility=o.Name.startswith(('Mirror_LED_','Mirror_4mm'))
+            snap('Mirror',(.16,-1,.07))
+            for o in parts:o.Visibility=o.Name.startswith(('Mirror_LED_','Mirror_4mm','TV_Ledge','TV_Rib','Table_Top','Divider','Makeup_Shelf'))
+            snap('Lighting',(.19,-1,-.08))
+            for o in parts:
+                o.Visibility='Drawer' in o.Name and not o.Name.startswith('Shelf')
+                if o.Name.startswith('Motion_D'):
+                    o.Visibility=True
+                    o.Placement.Base+=App.Vector(0,-[315,90,215,315,90,0][int(o.Name[8])-1],0)
+                elif o.Visibility:
+                    shift=next((v for k,v in [('Table_',215),('Drawer_1_',315),('Drawer_2_',90),('Drawer_3_',0)] if o.Name.startswith(k)),0)
+                    o.Placement.Base+=App.Vector(0,-shift,0)
+            doc.recompute()
+            snap('Drawers',(.31,-1,.88))
+            for o in parts:o.Visibility=o.Name.startswith(('Table_Drawer','Motion_D3'))
+            snap('Drawer_Lamp',(.54,-1,1.5))
+            snap('Vanity_Base',(.35,-1,-1.3))
+            for o in parts:o.Visibility=o in doc.Drawer_Tower.Group or o.Name.startswith(('Table_Drawer','Motion_D3','Motion_D4','Motion_D5','Motion_D6')) or o.Name=='Table_Top'
+            snap('Grips',(.48,-1,.65))
+        finally:App.closeDocument(doc.Name)
+try:
+    run24()
+    (out/'status.txt').write_text('OK')
+except Exception:
+    (out/'status.txt').write_text(traceback.format_exc())
+if not App.listDocuments():QtCore.QTimer.singleShot(250,Gui.getMainWindow().close)

@@ -1,0 +1,46 @@
+import FreeCAD as App,FreeCADGui as Gui,shutil,tempfile,traceback
+from pathlib import Path
+from runpy import run_path
+from PySide import QtCore
+root=Path(__file__).resolve().parents[1]
+out=root/'screenshots/bed_lighting_v24'
+out.mkdir(exist_ok=True)
+capture=run_path(str(root/'scripts/capture_cabinet_v17.FCMacro'))['capture']
+with tempfile.TemporaryDirectory() as t:
+    d=App.openDocument(shutil.copy2(root/'models/bed/Bed_v9_Lighting_v24.FCStd',t))
+    try:
+        parts=list(d.Existing_Bed.Group)+list(d.Rechargeable_Bars.Group)
+        for o in parts:
+            v=o.ViewObject
+            v.Visibility=True
+            v.LineColor=(.22,.19,.16)
+            v.DisplayMode='Flat Lines'
+            n=o.Name
+            color=(.84,.74,.61)
+            if n.startswith(('Door','Mattress')):color=(.95,.93,.88)
+            if 'Backboard' in n:color=(.52,.40,.32)
+            if 'Motion_' in n:color=(1.,.82,.39) if 'Diffuser' in n else (.19,.28,.32)
+            v.ShapeColor=color
+        def snap(title,eye):capture(d,'Bed_v24_'+title+'.png',eye,output=out)
+        snap('Full',(.51,1,.48))
+        for o in parts:o.Visibility=not o.Name.startswith('Door') and o.Shape.BoundBox.ZMin>=490
+        snap('Inside',(.06,1,-.23))
+        for o in parts:o.Visibility=o.Visibility and o.Shape.BoundBox.ZMin>1718
+        snap('Bridge',(.08,1,-.32))
+        for o in parts:o.Visibility=not o.Name.startswith('Door') and o.Shape.BoundBox.ZMin>=490 and o.Shape.BoundBox.XMax<=347
+        snap('Side',(.3,1,-.23))
+        for o in parts:
+            code=getattr(o,'PanelCode','')
+            num=int(code[1:]) if code.startswith('B') and code[1:].isdigit() else -1
+            i=next((i for i,k in enumerate([11,16,39,44,89,105,121,143,159,175],1) if k-1<=num<=k+3),0)
+            if o.Name.startswith('Motion_D'):i=int(o.Name[8:10])
+            o.Visibility=bool(i)
+            if i:o.Placement.Base+=App.Vector(*[(0,0,0),(0,320,0),(0,75,0),(0,320,0),(0,75,0),(-337,0,0),(-337,0,0),(0,450,0),(337,0,0),(337,0,0),(0,450,0)][i])
+        d.recompute()
+        snap('Drawers',(.25,1,1.6))
+        for o in parts:o.Visibility=o.Visibility and (o.Name.startswith(('Motion_D01','Motion_D02')) or getattr(o,'PanelCode','') in ['B%03d'%i for i in range(10,20)])
+        snap('Nightstand',(-.69,1,1.3))
+        (out/'status.txt').write_text('OK')
+    except Exception:(out/'status.txt').write_text(traceback.format_exc())
+    finally:App.closeDocument(d.Name)
+if not App.listDocuments():QtCore.QTimer.singleShot(250,Gui.getMainWindow().close)
