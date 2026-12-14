@@ -1,0 +1,7 @@
+ID,Module,Part,Qty,Material,Length_mm,Width_mm,Thickness_mm,Blank_L,Blank_W,Bands_L1_L2_W1_W2,Note,Object
+C016,Wardrobe_Left_Hanging,Drawer_Bottom,1,ACP scrap,363.0,292.0,3,363.0,292.0,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Drawer_1_Bottom
+C021,Wardrobe_Left_Hanging,Drawer_Bottom,1,ACP scrap,363.0,292.0,3,363.0,292.0,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Drawer_2_Bottom
+C045,Centre_TV_Makeup,Table_Drawer_Bottom,1,ACP scrap,737.6,363.0,3,737.6,363.0,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Table_Drawer_Bottom
+C058,Drawer_Tower,Drawer_Bottom,1,ACP scrap,401.6,363.0,3,401.6,363.0,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Drawer_1_Bottom001
+C063,Drawer_Tower,Drawer_Bottom,1,ACP scrap,401.6,363.0,3,401.6,363.0,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Drawer_2_Bottom001
+C068,Drawer_Tower,Drawer_Bottom,1,ACP scrap,401.6,363.0,3,401.6,363.0,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Drawer_3_Bottom

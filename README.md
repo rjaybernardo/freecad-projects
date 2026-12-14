@@ -2,6 +2,8 @@
 
 ## Current wardrobe and makeup cabinet v21
 
+**[Full build · 8 sheets](Bedroom%20Cabinet/workshop/cabinet/v21_per_sheet/Full_Build/Full_Build.pdf)** — Start here. All 124 Woodtek pieces fit, including the supports and scribes. Use leftover 3 mm ACP separately for the six drawer bottoms. The three-sheet layout is an alternative for a subset only.
+
 | Complete cabinet | Wardrobe interior |
 | --- | --- |
 | ![Complete cabinet](Bedroom%20Cabinet/screenshots/cabinet_v21/Cabinet_v21_Exterior.png) | ![Wardrobe interior](Bedroom%20Cabinet/screenshots/cabinet_v21/Cabinet_v21_Interior.png) |
@@ -16,9 +18,9 @@
 
 [FreeCAD v21](Bedroom%20Cabinet/models/cabinet/Bedroom_Cabinet_Modern_v21.FCStd) · [Makeup only · 3 sheets](Bedroom%20Cabinet/workshop/cabinet/v21_per_sheet/Makeup_Only.pdf) · [Workshop packet](Bedroom%20Cabinet/workshop/cabinet/v21_per_sheet/Cabinet_v21_Workshop.pdf) · [Panel list](Bedroom%20Cabinet/schedules/cabinet/cut_list_v21.csv) · [Hardware](Bedroom%20Cabinet/schedules/cabinet/hardware_cabinet_v21.csv) · [Offcuts](Bedroom%20Cabinet/workshop/cabinet/v21_per_sheet/Offcut_List.pdf)
 
-**Wardrobe complete · makeup cabinet in progress.** All six cabinet drawers use 3 mm ACP on 18 mm Woodtek perimeter strips. S01 runs 324 mm between crosspieces beneath one continuous vanity bottom. Four upright Woodtek ribs support the TV ledge. The four square makeup fronts carry their own recessed grips, occupying the first 42 mm of each box. Compared with v19 the full-height sides restore 40.4 mm in the vanity and top box and 80 mm in each lower box. Keep the 10 mm gap above the tower open.
+**Bed cabinet finished. Wardrobe, TV and makeup cabinet fabrication has not started.** All six cabinet drawers use 3 mm ACP on 18 mm Woodtek perimeter strips. S01 runs 324 mm between crosspieces beneath one continuous vanity bottom. Four upright Woodtek ribs support the TV ledge. The four square makeup fronts carry their own recessed grips, occupying the first 42 mm of each box. Compared with v19 the full-height sides restore 40.4 mm in the vanity and top box and 80 mm in each lower box. Keep the 10 mm gap above the tower open.
 
-**Before cutting** measure the stock. All wood uses the same 18 mm finished double-faced Woodtek plyboard. Measure the sheet including both faces. Clear heights above the ACP are 67 mm in the vanity and 159.7, 177.8 and 156.7 mm in the tower from bottom to top. Check slide mounting, ACP support and retention, TV bearing, ventilation and anchoring before use. The separate three-sheet plan covers the TV and makeup centre and drawer tower including their wood supports. Excludes overhead cabinets, scribes and completed wardrobes. Do not combine it with the eight-sheet plan. The separate bed remains v9.
+**Before cutting** measure the stock. All wood uses the same 18 mm finished double-faced Woodtek plyboard. Measure the sheet including both faces. Clear heights above the ACP are 67 mm in the vanity and 159.7, 177.8 and 156.7 mm in the tower from bottom to top. Check slide mounting, ACP support and retention, TV bearing, ventilation and anchoring before use. The separate three-sheet plan covers the TV and makeup centre and drawer tower including their wood supports. Excludes overhead cabinets, scribes and wardrobes. Do not combine it with the eight-sheet plan. The separate bed remains v9.
 
 ## History — wardrobe and makeup cabinet v20
 
@@ -36,9 +38,9 @@
 
 [FreeCAD v20](Bedroom%20Cabinet/models/cabinet/Bedroom_Cabinet_Modern_v20.FCStd) · [Workshop packet](Bedroom%20Cabinet/workshop/cabinet/v20_per_sheet/Cabinet_v20_Workshop.pdf) · [Panel list](Bedroom%20Cabinet/schedules/cabinet/cut_list_v20.csv) · [Hardware](Bedroom%20Cabinet/schedules/cabinet/hardware_cabinet_v20.csv) · [Offcuts](Bedroom%20Cabinet/workshop/cabinet/v20_per_sheet/Offcut_List.pdf)
 
-**Wardrobe complete · makeup cabinet in progress.** All six cabinet drawers use 3 mm ACP on 18 mm Woodtek perimeter strips. S01 runs 320.8 mm between crosspieces beneath one continuous vanity bottom. Four upright Woodtek ribs support the TV ledge. The four square makeup fronts carry their own recessed grips, occupying the first 42 mm of each box. Their full-height sides restore 40.4 mm in the vanity and top box and 80 mm in each lower box. Keep the 10 mm gap above the tower open.
+**Bed cabinet finished. Wardrobe, TV and makeup cabinet fabrication has not started.** All six cabinet drawers use 3 mm ACP on 18 mm Woodtek perimeter strips. S01 runs 320.8 mm between crosspieces beneath one continuous vanity bottom. Four upright Woodtek ribs support the TV ledge. The four square makeup fronts carry their own recessed grips, occupying the first 42 mm of each box. Their full-height sides restore 40.4 mm in the vanity and top box and 80 mm in each lower box. Keep the 10 mm gap above the tower open.
 
-**Before cutting** measure the stock. The case assumes 19.6 mm finished and the scraps assume 18 mm finished. Clear heights above the ACP are 67 mm in the vanity and 159.7, 177.8 and 156.7 mm in the tower from bottom to top. Check slide mounting, ACP support and retention, TV bearing, ventilation and anchoring before use. The eight case sheets include completed modules. The separate bed remains v9.
+**Before cutting** measure the stock. The case assumes 19.6 mm finished and the scraps assume 18 mm finished. Clear heights above the ACP are 67 mm in the vanity and 159.7, 177.8 and 156.7 mm in the tower from bottom to top. Check slide mounting, ACP support and retention, TV bearing, ventilation and anchoring before use. The eight case sheets include wardrobe modules. The separate bed remains v9.
 
 ## History — wardrobe and makeup cabinet v19
 
@@ -56,9 +58,9 @@
 
 [FreeCAD v19](Bedroom%20Cabinet/models/cabinet/Bedroom_Cabinet_Modern_v19.FCStd) · [37-page workshop packet](Bedroom%20Cabinet/workshop/cabinet/v19_per_sheet/Cabinet_v19_Workshop.pdf) · [Panel list](Bedroom%20Cabinet/schedules/cabinet/cut_list_v19.csv) · [Hardware](Bedroom%20Cabinet/schedules/cabinet/hardware_cabinet_v19.csv) · [Offcuts](Bedroom%20Cabinet/workshop/cabinet/v19_per_sheet/Offcut_List.pdf)
 
-**Wardrobe complete · makeup cabinet in progress.** All six cabinet drawers use 3 mm ACP on 18 mm Woodtek perimeter strips. S01 runs 320.8 mm between crosspieces beneath one continuous vanity bottom. Four upright Woodtek ribs support the TV ledge. The square makeup fronts use fixed plywood L and C grips. Keep the 10 mm gap above the tower open.
+**Bed cabinet finished. Wardrobe, TV and makeup cabinet fabrication has not started.** All six cabinet drawers use 3 mm ACP on 18 mm Woodtek perimeter strips. S01 runs 320.8 mm between crosspieces beneath one continuous vanity bottom. Four upright Woodtek ribs support the TV ledge. The square makeup fronts use fixed plywood L and C grips. Keep the 10 mm gap above the tower open.
 
-**Before cutting** measure the stock. The case assumes 19.6 mm finished and the scraps assume 18 mm finished. The vanity has 26.6 mm of usable side height. Check slide mounting, ACP support and retention, TV bearing, ventilation and anchoring before use. The seven case sheets include completed modules. The separate bed remains v9.
+**Before cutting** measure the stock. The case assumes 19.6 mm finished and the scraps assume 18 mm finished. The vanity has 26.6 mm of usable side height. Check slide mounting, ACP support and retention, TV bearing, ventilation and anchoring before use. The seven case sheets include wardrobe modules. The separate bed remains v9.
 
 ## History — wardrobe and makeup cabinet v18
 

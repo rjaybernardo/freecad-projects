@@ -1,10 +1,12 @@
 # Cabinet v21 • Workshop
 
+**Start from scratch** with the [45-page full build](Full_Build/Full_Build.pdf), [124 wood labels](Full_Build/CutSchedule.csv) and [six ACP panels](Full_Build/ACP.csv). All wood supports are already on the eight sheets. The older 95-panel layout and makeup-only plan below are alternatives. Do not combine them. Generate the full plan with `freecadcmd scripts/cut_full_cabinet_v21.py` after the workshop drawings.
+
 [Print the 39-page packet](Cabinet_v21_Workshop.pdf) · [All 130 pieces](../../../schedules/cabinet/cut_list_v21.csv) · [Hardware](../../../schedules/cabinet/hardware_cabinet_v21.csv) · [Saved model](../../../models/cabinet/Bedroom_Cabinet_Modern_v21.FCStd)
 
 **For the makeup build** use [three sheets for the makeup cabinet](Makeup_Only.pdf) and [60 labels](Makeup_Only.csv). Includes the TV and makeup centre, both back panels, drawer tower, all four TV ribs and all 17 wood drawer supports for those four drawers. Excludes upper cabinets, wardrobe, scribes and ACP. Use existing sound offcuts first. Do not add this batch to the whole-cabinet plan or cut duplicate support pieces.
 
-Use Letter landscape. Sizes are in mm. The complete plan includes the finished wardrobe for reference. Measure the built drawers before retrofitting.
+Use Letter landscape. Sizes are in mm. The bed cabinet is complete. The separate wardrobe, TV and makeup cabinet is unstarted.
 
 ## Before cutting
 
