@@ -1,0 +1,36 @@
+ID,Module,Part,Qty,Material,Length_mm,Width_mm,Thickness_mm,Blank_L,Blank_W,Bands_L1_L2_W1_W2,Note,Object
+C016,Wardrobe_Left_Hanging,Drawer_Bottom,1,ACP scrap,359.8,285.6,3,359.8,285.6,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Drawer_1_Bottom
+C021,Wardrobe_Left_Hanging,Drawer_Bottom,1,ACP scrap,359.8,285.6,3,359.8,285.6,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Drawer_2_Bottom
+C045,Centre_TV_Makeup,Table_Drawer_Bottom,1,ACP scrap,734.4,359.8,3,734.4,359.8,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Table_Drawer_Bottom
+C058,Drawer_Tower,Drawer_Bottom,1,ACP scrap,395.2,359.8,3,395.2,359.8,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Drawer_1_Bottom001
+C063,Drawer_Tower,Drawer_Bottom,1,ACP scrap,395.2,359.8,3,395.2,359.8,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Drawer_2_Bottom001
+C068,Drawer_Tower,Drawer_Bottom,1,ACP scrap,395.2,359.8,3,395.2,359.8,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Drawer_3_Bottom
+P1B,Wardrobe_Left_Hanging,Drawer_1_Bearer_B,1,Woodtek scrap,246.6,20,18,246.6,20,0 0 0 0,Flat perimeter support for C016,Drawer_1_Bearer_B
+P1F,Wardrobe_Left_Hanging,Drawer_1_Bearer_F,1,Woodtek scrap,246.6,20,18,246.6,20,0 0 0 0,Flat perimeter support for C016,Drawer_1_Bearer_F
+P1L,Wardrobe_Left_Hanging,Drawer_1_Bearer_L,1,Woodtek scrap,360.8,20,18,360.8,20,0 0 0 0,Flat perimeter support for C016,Drawer_1_Bearer_L
+P1R,Wardrobe_Left_Hanging,Drawer_1_Bearer_R,1,Woodtek scrap,360.8,20,18,360.8,20,0 0 0 0,Flat perimeter support for C016,Drawer_1_Bearer_R
+P2B,Wardrobe_Left_Hanging,Drawer_2_Bearer_B,1,Woodtek scrap,246.6,20,18,246.6,20,0 0 0 0,Flat perimeter support for C021,Drawer_2_Bearer_B
+P2F,Wardrobe_Left_Hanging,Drawer_2_Bearer_F,1,Woodtek scrap,246.6,20,18,246.6,20,0 0 0 0,Flat perimeter support for C021,Drawer_2_Bearer_F
+P2L,Wardrobe_Left_Hanging,Drawer_2_Bearer_L,1,Woodtek scrap,360.8,20,18,360.8,20,0 0 0 0,Flat perimeter support for C021,Drawer_2_Bearer_L
+P2R,Wardrobe_Left_Hanging,Drawer_2_Bearer_R,1,Woodtek scrap,360.8,20,18,360.8,20,0 0 0 0,Flat perimeter support for C021,Drawer_2_Bearer_R
+P3B,Centre_TV_Makeup,Table_Drawer_Bearer_B,1,Woodtek scrap,695.4,20,18,695.4,20,0 0 0 0,Flat perimeter support for C045,Table_Drawer_Bearer_B
+P3F,Centre_TV_Makeup,Table_Drawer_Bearer_F,1,Woodtek scrap,695.4,20,18,695.4,20,0 0 0 0,Flat perimeter support for C045,Table_Drawer_Bearer_F
+P3L,Centre_TV_Makeup,Table_Drawer_Bearer_L,1,Woodtek scrap,360.8,20,18,360.8,20,0 0 0 0,Flat perimeter support for C045,Table_Drawer_Bearer_L
+P3R,Centre_TV_Makeup,Table_Drawer_Bearer_R,1,Woodtek scrap,360.8,20,18,360.8,20,0 0 0 0,Flat perimeter support for C045,Table_Drawer_Bearer_R
+P4B,Drawer_Tower,Drawer_1_Bearer_B,1,Woodtek scrap,356.2,20,18,356.2,20,0 0 0 0,Flat perimeter support for C058,Drawer_1_Bearer_B001
+P4F,Drawer_Tower,Drawer_1_Bearer_F,1,Woodtek scrap,356.2,20,18,356.2,20,0 0 0 0,Flat perimeter support for C058,Drawer_1_Bearer_F001
+P4L,Drawer_Tower,Drawer_1_Bearer_L,1,Woodtek scrap,360.8,20,18,360.8,20,0 0 0 0,Flat perimeter support for C058,Drawer_1_Bearer_L001
+P4R,Drawer_Tower,Drawer_1_Bearer_R,1,Woodtek scrap,360.8,20,18,360.8,20,0 0 0 0,Flat perimeter support for C058,Drawer_1_Bearer_R001
+P5B,Drawer_Tower,Drawer_2_Bearer_B,1,Woodtek scrap,356.2,20,18,356.2,20,0 0 0 0,Flat perimeter support for C063,Drawer_2_Bearer_B001
+P5F,Drawer_Tower,Drawer_2_Bearer_F,1,Woodtek scrap,356.2,20,18,356.2,20,0 0 0 0,Flat perimeter support for C063,Drawer_2_Bearer_F001
+P5L,Drawer_Tower,Drawer_2_Bearer_L,1,Woodtek scrap,360.8,20,18,360.8,20,0 0 0 0,Flat perimeter support for C063,Drawer_2_Bearer_L001
+P5R,Drawer_Tower,Drawer_2_Bearer_R,1,Woodtek scrap,360.8,20,18,360.8,20,0 0 0 0,Flat perimeter support for C063,Drawer_2_Bearer_R001
+P6B,Drawer_Tower,Drawer_3_Bearer_B,1,Woodtek scrap,356.2,20,18,356.2,20,0 0 0 0,Flat perimeter support for C068,Drawer_3_Bearer_B
+P6F,Drawer_Tower,Drawer_3_Bearer_F,1,Woodtek scrap,356.2,20,18,356.2,20,0 0 0 0,Flat perimeter support for C068,Drawer_3_Bearer_F
+P6L,Drawer_Tower,Drawer_3_Bearer_L,1,Woodtek scrap,360.8,20,18,360.8,20,0 0 0 0,Flat perimeter support for C068,Drawer_3_Bearer_L
+P6R,Drawer_Tower,Drawer_3_Bearer_R,1,Woodtek scrap,360.8,20,18,360.8,20,0 0 0 0,Flat perimeter support for C068,Drawer_3_Bearer_R
+R01,Centre_TV_Makeup,TV_Rib_Left_Front,1,Woodtek scrap,800,60,18,800,59,1 0 0 0,Upright. Check span and end bearing. Band lower edge.,TV_Rib_Left_Front
+R02,Centre_TV_Makeup,TV_Rib_Left_Rear,1,Woodtek scrap,800,60,18,800,59,1 0 0 0,Upright. Check span and end bearing. Band lower edge.,TV_Rib_Left_Rear
+R03,Centre_TV_Makeup,TV_Rib_Right_Front,1,Woodtek scrap,480.4,60,18,480.4,59,1 0 0 0,Upright. Check span and end bearing. Band lower edge.,TV_Rib_Right_Front
+R04,Centre_TV_Makeup,TV_Rib_Right_Rear,1,Woodtek scrap,480.4,60,18,480.4,59,1 0 0 0,Upright. Check span and end bearing. Band lower edge.,TV_Rib_Right_Rear
+S01,Centre_TV_Makeup,Table_Drawer_Center_Bearer,1,Woodtek scrap,320.8,40,18,320.8,40,0 0 0 0,Flat between front and back bearers. Secure both ends.,Table_Drawer_Center_Bearer

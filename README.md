@@ -1,6 +1,26 @@
 # FreeCAD bedroom projects — start here
 
-## Current wardrobe and makeup cabinet v18
+## Current wardrobe and makeup cabinet v19
+
+| Complete cabinet | Wardrobe interior |
+| --- | --- |
+| ![Complete cabinet](Bedroom%20Cabinet/screenshots/cabinet_v19/Cabinet_v19_Exterior.png) | ![Wardrobe interior](Bedroom%20Cabinet/screenshots/cabinet_v19/Cabinet_v19_Interior.png) |
+
+| Six ACP bottoms | Vanity underside and centre support |
+| --- | --- |
+| ![Six ACP bottoms](Bedroom%20Cabinet/screenshots/cabinet_v19/Cabinet_v19_Drawers.png) | ![Vanity underside and centre support](Bedroom%20Cabinet/screenshots/cabinet_v19/Cabinet_v19_Vanity_Base.png) |
+
+| Woodtek TV ribs | Fixed tower grips |
+| --- | --- |
+| ![Woodtek TV ribs](Bedroom%20Cabinet/screenshots/cabinet_v19/Cabinet_v19_TV_Ribs.png) | ![Fixed tower grips](Bedroom%20Cabinet/screenshots/cabinet_v19/Cabinet_v19_Grips.png) |
+
+[FreeCAD v19](Bedroom%20Cabinet/models/cabinet/Bedroom_Cabinet_Modern_v19.FCStd) · [37-page workshop packet](Bedroom%20Cabinet/workshop/cabinet/v19_per_sheet/Cabinet_v19_Workshop.pdf) · [Panel list](Bedroom%20Cabinet/schedules/cabinet/cut_list_v19.csv) · [Hardware](Bedroom%20Cabinet/schedules/cabinet/hardware_cabinet_v19.csv) · [Offcuts](Bedroom%20Cabinet/workshop/cabinet/v19_per_sheet/Offcut_List.pdf)
+
+**Wardrobe complete · makeup cabinet in progress.** All six cabinet drawers use 3 mm ACP on 18 mm Woodtek perimeter strips. S01 runs 320.8 mm between crosspieces beneath one continuous vanity bottom. Four upright Woodtek ribs support the TV ledge. The square makeup fronts use fixed plywood L and C grips. Keep the 10 mm gap above the tower open.
+
+**Before cutting** measure the stock. The case assumes 19.6 mm finished and the scraps assume 18 mm finished. The vanity has 26.6 mm of usable side height. Check slide mounting, ACP support and retention, TV bearing, ventilation and anchoring before use. The seven case sheets include completed modules. The separate bed remains v9.
+
+## History — wardrobe and makeup cabinet v18
 
 | Full cabinet | Tower clearance drawing |
 | --- | --- |
