@@ -1,0 +1,131 @@
+ID,Module,Part,Qty,Material,Length_mm,Width_mm,Thickness_mm,Blank_L,Blank_W,Bands_L1_L2_W1_W2,Note,Object
+C001,Wardrobe_Left_Hanging,Plinth_Front,1,Woodtek double-face,390.0,80.0,18,390.0,80.0,0 0 0 0,Full-width rail; fasten both end ties to this rail,Plinth_Front
+C002,Wardrobe_Left_Hanging,Plinth_Back,1,Woodtek double-face,390.0,80.0,18,390.0,80.0,0 0 0 0,Full-width rail; fasten both end ties to this rail,Plinth_Back
+C003,Wardrobe_Left_Hanging,Plinth_End_L,1,Woodtek double-face,304.4,80.0,18,304.4,80.0,0 0 0 0,Fit between front and rear rails; assemble frame square before fixing to carcass,Plinth_End_L
+C004,Wardrobe_Left_Hanging,Plinth_End_R,1,Woodtek double-face,304.4,80.0,18,304.4,80.0,0 0 0 0,Fit between front and rear rails; assemble frame square before fixing to carcass,Plinth_End_R
+C005,Wardrobe_Left_Hanging,Side_L,1,Woodtek double-face,2000.0,434,18,2000.0,433,1 0 0 0,,Side_L
+C006,Wardrobe_Left_Hanging,Side_R,1,Woodtek double-face,2000.0,409,18,2000.0,408,1 0 0 0,"Plain side. Wardrobe LED only, 900 high at Z710 to 1610, centreline 56 from front.",Side_R
+C007,Wardrobe_Left_Hanging,Bottom,1,Woodtek double-face,434,354,18,434,354,0 0 0 0,,Bottom
+C008,Wardrobe_Left_Hanging,Top,1,Woodtek double-face,434,354,18,433,354,0 0 1 0,,Top
+C009,Wardrobe_Left_Hanging,Back,1,Woodtek double-face,2000.0,390.0,18,2000.0,390.0,0 0 0 0,,Back
+C010,Wardrobe_Left_Hanging,Shelf_Top,1,Woodtek double-face,414,354,18,413,354,0 0 1 0,,Shelf_Top
+C011,Wardrobe_Left_Hanging,Shelf_Top_2,1,Woodtek double-face,414,354,18,413,354,0 0 1 0,,Shelf_Top_2
+C012,Wardrobe_Left_Hanging,Drawer_Front,1,Woodtek double-face,350,145.0,18,348,143.0,1 1 1 1,Square pull edge; edge-band exposed edges,Drawer_1_Front
+C013,Wardrobe_Left_Hanging,Drawer_Side_L,1,Woodtek double-face,382.0,130.0,18,382.0,129.0,1 0 0 0,,Drawer_1_Side_L
+C014,Wardrobe_Left_Hanging,Drawer_Side_R,1,Woodtek double-face,382.0,130.0,18,382.0,129.0,1 0 0 0,,Drawer_1_Side_R
+C015,Wardrobe_Left_Hanging,Drawer_Back,1,Woodtek double-face,293.0,130.0,18,293.0,129.0,1 0 0 0,,Drawer_1_Back
+C016,Wardrobe_Left_Hanging,Drawer_Bottom,1,ACP scrap,363.0,292.0,3,363.0,292.0,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Drawer_1_Bottom
+C017,Wardrobe_Left_Hanging,Drawer_Front,1,Woodtek double-face,350,145.0,18,348,143.0,1 1 1 1,Square pull edge; edge-band exposed edges,Drawer_2_Front
+C018,Wardrobe_Left_Hanging,Drawer_Side_L,1,Woodtek double-face,382.0,130.0,18,382.0,129.0,1 0 0 0,,Drawer_2_Side_L
+C019,Wardrobe_Left_Hanging,Drawer_Side_R,1,Woodtek double-face,382.0,130.0,18,382.0,129.0,1 0 0 0,,Drawer_2_Side_R
+C020,Wardrobe_Left_Hanging,Drawer_Back,1,Woodtek double-face,293.0,130.0,18,293.0,129.0,1 0 0 0,,Drawer_2_Back
+C021,Wardrobe_Left_Hanging,Drawer_Bottom,1,ACP scrap,363.0,292.0,3,363.0,292.0,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Drawer_2_Bottom
+C022,Wardrobe_Left_Hanging,Shelf_Above_Drawers,1,Woodtek double-face,414,354,18,413,354,0 0 1 0,,Shelf_Above_Drawers
+C023,Wardrobe_Left_Hanging,Door,1,Woodtek double-face,1972.0,377.0,18,1970.0,375.0,1 1 1 1,Square pull edge; edge-band exposed edges,Door
+C024,Tower_Right_Shelves,Plinth_Front,1,Woodtek double-face,390.0,80.0,18,390.0,80.0,0 0 0 0,Full-width rail; fasten both end ties to this rail,Plinth_Front001
+C025,Tower_Right_Shelves,Plinth_Back,1,Woodtek double-face,390.0,80.0,18,390.0,80.0,0 0 0 0,Full-width rail; fasten both end ties to this rail,Plinth_Back001
+C026,Tower_Right_Shelves,Plinth_End_L,1,Woodtek double-face,304.4,80.0,18,304.4,80.0,0 0 0 0,Fit between front and rear rails; assemble frame square before fixing to carcass,Plinth_End_L001
+C027,Tower_Right_Shelves,Plinth_End_R,1,Woodtek double-face,304.4,80.0,18,304.4,80.0,0 0 0 0,Fit between front and rear rails; assemble frame square before fixing to carcass,Plinth_End_R001
+C028,Tower_Right_Shelves,Side_L,1,Woodtek double-face,2000.0,409,18,2000.0,408,1 0 0 0,"Plain rectangular side; front set back 25 mm for square door grip; Surface LED on wardrobe face 900 mm, Z710 to 1610, centreline 56 mm from cabinet front",Side_L001
+C029,Tower_Right_Shelves,Side_R,1,Woodtek double-face,2000.0,434,18,2000.0,433,1 0 0 0,,Side_R001
+C030,Tower_Right_Shelves,Bottom,1,Woodtek double-face,434,354,18,434,354,0 0 0 0,,Bottom001
+C031,Tower_Right_Shelves,Top,1,Woodtek double-face,434,354,18,433,354,0 0 1 0,,Top001
+C032,Tower_Right_Shelves,Back,1,Woodtek double-face,2000.0,390.0,18,2000.0,390.0,0 0 0 0,,Back001
+C033,Tower_Right_Shelves,Shelf_1,1,Woodtek double-face,414,354,18,413,354,0 0 1 0,,Shelf_1
+C034,Tower_Right_Shelves,Shelf_2,1,Woodtek double-face,414,354,18,413,354,0 0 1 0,,Shelf_2
+C035,Tower_Right_Shelves,Shelf_Above_Rail,1,Woodtek double-face,414,354,18,413,354,0 0 1 0,,Shelf_Above_Rail
+C036,Wardrobe Right Hanging,Door,1,Woodtek double-face,1972.0,377.0,18,1970.0,375.0,1 1 1 1,Square pull edge; edge-band exposed edges,Door001
+C037,Centre_TV_Makeup,Back_Panel_L,1,Woodtek double-face,2080.0,650.0,18,2080.0,650.0,0 0 0 0,Surface mirror frame. Trial-fit clips and leads. No drilling until actual set arrives.,Back_Panel_L
+C038,Centre_TV_Makeup,Back_Panel_R,1,Woodtek double-face,2080.0,650.0,18,2080.0,650.0,0 0 0 0,Surface mirror frame. Trial-fit clips and leads. No drilling until actual set arrives.,Back_Panel_R
+C039,Centre_TV_Makeup,TV_Ledge,1,Woodtek double-face,1300.0,452.0,18,1300.0,451.0,1 0 0 0,Full 18 mm section. Plain underside with four supporting ribs. No light or groove.,TV_Ledge
+C040,Centre_TV_Makeup,Table_Top,1,Woodtek double-face,1300.0,452.0,18,1300.0,451.0,1 0 0 0,,Table_Top
+C041,Centre_TV_Makeup,Table_Drawer_Front,1,Woodtek double-face,796.0,78.0,18,794.0,76.0,1 1 1 1,Square edges. Band all four sides. Moving grip.,Table_Drawer_Square_Front
+C042,Centre_TV_Makeup,Table_Drawer_Side_L,1,Woodtek double-face,382.0,88.0,18,382.0,87.0,1 0 0 0,Band the top long edge.,Table_Drawer_Side_L
+C043,Centre_TV_Makeup,Table_Drawer_Side_R,1,Woodtek double-face,382.0,88.0,18,382.0,87.0,1 0 0 0,Band the top long edge.,Table_Drawer_Side_R
+C044,Centre_TV_Makeup,Table_Drawer_Back,1,Woodtek double-face,738.6,88.0,18,738.6,87.0,1 0 0 0,Band the top long edge.,Table_Drawer_Back
+C045,Centre_TV_Makeup,Table_Drawer_Bottom,1,ACP scrap,737.6,363.0,3,737.6,363.0,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Table_Drawer_Bottom
+C046,Drawer_Tower,Plinth_Front,1,Woodtek double-face,500.0,70.0,18,500.0,70.0,0 0 0 0,Full-width rail; fasten both end ties to this rail. 70 mm plinth leaves a 10 mm gap below the desktop. Fit the tower upright.,Plinth_Front002
+C047,Drawer_Tower,Plinth_Back,1,Woodtek double-face,500.0,70.0,18,500.0,70.0,0 0 0 0,Full-width rail; fasten both end ties to this rail. 70 mm plinth leaves a 10 mm gap below the desktop. Fit the tower upright.,Plinth_Back002
+C048,Drawer_Tower,Plinth_End_L,1,Woodtek double-face,304.4,70.0,18,304.4,70.0,0 0 0 0,Fit between front and rear rails; assemble frame square before fixing to carcass. 70 mm plinth leaves a 10 mm gap below the desktop. Fit the tower upright.,Plinth_End_L002
+C049,Drawer_Tower,Plinth_End_R,1,Woodtek double-face,304.4,70.0,18,304.4,70.0,0 0 0 0,Fit between front and rear rails; assemble frame square before fixing to carcass. 70 mm plinth leaves a 10 mm gap below the desktop. Fit the tower upright.,Plinth_End_R002
+C050,Drawer_Tower,Side_L,1,Woodtek double-face,620.4,434,18,620.4,433,1 0 0 0,,Side_L002
+C051,Drawer_Tower,Side_R,1,Woodtek double-face,620.4,434,18,620.4,433,1 0 0 0,,Side_R002
+C052,Drawer_Tower,Bottom,1,Woodtek double-face,464,434,18,464,434,0 0 0 0,,Bottom002
+C053,Drawer_Tower,Top,1,Woodtek double-face,464,392,18,464,391,1 0 0 0,Straight edge 60 mm behind drawer face.,Top002_Recessed
+C054,Drawer_Tower,Drawer_Front,1,Woodtek double-face,497.0,182.8,18,495.0,180.8,1 1 1 1,Square edges. Band all four sides. Moving grip.,Drawer_1_Square_Front
+C055,Drawer_Tower,Drawer_Side_L,1,Woodtek double-face,382.0,180.7,18,382.0,179.7,1 0 0 0,Band the top long edge.,Drawer_1_Side_L001
+C056,Drawer_Tower,Drawer_Side_R,1,Woodtek double-face,382.0,180.7,18,382.0,179.7,1 0 0 0,Band the top long edge.,Drawer_1_Side_R001
+C057,Drawer_Tower,Drawer_Back,1,Woodtek double-face,402.6,180.7,18,402.6,179.7,1 0 0 0,Band the top long edge.,Drawer_1_Back001
+C058,Drawer_Tower,Drawer_Bottom,1,ACP scrap,401.6,363.0,3,401.6,363.0,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Drawer_1_Bottom001
+C059,Drawer_Tower,Drawer_Front,1,Woodtek double-face,497.0,182.8,18,495.0,180.8,1 1 1 1,Square edges. Band all four sides. Moving grip.,Drawer_2_Square_Front
+C060,Drawer_Tower,Drawer_Side_L,1,Woodtek double-face,382.0,198.8,18,382.0,197.8,1 0 0 0,Band the top long edge.,Drawer_2_Side_L001
+C061,Drawer_Tower,Drawer_Side_R,1,Woodtek double-face,382.0,198.8,18,382.0,197.8,1 0 0 0,Band the top long edge.,Drawer_2_Side_R001
+C062,Drawer_Tower,Drawer_Back,1,Woodtek double-face,402.6,198.8,18,402.6,197.8,1 0 0 0,Band the top long edge.,Drawer_2_Back001
+C063,Drawer_Tower,Drawer_Bottom,1,ACP scrap,401.6,363.0,3,401.6,363.0,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Drawer_2_Bottom001
+C064,Drawer_Tower,Drawer_Front,1,Woodtek double-face,497.0,181.3,18,495.0,179.3,1 1 1 1,Square edges. Band all four sides. Moving grip.,Drawer_3_Square_Front
+C065,Drawer_Tower,Drawer_Side_L,1,Woodtek double-face,382.0,177.7,18,382.0,176.7,1 0 0 0,Band the top long edge.,Drawer_3_Side_L
+C066,Drawer_Tower,Drawer_Side_R,1,Woodtek double-face,382.0,177.7,18,382.0,176.7,1 0 0 0,Band the top long edge.,Drawer_3_Side_R
+C067,Drawer_Tower,Drawer_Back,1,Woodtek double-face,402.6,177.7,18,402.6,176.7,1 0 0 0,Band the top long edge.,Drawer_3_Back
+C068,Drawer_Tower,Drawer_Bottom,1,ACP scrap,401.6,363.0,3,401.6,363.0,0 0 0 0,ACP. 0.5 per edge trial gap. Deburr and retain.,Drawer_3_Bottom
+C069,Centre_TV_Makeup,Divider,1,Woodtek double-face,563.6,452.0,18,563.6,451.0,1 0 0 0,Plain divider. Band front. Mirror frame mounts on back panels.,Divider
+C070,Centre_TV_Makeup,Makeup_Shelf_1,1,Woodtek double-face,482.0,300,18,482.0,299,1 0 0 0,,Makeup_Shelf_1
+C071,Centre_TV_Makeup,Makeup_Shelf_2,1,Woodtek double-face,482.0,300,18,482.0,299,1 0 0 0,,Makeup_Shelf_2
+C072,Top_Box_Left,Side_L,1,Woodtek double-face,434,300.0,18,433,300.0,0 0 1 0,,Side_L003
+C073,Top_Box_Left,Side_R,1,Woodtek double-face,434,300.0,18,433,300.0,0 0 1 0,,Side_R003
+C074,Top_Box_Left,Bottom,1,Woodtek double-face,409,354,18,409,354,0 0 0 0,Plain front setback 25 mm for square door grip,Bottom003
+C075,Top_Box_Left,Top,1,Woodtek double-face,434,354,18,433,354,0 0 1 0,,Top003
+C076,Top_Box_Left,Back,1,Woodtek double-face,390.0,300.0,18,390.0,300.0,0 0 0 0,,Back002
+C077,Top_Box_Left,Door_1,1,Woodtek double-face,377.0,297.0,18,375.0,295.0,1 1 1 1,Square pull edge; edge-band exposed edges,Door_1
+C078,Top_Box_Centre,Side_L,1,Woodtek double-face,434,300.0,18,433,300.0,0 0 1 0,,Side_L004
+C079,Top_Box_Centre,Side_R,1,Woodtek double-face,434,300.0,18,433,300.0,0 0 1 0,,Side_R004
+C080,Top_Box_Centre,Bottom,1,Woodtek double-face,1264,409,18,1264,409,0 0 0 0,Plain front setback 25 mm for square door grip,Bottom004
+C081,Top_Box_Centre,Top,1,Woodtek double-face,1264,434,18,1264,433,1 0 0 0,,Top004
+C082,Top_Box_Centre,Back,1,Woodtek double-face,1300.0,300.0,18,1300.0,300.0,0 0 0 0,,Back003
+C083,Top_Box_Centre,Centre_Top_Divider_1,1,Woodtek double-face,434,264,18,433,264,0 0 1 0,HPL both faces; edge-band front; full height between top and bottom,Centre_Top_Divider_1
+C084,Top_Box_Centre,Door_1,1,Woodtek double-face,647.0,297.0,18,645.0,295.0,1 1 1 1,Square pull edge; edge-band exposed edges,Door_001
+C085,Top_Box_Centre,Door_2,1,Woodtek double-face,647.0,297.0,18,645.0,295.0,1 1 1 1,Square pull edge; edge-band exposed edges,Door_2
+C086,Top_Box_Right,Side_L,1,Woodtek double-face,434,300.0,18,433,300.0,0 0 1 0,,Side_L005
+C087,Top_Box_Right,Side_R,1,Woodtek double-face,434,300.0,18,433,300.0,0 0 1 0,,Side_R005
+C088,Top_Box_Right,Bottom,1,Woodtek double-face,409,354,18,409,354,0 0 0 0,Plain front setback 25 mm for square door grip,Bottom005
+C089,Top_Box_Right,Top,1,Woodtek double-face,434,354,18,433,354,0 0 1 0,,Top005
+C090,Top_Box_Right,Back,1,Woodtek double-face,390.0,300.0,18,390.0,300.0,0 0 0 0,,Back004
+C091,Top_Box_Right,Door_1,1,Woodtek double-face,377.0,297.0,18,375.0,295.0,1 1 1 1,Square pull edge; edge-band exposed edges,Door_002
+C092,Scribe_Strips,Scribe_Right_Wall,1,Woodtek double-face,2390.0,10.0,18,2390.0,10.0,0 0 0 0,,Scribe_Right_Wall
+C093,Scribe_Strips,Scribe_Ceiling,1,Woodtek double-face,2080.0,10.0,18,2080.0,10.0,0 0 0 0,,Scribe_Ceiling
+C102,Centre_TV_Makeup,Table_Drawer_Grip_Strip,1,Woodtek double-face,738.6,42.0,18,738.6,41.0,1 0 0 0,Moving rear web. Band top.,Table_Drawer_Grip_Strip
+C103,Drawer_Tower,Drawer_1_Grip_Strip,1,Woodtek double-face,402.6,42.0,18,402.6,41.0,1 0 0 0,Moving rear web. Band top.,Drawer_1_Grip_Strip
+C104,Drawer_Tower,Drawer_2_Grip_Strip,1,Woodtek double-face,402.6,42.0,18,402.6,41.0,1 0 0 0,Moving rear web. Band top.,Drawer_2_Grip_Strip
+C105,Drawer_Tower,Drawer_3_Grip_Strip,1,Woodtek double-face,402.6,42.0,18,402.6,41.0,1 0 0 0,Moving rear web. Band top.,Drawer_3_Grip_Strip
+M01,Centre_TV_Makeup,Table_Drawer_Grip_Return,1,Woodtek double-face,738.6,42,18,738.6,42,0 0 0 0,Moving lower return. Attach to front and web.,Table_Drawer_Grip_Return
+M02,Drawer_Tower,Drawer_1_Grip_Return,1,Woodtek double-face,402.6,42,18,402.6,42,0 0 0 0,Moving lower return. Attach to front and web.,Drawer_1_Grip_Return
+M03,Drawer_Tower,Drawer_2_Grip_Return,1,Woodtek double-face,402.6,42,18,402.6,42,0 0 0 0,Moving lower return. Attach to front and web.,Drawer_2_Grip_Return
+M04,Drawer_Tower,Drawer_3_Grip_Return,1,Woodtek double-face,402.6,42,18,402.6,42,0 0 0 0,Moving lower return. Attach to front and web.,Drawer_3_Grip_Return
+P1B,Wardrobe_Left_Hanging,Drawer_1_Bearer_B,1,Woodtek double-face,253.0,20,18,253.0,20,0 0 0 0,Flat perimeter support for C016,Drawer_1_Bearer_B
+P1F,Wardrobe_Left_Hanging,Drawer_1_Bearer_F,1,Woodtek double-face,253.0,20,18,253.0,20,0 0 0 0,Flat perimeter support for C016,Drawer_1_Bearer_F
+P1L,Wardrobe_Left_Hanging,Drawer_1_Bearer_L,1,Woodtek double-face,364.0,20,18,364.0,20,0 0 0 0,Flat perimeter support for C016,Drawer_1_Bearer_L
+P1R,Wardrobe_Left_Hanging,Drawer_1_Bearer_R,1,Woodtek double-face,364.0,20,18,364.0,20,0 0 0 0,Flat perimeter support for C016,Drawer_1_Bearer_R
+P2B,Wardrobe_Left_Hanging,Drawer_2_Bearer_B,1,Woodtek double-face,253.0,20,18,253.0,20,0 0 0 0,Flat perimeter support for C021,Drawer_2_Bearer_B
+P2F,Wardrobe_Left_Hanging,Drawer_2_Bearer_F,1,Woodtek double-face,253.0,20,18,253.0,20,0 0 0 0,Flat perimeter support for C021,Drawer_2_Bearer_F
+P2L,Wardrobe_Left_Hanging,Drawer_2_Bearer_L,1,Woodtek double-face,364.0,20,18,364.0,20,0 0 0 0,Flat perimeter support for C021,Drawer_2_Bearer_L
+P2R,Wardrobe_Left_Hanging,Drawer_2_Bearer_R,1,Woodtek double-face,364.0,20,18,364.0,20,0 0 0 0,Flat perimeter support for C021,Drawer_2_Bearer_R
+P3B,Centre_TV_Makeup,Table_Drawer_Bearer_B,1,Woodtek double-face,698.6,20,18,698.6,20,0 0 0 0,Flat perimeter support for C045,Table_Drawer_Bearer_B
+P3F,Centre_TV_Makeup,Table_Drawer_Bearer_F,1,Woodtek double-face,698.6,20,18,698.6,20,0 0 0 0,Flat perimeter support for C045,Table_Drawer_Bearer_F
+P3L,Centre_TV_Makeup,Table_Drawer_Bearer_L,1,Woodtek double-face,364.0,20,18,364.0,20,0 0 0 0,Flat perimeter support for C045,Table_Drawer_Bearer_L
+P3R,Centre_TV_Makeup,Table_Drawer_Bearer_R,1,Woodtek double-face,364.0,20,18,364.0,20,0 0 0 0,Flat perimeter support for C045,Table_Drawer_Bearer_R
+P4B,Drawer_Tower,Drawer_1_Bearer_B,1,Woodtek double-face,362.6,20,18,362.6,20,0 0 0 0,Flat perimeter support for C058,Drawer_1_Bearer_B001
+P4F,Drawer_Tower,Drawer_1_Bearer_F,1,Woodtek double-face,362.6,20,18,362.6,20,0 0 0 0,Flat perimeter support for C058,Drawer_1_Bearer_F001
+P4L,Drawer_Tower,Drawer_1_Bearer_L,1,Woodtek double-face,364.0,20,18,364.0,20,0 0 0 0,Flat perimeter support for C058,Drawer_1_Bearer_L001
+P4R,Drawer_Tower,Drawer_1_Bearer_R,1,Woodtek double-face,364.0,20,18,364.0,20,0 0 0 0,Flat perimeter support for C058,Drawer_1_Bearer_R001
+P5B,Drawer_Tower,Drawer_2_Bearer_B,1,Woodtek double-face,362.6,20,18,362.6,20,0 0 0 0,Flat perimeter support for C063,Drawer_2_Bearer_B001
+P5F,Drawer_Tower,Drawer_2_Bearer_F,1,Woodtek double-face,362.6,20,18,362.6,20,0 0 0 0,Flat perimeter support for C063,Drawer_2_Bearer_F001
+P5L,Drawer_Tower,Drawer_2_Bearer_L,1,Woodtek double-face,364.0,20,18,364.0,20,0 0 0 0,Flat perimeter support for C063,Drawer_2_Bearer_L001
+P5R,Drawer_Tower,Drawer_2_Bearer_R,1,Woodtek double-face,364.0,20,18,364.0,20,0 0 0 0,Flat perimeter support for C063,Drawer_2_Bearer_R001
+P6B,Drawer_Tower,Drawer_3_Bearer_B,1,Woodtek double-face,362.6,20,18,362.6,20,0 0 0 0,Flat perimeter support for C068,Drawer_3_Bearer_B
+P6F,Drawer_Tower,Drawer_3_Bearer_F,1,Woodtek double-face,362.6,20,18,362.6,20,0 0 0 0,Flat perimeter support for C068,Drawer_3_Bearer_F
+P6L,Drawer_Tower,Drawer_3_Bearer_L,1,Woodtek double-face,364.0,20,18,364.0,20,0 0 0 0,Flat perimeter support for C068,Drawer_3_Bearer_L
+P6R,Drawer_Tower,Drawer_3_Bearer_R,1,Woodtek double-face,364.0,20,18,364.0,20,0 0 0 0,Flat perimeter support for C068,Drawer_3_Bearer_R
+R01,Centre_TV_Makeup,TV_Rib_Left_Front,1,Woodtek double-face,800.0,60,18,800.0,59,1 0 0 0,Upright. Check span and end bearing. Band lower edge.,TV_Rib_Left_Front
+R02,Centre_TV_Makeup,TV_Rib_Left_Rear,1,Woodtek double-face,800.0,60,18,800.0,59,1 0 0 0,Upright. Check span and end bearing. Band lower edge.,TV_Rib_Left_Rear
+R03,Centre_TV_Makeup,TV_Rib_Right_Front,1,Woodtek double-face,482.0,60,18,482.0,59,1 0 0 0,Upright. Check span and end bearing. Band lower edge.,TV_Rib_Right_Front
+R04,Centre_TV_Makeup,TV_Rib_Right_Rear,1,Woodtek double-face,482.0,60,18,482.0,59,1 0 0 0,Upright. Check span and end bearing. Band lower edge.,TV_Rib_Right_Rear
+S01,Centre_TV_Makeup,Table_Drawer_Center_Bearer,1,Woodtek double-face,324.0,40,18,324.0,40,0 0 0 0,Flat between front and back bearers. Secure both ends.,Table_Drawer_Center_Bearer

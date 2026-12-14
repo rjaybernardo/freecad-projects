@@ -1,0 +1,96 @@
+Sheet,Number,Grain,Rotated,id,object,part,module,note,finished_l,finished_w,thickness,bands,blank_l,blank_w
+1,1,L along sheet length,False,C092,Scribe_Right_Wall,Scribe_Right_Wall,Scribe_Strips,,2390.0,10.0,18,"[0, 0, 0, 0]",2390.0,10.0
+1,2,L along sheet length,False,C037,Back_Panel_L,Back_Panel_L,Centre_TV_Makeup,Surface mirror frame. Trial-fit clips and leads. No drilling until actual set arrives.,2080.0,650.0,18,"[0, 0, 0, 0]",2080.0,650.0
+1,3,L along sheet length,False,C093,Scribe_Ceiling,Scribe_Ceiling,Scribe_Strips,,2080.0,10.0,18,"[0, 0, 0, 0]",2080.0,10.0
+1,4,L along sheet length,False,C005,Side_L,Side_L,Wardrobe_Left_Hanging,,2000.0,434.0,18,"[1, 0, 0, 0]",2000.0,433.0
+1,5,L along sheet length,False,C041,Table_Drawer_Square_Front,Table_Drawer_Front,Centre_TV_Makeup,Square edges. Band all four sides. Moving grip.,796.0,78.0,18,"[1, 1, 1, 1]",794.0,76.0
+1,6,L along sheet length,False,C044,Table_Drawer_Back,Table_Drawer_Back,Centre_TV_Makeup,Band the top long edge.,738.6,88.0,18,"[1, 0, 0, 0]",738.6,87.0
+1,7,L along sheet length,False,M01,Table_Drawer_Grip_Return,Table_Drawer_Grip_Return,Centre_TV_Makeup,Moving lower return. Attach to front and web.,738.6,42.0,18,"[0, 0, 0, 0]",738.6,42.0
+1,8,L along sheet length,False,C102,Table_Drawer_Grip_Strip,Table_Drawer_Grip_Strip,Centre_TV_Makeup,Moving rear web. Band top.,738.6,42.0,18,"[1, 0, 0, 0]",738.6,41.0
+1,9,L along sheet length,False,C034,Shelf_2,Shelf_2,Tower_Right_Shelves,,414.0,354.0,18,"[0, 0, 1, 0]",413.0,354.0
+1,10,L along sheet length,False,C103,Drawer_1_Grip_Strip,Drawer_1_Grip_Strip,Drawer_Tower,Moving rear web. Band top.,402.6,42.0,18,"[1, 0, 0, 0]",402.6,41.0
+2,1,L along sheet length,False,C038,Back_Panel_R,Back_Panel_R,Centre_TV_Makeup,Surface mirror frame. Trial-fit clips and leads. No drilling until actual set arrives.,2080.0,650.0,18,"[0, 0, 0, 0]",2080.0,650.0
+2,2,L along sheet length,False,C029,Side_R001,Side_R,Tower_Right_Shelves,,2000.0,434.0,18,"[1, 0, 0, 0]",2000.0,433.0
+2,3,L along sheet length,False,C035,Shelf_Above_Rail,Shelf_Above_Rail,Tower_Right_Shelves,,414.0,354.0,18,"[0, 0, 1, 0]",413.0,354.0
+2,4,L along sheet length,False,C104,Drawer_2_Grip_Strip,Drawer_2_Grip_Strip,Drawer_Tower,Moving rear web. Band top.,402.6,42.0,18,"[1, 0, 0, 0]",402.6,41.0
+3,1,L along sheet length,False,C006,Side_R,Side_R,Wardrobe_Left_Hanging,"Plain side. Wardrobe LED only, 900 high at Z710 to 1610, centreline 56 from front.",2000.0,409.0,18,"[1, 0, 0, 0]",2000.0,408.0
+3,2,L along sheet length,False,C028,Side_L001,Side_L,Tower_Right_Shelves,"Plain rectangular side; front set back 25 mm for square door grip; Surface LED on wardrobe face 900 mm, Z710 to 1610, centreline 56 mm from cabinet front",2000.0,409.0,18,"[1, 0, 0, 0]",2000.0,408.0
+3,3,L along sheet length,False,C023,Door,Door,Wardrobe_Left_Hanging,Square pull edge; edge-band exposed edges,1972.0,377.0,18,"[1, 1, 1, 1]",1970.0,375.0
+3,4,L along sheet length,False,C007,Bottom,Bottom,Wardrobe_Left_Hanging,,434.0,354.0,18,"[0, 0, 0, 0]",434.0,354.0
+3,5,L along sheet length,False,C022,Shelf_Above_Drawers,Shelf_Above_Drawers,Wardrobe_Left_Hanging,,414.0,354.0,18,"[0, 0, 1, 0]",413.0,354.0
+3,6,L along sheet length,False,C033,Shelf_1,Shelf_1,Tower_Right_Shelves,,414.0,354.0,18,"[0, 0, 1, 0]",413.0,354.0
+3,7,L along sheet length,False,M02,Drawer_1_Grip_Return,Drawer_1_Grip_Return,Drawer_Tower,Moving lower return. Attach to front and web.,402.6,42.0,18,"[0, 0, 0, 0]",402.6,42.0
+3,8,L along sheet length,False,M03,Drawer_2_Grip_Return,Drawer_2_Grip_Return,Drawer_Tower,Moving lower return. Attach to front and web.,402.6,42.0,18,"[0, 0, 0, 0]",402.6,42.0
+4,1,L along sheet length,False,C009,Back,Back,Wardrobe_Left_Hanging,,2000.0,390.0,18,"[0, 0, 0, 0]",2000.0,390.0
+4,2,L along sheet length,False,C032,Back001,Back,Tower_Right_Shelves,,2000.0,390.0,18,"[0, 0, 0, 0]",2000.0,390.0
+4,3,L along sheet length,False,C036,Door001,Door,Wardrobe Right Hanging,Square pull edge; edge-band exposed edges,1972.0,377.0,18,"[1, 1, 1, 1]",1970.0,375.0
+4,4,L along sheet length,False,C030,Bottom001,Bottom,Tower_Right_Shelves,,434.0,354.0,18,"[0, 0, 0, 0]",434.0,354.0
+4,5,L along sheet length,False,C010,Shelf_Top,Shelf_Top,Wardrobe_Left_Hanging,,414.0,354.0,18,"[0, 0, 1, 0]",413.0,354.0
+4,6,L along sheet length,False,C011,Shelf_Top_2,Shelf_Top_2,Wardrobe_Left_Hanging,,414.0,354.0,18,"[0, 0, 1, 0]",413.0,354.0
+4,7,L along sheet length,False,M04,Drawer_3_Grip_Return,Drawer_3_Grip_Return,Drawer_Tower,Moving lower return. Attach to front and web.,402.6,42.0,18,"[0, 0, 0, 0]",402.6,42.0
+5,1,L along sheet length,False,C039,TV_Ledge,TV_Ledge,Centre_TV_Makeup,Full 18 mm section. Plain underside with four supporting ribs. No light or groove.,1300.0,452.0,18,"[1, 0, 0, 0]",1300.0,451.0
+5,2,L along sheet length,False,C040,Table_Top,Table_Top,Centre_TV_Makeup,,1300.0,452.0,18,"[1, 0, 0, 0]",1300.0,451.0
+5,3,L along sheet length,False,C082,Back003,Back,Top_Box_Centre,,1300.0,300.0,18,"[0, 0, 0, 0]",1300.0,300.0
+5,4,L along sheet length,False,C050,Side_L002,Side_L,Drawer_Tower,,620.4,434.0,18,"[1, 0, 0, 0]",620.4,433.0
+5,5,L along sheet length,False,C051,Side_R002,Side_R,Drawer_Tower,,620.4,434.0,18,"[1, 0, 0, 0]",620.4,433.0
+5,6,L along sheet length,False,C059,Drawer_2_Square_Front,Drawer_Front,Drawer_Tower,Square edges. Band all four sides. Moving grip.,497.0,182.8,18,"[1, 1, 1, 1]",495.0,180.8
+5,7,L along sheet length,False,C071,Makeup_Shelf_2,Makeup_Shelf_2,Centre_TV_Makeup,,482.0,300.0,18,"[1, 0, 0, 0]",482.0,299.0
+5,8,L along sheet length,False,C052,Bottom002,Bottom,Drawer_Tower,,464.0,434.0,18,"[0, 0, 0, 0]",464.0,434.0
+5,9,L along sheet length,False,C072,Side_L003,Side_L,Top_Box_Left,,434.0,300.0,18,"[0, 0, 1, 0]",433.0,300.0
+5,10,L along sheet length,False,C025,Plinth_Back001,Plinth_Back,Tower_Right_Shelves,Full-width rail; fasten both end ties to this rail,390.0,80.0,18,"[0, 0, 0, 0]",390.0,80.0
+5,11,L along sheet length,False,C013,Drawer_1_Side_L,Drawer_Side_L,Wardrobe_Left_Hanging,,382.0,130.0,18,"[1, 0, 0, 0]",382.0,129.0
+6,1,L along sheet length,False,C081,Top004,Top,Top_Box_Centre,,1264.0,434.0,18,"[1, 0, 0, 0]",1264.0,433.0
+6,2,L along sheet length,False,C080,Bottom004,Bottom,Top_Box_Centre,Plain front setback 25 mm for square door grip,1264.0,409.0,18,"[0, 0, 0, 0]",1264.0,409.0
+6,3,L along sheet length,False,C084,Door_001,Door_1,Top_Box_Centre,Square pull edge; edge-band exposed edges,647.0,297.0,18,"[1, 1, 1, 1]",645.0,295.0
+6,4,L along sheet length,False,C085,Door_2,Door_2,Top_Box_Centre,Square pull edge; edge-band exposed edges,647.0,297.0,18,"[1, 1, 1, 1]",645.0,295.0
+6,5,L along sheet length,False,C069,Divider,Divider,Centre_TV_Makeup,Plain divider. Band front. Mirror frame mounts on back panels.,563.6,452.0,18,"[1, 0, 0, 0]",563.6,451.0
+6,6,L along sheet length,False,C046,Plinth_Front002,Plinth_Front,Drawer_Tower,Full-width rail; fasten both end ties to this rail. 70 mm plinth leaves a 10 mm gap below the desktop. Fit the tower upright.,500.0,70.0,18,"[0, 0, 0, 0]",500.0,70.0
+6,7,L along sheet length,False,C047,Plinth_Back002,Plinth_Back,Drawer_Tower,Full-width rail; fasten both end ties to this rail. 70 mm plinth leaves a 10 mm gap below the desktop. Fit the tower upright.,500.0,70.0,18,"[0, 0, 0, 0]",500.0,70.0
+6,8,L along sheet length,False,C054,Drawer_1_Square_Front,Drawer_Front,Drawer_Tower,Square edges. Band all four sides. Moving grip.,497.0,182.8,18,"[1, 1, 1, 1]",495.0,180.8
+6,9,L along sheet length,False,C064,Drawer_3_Square_Front,Drawer_Front,Drawer_Tower,Square edges. Band all four sides. Moving grip.,497.0,181.3,18,"[1, 1, 1, 1]",495.0,179.3
+6,10,L along sheet length,False,C070,Makeup_Shelf_1,Makeup_Shelf_1,Centre_TV_Makeup,,482.0,300.0,18,"[1, 0, 0, 0]",482.0,299.0
+6,11,L along sheet length,False,C053,Top002_Recessed,Top,Drawer_Tower,Straight edge 60 mm behind drawer face.,464.0,392.0,18,"[1, 0, 0, 0]",464.0,391.0
+6,12,L along sheet length,False,C008,Top,Top,Wardrobe_Left_Hanging,,434.0,354.0,18,"[0, 0, 1, 0]",433.0,354.0
+6,13,L along sheet length,False,C067,Drawer_3_Back,Drawer_Back,Drawer_Tower,Band the top long edge.,402.6,177.7,18,"[1, 0, 0, 0]",402.6,176.7
+6,14,L along sheet length,False,C105,Drawer_3_Grip_Strip,Drawer_3_Grip_Strip,Drawer_Tower,Moving rear web. Band top.,402.6,42.0,18,"[1, 0, 0, 0]",402.6,41.0
+6,15,L along sheet length,False,C024,Plinth_Front001,Plinth_Front,Tower_Right_Shelves,Full-width rail; fasten both end ties to this rail,390.0,80.0,18,"[0, 0, 0, 0]",390.0,80.0
+7,1,L along sheet length,False,C031,Top001,Top,Tower_Right_Shelves,,434.0,354.0,18,"[0, 0, 1, 0]",433.0,354.0
+7,2,L along sheet length,False,C075,Top003,Top,Top_Box_Left,,434.0,354.0,18,"[0, 0, 1, 0]",433.0,354.0
+7,3,L along sheet length,False,C089,Top005,Top,Top_Box_Right,,434.0,354.0,18,"[0, 0, 1, 0]",433.0,354.0
+7,4,L along sheet length,False,C073,Side_R003,Side_R,Top_Box_Left,,434.0,300.0,18,"[0, 0, 1, 0]",433.0,300.0
+7,5,L along sheet length,False,C078,Side_L004,Side_L,Top_Box_Centre,,434.0,300.0,18,"[0, 0, 1, 0]",433.0,300.0
+7,6,L along sheet length,False,C079,Side_R004,Side_R,Top_Box_Centre,,434.0,300.0,18,"[0, 0, 1, 0]",433.0,300.0
+7,7,L along sheet length,False,C086,Side_L005,Side_L,Top_Box_Right,,434.0,300.0,18,"[0, 0, 1, 0]",433.0,300.0
+7,8,L along sheet length,False,C087,Side_R005,Side_R,Top_Box_Right,,434.0,300.0,18,"[0, 0, 1, 0]",433.0,300.0
+7,9,L along sheet length,False,C083,Centre_Top_Divider_1,Centre_Top_Divider_1,Top_Box_Centre,HPL both faces; edge-band front; full height between top and bottom,434.0,264.0,18,"[0, 0, 1, 0]",433.0,264.0
+7,10,L along sheet length,False,C074,Bottom003,Bottom,Top_Box_Left,Plain front setback 25 mm for square door grip,409.0,354.0,18,"[0, 0, 0, 0]",409.0,354.0
+7,11,L along sheet length,False,C088,Bottom005,Bottom,Top_Box_Right,Plain front setback 25 mm for square door grip,409.0,354.0,18,"[0, 0, 0, 0]",409.0,354.0
+7,12,L along sheet length,False,C062,Drawer_2_Back001,Drawer_Back,Drawer_Tower,Band the top long edge.,402.6,198.8,18,"[1, 0, 0, 0]",402.6,197.8
+7,13,L along sheet length,False,C057,Drawer_1_Back001,Drawer_Back,Drawer_Tower,Band the top long edge.,402.6,180.7,18,"[1, 0, 0, 0]",402.6,179.7
+7,14,L along sheet length,False,C076,Back002,Back,Top_Box_Left,,390.0,300.0,18,"[0, 0, 0, 0]",390.0,300.0
+7,15,L along sheet length,False,C090,Back004,Back,Top_Box_Right,,390.0,300.0,18,"[0, 0, 0, 0]",390.0,300.0
+7,16,L along sheet length,False,C001,Plinth_Front,Plinth_Front,Wardrobe_Left_Hanging,Full-width rail; fasten both end ties to this rail,390.0,80.0,18,"[0, 0, 0, 0]",390.0,80.0
+7,17,L along sheet length,False,C002,Plinth_Back,Plinth_Back,Wardrobe_Left_Hanging,Full-width rail; fasten both end ties to this rail,390.0,80.0,18,"[0, 0, 0, 0]",390.0,80.0
+7,18,L along sheet length,False,C060,Drawer_2_Side_L001,Drawer_Side_L,Drawer_Tower,Band the top long edge.,382.0,198.8,18,"[1, 0, 0, 0]",382.0,197.8
+7,19,L along sheet length,False,C061,Drawer_2_Side_R001,Drawer_Side_R,Drawer_Tower,Band the top long edge.,382.0,198.8,18,"[1, 0, 0, 0]",382.0,197.8
+7,20,L along sheet length,False,C055,Drawer_1_Side_L001,Drawer_Side_L,Drawer_Tower,Band the top long edge.,382.0,180.7,18,"[1, 0, 0, 0]",382.0,179.7
+7,21,L along sheet length,False,C056,Drawer_1_Side_R001,Drawer_Side_R,Drawer_Tower,Band the top long edge.,382.0,180.7,18,"[1, 0, 0, 0]",382.0,179.7
+7,22,L along sheet length,False,C065,Drawer_3_Side_L,Drawer_Side_L,Drawer_Tower,Band the top long edge.,382.0,177.7,18,"[1, 0, 0, 0]",382.0,176.7
+7,23,L along sheet length,False,C066,Drawer_3_Side_R,Drawer_Side_R,Drawer_Tower,Band the top long edge.,382.0,177.7,18,"[1, 0, 0, 0]",382.0,176.7
+7,24,L along sheet length,False,C012,Drawer_1_Front,Drawer_Front,Wardrobe_Left_Hanging,Square pull edge; edge-band exposed edges,350.0,145.0,18,"[1, 1, 1, 1]",348.0,143.0
+7,25,L along sheet length,False,C017,Drawer_2_Front,Drawer_Front,Wardrobe_Left_Hanging,Square pull edge; edge-band exposed edges,350.0,145.0,18,"[1, 1, 1, 1]",348.0,143.0
+7,26,L along sheet length,False,C004,Plinth_End_R,Plinth_End_R,Wardrobe_Left_Hanging,Fit between front and rear rails; assemble frame square before fixing to carcass,304.4,80.0,18,"[0, 0, 0, 0]",304.4,80.0
+7,27,L along sheet length,False,C026,Plinth_End_L001,Plinth_End_L,Tower_Right_Shelves,Fit between front and rear rails; assemble frame square before fixing to carcass,304.4,80.0,18,"[0, 0, 0, 0]",304.4,80.0
+7,28,L along sheet length,False,C027,Plinth_End_R001,Plinth_End_R,Tower_Right_Shelves,Fit between front and rear rails; assemble frame square before fixing to carcass,304.4,80.0,18,"[0, 0, 0, 0]",304.4,80.0
+7,29,L along sheet length,False,C048,Plinth_End_L002,Plinth_End_L,Drawer_Tower,Fit between front and rear rails; assemble frame square before fixing to carcass. 70 mm plinth leaves a 10 mm gap below the desktop. Fit the tower upright.,304.4,70.0,18,"[0, 0, 0, 0]",304.4,70.0
+7,30,L along sheet length,False,C049,Plinth_End_R002,Plinth_End_R,Drawer_Tower,Fit between front and rear rails; assemble frame square before fixing to carcass. 70 mm plinth leaves a 10 mm gap below the desktop. Fit the tower upright.,304.4,70.0,18,"[0, 0, 0, 0]",304.4,70.0
+8,1,L along sheet length,False,C014,Drawer_1_Side_R,Drawer_Side_R,Wardrobe_Left_Hanging,,382.0,130.0,18,"[1, 0, 0, 0]",382.0,129.0
+8,2,L along sheet length,False,C018,Drawer_2_Side_L,Drawer_Side_L,Wardrobe_Left_Hanging,,382.0,130.0,18,"[1, 0, 0, 0]",382.0,129.0
+8,3,L along sheet length,False,C019,Drawer_2_Side_R,Drawer_Side_R,Wardrobe_Left_Hanging,,382.0,130.0,18,"[1, 0, 0, 0]",382.0,129.0
+8,4,L along sheet length,False,C042,Table_Drawer_Side_L,Table_Drawer_Side_L,Centre_TV_Makeup,Band the top long edge.,382.0,88.0,18,"[1, 0, 0, 0]",382.0,87.0
+8,5,L along sheet length,False,C043,Table_Drawer_Side_R,Table_Drawer_Side_R,Centre_TV_Makeup,Band the top long edge.,382.0,88.0,18,"[1, 0, 0, 0]",382.0,87.0
+8,6,L along sheet length,False,C077,Door_1,Door_1,Top_Box_Left,Square pull edge; edge-band exposed edges,377.0,297.0,18,"[1, 1, 1, 1]",375.0,295.0
+8,7,L along sheet length,False,C091,Door_002,Door_1,Top_Box_Right,Square pull edge; edge-band exposed edges,377.0,297.0,18,"[1, 1, 1, 1]",375.0,295.0
+8,8,L along sheet length,False,C003,Plinth_End_L,Plinth_End_L,Wardrobe_Left_Hanging,Fit between front and rear rails; assemble frame square before fixing to carcass,304.4,80.0,18,"[0, 0, 0, 0]",304.4,80.0
+8,9,L along sheet length,False,C015,Drawer_1_Back,Drawer_Back,Wardrobe_Left_Hanging,,293.0,130.0,18,"[1, 0, 0, 0]",293.0,129.0
+8,10,L along sheet length,False,C020,Drawer_2_Back,Drawer_Back,Wardrobe_Left_Hanging,,293.0,130.0,18,"[1, 0, 0, 0]",293.0,129.0

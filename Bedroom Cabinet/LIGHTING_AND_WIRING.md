@@ -1,3 +1,24 @@
+# Bedroom lighting
+
+## Cabinet v22 lighting
+
+**Leave the TV ledge C039 solid.** Do not route a light into the ledge, divider or mirror-bay sides. Use four front-facing diffused bars around the 680 × 450 glass. Fit to the back panels with 2 mm around the mirror. A trial 16 × 8 mm surface profile gives an outside frame of 716 × 486 mm and 14 mm clearance above. Fit the two 454 mm uprights between the two 716 mm rails. Confirm the diffuser and cap details before cutting. Keep clips clear of the joint between the backs.
+
+| Candidate order | Qty | Confirm before checkout |
+|---|---:|---|
+| Mirror, constant light, four cuttable 80 cm branches | 1 kit | One manual switch, no motion timer, neutral 4000 K and CRI ≥90 preferred. Four leads must reach the corners. |
+| Wardrobes, one cuttable 1 m door kit per side | 2 kits | Independent door-open ON and closed OFF, 900 mm runs. The seller screenshots do not establish this option. |
+| Mirror aluminum profile with opal cover | 3 × 1 m | Only if absent from kit. Check strip, connector exit and cover against the trial 12 × 5 mm internal space. |
+| Wardrobe profile with cover | 2 × 1 m | Only if absent. Check the separate 10 × 6 mm outer envelope and actual internal width. |
+
+The 80 cm option appears in the supplied screenshot. The displayed ₱263 is for 60 cm warm light. Confirm the 80 cm quote. Strip cuts must follow actual marks. Trial targets are 700 and 450 mm only if the kit permits those cuts and the cable exits fit. Leave corner space for end connections. Check the manufacturer's dimensional drawings before buying profiles.
+
+**Routing proposal.** Run the mirror leads along the outside of the frame in a removable cover toward the right shelves. Check actual connector dimensions, bend space and lead reach before making any pass-through. Keep each wardrobe sensor independent and check door alignment and hinge sweep. Test the mirror with both doors shut. Reserve ventilated, accessible space for compatible supplied adapters, with each control reachable. Verify input rating, output voltage, total load and plug type against the kit labels. No driver, wire route or holes have been finalized.
+
+**Ask the seller** — 常亮款四层每层80厘米，能否四条同时手动开关？有4000K、显色指数Ra≥90的吗？请提供灯带宽度、厚度、可裁剪间距、接头尺寸、每条引线长度和电源铭牌照片。另需两套独立门控灯，每套一米，开门亮、关门灭，可裁到90厘米吗？是否包含铝槽、扩散罩、门控开关和电源？
+
+## Earlier lighting references
+
 # Cabinet LED lighting — bed v8 / TV and makeup cabinet v9
 
 ## Cabinet v15 LED placement

@@ -1,6 +1,34 @@
 # FreeCAD bedroom projects — start here
 
-## Current wardrobe and makeup cabinet v21
+## Current wardrobe and makeup cabinet v22
+
+| Complete cabinet | Wardrobe interior |
+| --- | --- |
+| ![Complete cabinet](Bedroom%20Cabinet/screenshots/cabinet_v22/Cabinet_v22_Exterior.png) | ![Wardrobe interior](Bedroom%20Cabinet/screenshots/cabinet_v22/Cabinet_v22_Interior.png) |
+
+| Mirror frame | Mirror below plain TV ledge |
+| --- | --- |
+| ![Mirror frame](Bedroom%20Cabinet/screenshots/cabinet_v22/Cabinet_v22_Mirror.png) | ![Mirror below plain TV ledge](Bedroom%20Cabinet/screenshots/cabinet_v22/Cabinet_v22_Lighting.png) |
+
+| Six ACP bottoms | Vanity underside and centre support |
+| --- | --- |
+| ![Six ACP bottoms](Bedroom%20Cabinet/screenshots/cabinet_v22/Cabinet_v22_Drawers.png) | ![Vanity underside and centre support](Bedroom%20Cabinet/screenshots/cabinet_v22/Cabinet_v22_Vanity_Base.png) |
+
+| Woodtek TV ribs | Full-height drawers and moving grips |
+| --- | --- |
+| ![Woodtek TV ribs](Bedroom%20Cabinet/screenshots/cabinet_v22/Cabinet_v22_TV_Ribs.png) | ![Full-height drawers and moving grips](Bedroom%20Cabinet/screenshots/cabinet_v22/Cabinet_v22_Grips.png) |
+
+[FreeCAD v22](Bedroom%20Cabinet/models/cabinet/Bedroom_Cabinet_Modern_v22.FCStd) · [Makeup only · 3 sheets](Bedroom%20Cabinet/workshop/cabinet/v22_per_sheet/Makeup_Only.pdf) · [Workshop packet](Bedroom%20Cabinet/workshop/cabinet/v22_per_sheet/Cabinet_v22_Workshop.pdf) · [Panel list](Bedroom%20Cabinet/schedules/cabinet/cut_list_v22.csv) · [Hardware](Bedroom%20Cabinet/schedules/cabinet/hardware_cabinet_v22.csv) · [Offcuts](Bedroom%20Cabinet/workshop/cabinet/v22_per_sheet/Offcut_List.pdf)
+
+[LED order sheet](Bedroom%20Cabinet/workshop/cabinet/v22_per_sheet/LED_Order.pdf) · [Full build · 8 sheets](Bedroom%20Cabinet/workshop/cabinet/v22_per_sheet/Full_Build/Full_Build.pdf)
+
+**Bed cabinet finished. Wardrobe, TV and makeup build unstarted.** The TV ledge stays solid. Four constant-light strips frame the mirror, controlled separately from the two wardrobe door sensors. See the order sheet for unverified kit and profile dimensions.
+
+ All six cabinet drawers use 3 mm ACP on 18 mm Woodtek perimeter strips. S01 runs 324 mm between crosspieces beneath one continuous vanity bottom. Four upright Woodtek ribs support the TV ledge. The four square makeup fronts carry their own recessed grips, occupying the first 42 mm of each box. Compared with v19 the full-height sides restore 40.4 mm in the vanity and top box and 80 mm in each lower box. Keep the 10 mm gap above the tower open.
+
+**Before cutting** measure the stock. All wood uses the same 18 mm finished double-faced Woodtek plyboard. Measure the sheet including both faces. Clear heights above the ACP are 67 mm in the vanity and 159.7, 177.8 and 156.7 mm in the tower from bottom to top. Check slide mounting, ACP support and retention, TV bearing, ventilation and anchoring before use. The separate three-sheet plan covers the TV and makeup centre and drawer tower including their wood supports. Excludes overhead cabinets, scribes and wardrobes. Do not combine it with the eight-sheet plan. The separate bed remains v9.
+
+## History — wardrobe and makeup cabinet v21
 
 **[Full build · 8 sheets](Bedroom%20Cabinet/workshop/cabinet/v21_per_sheet/Full_Build/Full_Build.pdf)** — Start here. All 124 Woodtek pieces fit, including the supports and scribes. Use leftover 3 mm ACP separately for the six drawer bottoms. The three-sheet layout is an alternative for a subset only.
 
