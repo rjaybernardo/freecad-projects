@@ -1,0 +1,124 @@
+import FreeCAD as App, FreeCADGui as Gui, tempfile,shutil,traceback
+from pathlib import Path
+from runpy import run_path
+from PySide import QtCore
+root=Path(__file__).resolve().parents[1]
+out=root/'screenshots/cabinet_v25'
+out.mkdir(exist_ok=True)
+from pivy import coin
+def capture(doc, filename, eye, width=1600, height=1200, output=out):
+    view = Gui.activeDocument().activeView()
+    view.setCameraType('Orthographic')
+    direction = App.Vector(*eye)
+    direction.normalize()
+    right = App.Vector(0, 0, 1).cross(direction)
+    right.normalize()
+    up = direction.cross(right)
+    bounds = App.BoundBox()
+    for obj in doc.Objects:
+        if obj.isDerivedFrom('Part::Feature') and obj.ViewObject.Visibility:
+            bounds.add(obj.Shape.BoundBox)
+    corners = [App.Vector(x, y, z) for x in (bounds.XMin, bounds.XMax)
+               for y in (bounds.YMin, bounds.YMax) for z in (bounds.ZMin, bounds.ZMax)]
+    projected_w = max(v.dot(right) for v in corners) - min(v.dot(right) for v in corners)
+    projected_h = max(v.dot(up) for v in corners) - min(v.dot(up) for v in corners)
+    distance = bounds.DiagonalLength * 3
+    position = bounds.Center + direction * distance
+    camera = view.getCameraNode()
+    camera.orientation.setValue(coin.SbRotation(*App.Rotation(right, up, direction, 'ZXY').Q))
+    camera.position.setValue(*position)
+    camera.focalDistance.setValue(distance)
+    camera.nearDistance.setValue(1)
+    camera.farDistance.setValue(distance * 3)
+    camera.height.setValue(max(projected_h, projected_w * height / width) * 1.10)
+    Gui.updateGui()
+    view.saveImage(str(output / filename), width, height, 'White')
+
+
+
+def run25():
+    with tempfile.TemporaryDirectory() as tmp:
+        doc=App.openDocument(shutil.copy2(root/'models/cabinet/Bedroom_Cabinet_Modern_v25.FCStd',tmp))
+        try:
+            parts=[o for o in doc.Objects if o.isDerivedFrom('Part::Feature')]
+            room=set(doc.Reference_Room.OutListRecursive)
+            for o in parts:
+                v=o.ViewObject
+                v.Visibility=o not in room
+                v.DisplayMode='Flat Lines'
+                v.LineColor=(.19,.18,.17)
+                color=(.84,.75,.62)
+                n=o.Name
+                if 'Door' in n or 'Front' in n and 'Drawer' in n:color=(.96,.93,.87)
+                if 'Bottom' in n and 'Drawer' in n:color=(.24,.65,.72)
+                if 'Bearer' in n or 'TV_Rib' in n:color=(.93,.49,.17)
+                if 'Grip_Strip' in n:color=(.39,.27,.2)
+                if n.startswith('TV_') and 'Rib' not in n and 'Ledge' not in n:color=(.12,.16,.21)
+                if 'Mirror_4' in n:color=(.72,.82,.85)
+                if 'LED' in n:color=(1.,.90,.62) if 'Diffuser' in n else (.41,.39,.33)
+                if n.startswith('Motion_'):
+                    color=(1.,.85,.48) if 'Diffuser' in n else (.19,.28,.32)
+                    if 'Sensor' in n:color=(.87,.96,1.)
+                v.ShapeColor=color
+            def snap(title,eye):
+                capture(doc,'Cabinet_v25_'+title+'.png',eye,output=out)
+            import csv
+            names={r['Object'] for r in csv.DictReader((root/'schedules/cabinet/cut_list_makeup_v25.csv').open())}
+            def stage(o):
+                return o.Name in names or o.Name.startswith(('TV_Screen','TV_Foot','Mirror_','Motion_D3','Motion_D4','Motion_D5','Motion_D6'))
+            for o in parts:
+                o.Visibility=stage(o)
+                if o.Name in ('Side_R','Side_L001','Vanity_Rear_Rail'):o.ViewObject.ShapeColor=(.74,.54,.34)
+                if 'Drawer' in o.Name and 'Bottom' in o.Name:o.ViewObject.ShapeColor=(.82,.68,.48)
+            snap('Makeup',(.36,-1,.18))
+            for o in parts:
+                o.Visibility=stage(o) and 'Drawer' not in o.Name and not o.Name.startswith(('Motion','TV_Screen','TV_Foot'))
+            snap('Frame',(-.45,-1,.26))
+            for o in parts:
+                o.Visibility=stage(o) and o.Name in ('Vanity_Rear_Rail','Table_Top','Top002_Recessed','Side_L002','Side_R002','Bottom002')
+            snap('Support',(.28,-1,-.62))
+            for o in parts:o.Visibility=o not in room
+            snap('Exterior',(.44,-1,.22))
+            for o in parts:
+                if o.Name.startswith('Door'):o.Visibility=False
+            snap('Interior',(.12,-1,-.11))
+            for o in parts:
+                o.Visibility=(o.Name.startswith('Motion_U') or (o not in room and o.Shape.BoundBox.ZMin>=2079 and not o.Name.startswith(('Door','Scribe'))))
+            snap('Upper_Motion',(.08,-1,-.34))
+            for o in parts:
+                o.Visibility=o.Name.startswith('Motion_W1') or (o in doc.Wardrobe_Left_Hanging.Group and not o.Name.startswith('Door'))
+            snap('Wardrobe_Motion',(-.29,-1,.03))
+            for o in parts:
+                o.Visibility=o.Name.startswith(('TV_Rib','TV_Ledge','TV_Foot','Divider','Mirror_LED_','Makeup_Shelf','Mirror_4mm'))
+            snap('TV_Ribs',(.48,-1,-.68))
+            for o in parts:o.Visibility=o.Name.startswith(('Mirror_LED_','Mirror_4mm'))
+            snap('Mirror',(.16,-1,.07))
+            for o in parts:o.Visibility=o.Name.startswith(('Mirror_LED_','Mirror_4mm','TV_Ledge','TV_Rib','Table_Top','Divider','Makeup_Shelf'))
+            snap('Lighting',(.19,-1,-.08))
+            for o in parts:
+                o.Visibility='Drawer' in o.Name and not o.Name.startswith('Shelf')
+                if o.Name.startswith('Motion_D'):
+                    o.Visibility=True
+                    o.Placement.Base+=App.Vector(0,-[315,90,215,315,90,0][int(o.Name[8])-1],0)
+                elif o.Visibility:
+                    shift=next((v for k,v in [('Table_',215),('Drawer_1_',315),('Drawer_2_',90),('Drawer_3_',0)] if o.Name.startswith(k)),0)
+                    o.Placement.Base+=App.Vector(0,-shift,0)
+            doc.recompute()
+            for o in parts:o.Visibility=stage(o)
+            snap('Open',(-.39,-1,.53))
+            for o in parts:o.Visibility=stage(o) and ('Drawer' in o.Name or o.Name.startswith('Motion'))
+            snap('Drawers',(.31,-1,.88))
+            for o in parts:o.Visibility=o.Name.startswith(('Table_Drawer','Motion_D3'))
+            snap('Drawer_Lamp',(.54,-1,1.5))
+            snap('Vanity_Base',(.35,-1,-1.3))
+            for o in parts:o.Visibility=o in doc.Drawer_Tower.Group or o.Name.startswith(('Table_Drawer','Motion_D3','Motion_D4','Motion_D5','Motion_D6')) or o.Name=='Table_Top'
+            for o in parts:
+                o.Visibility=stage(o) and (o in doc.Drawer_Tower.Group or o.Name.startswith(('Table_Drawer','Motion_D3','Motion_D4','Motion_D5','Motion_D6')) or o.Name in ('Table_Top','Vanity_Rear_Rail'))
+            snap('Grips',(.48,-1,.65))
+        finally:App.closeDocument(doc.Name)
+try:
+    run25()
+    (out/'status.txt').write_text('OK')
+except Exception:
+    (out/'status.txt').write_text(traceback.format_exc())
+if not App.listDocuments():QtCore.QTimer.singleShot(250,Gui.getMainWindow().close)
