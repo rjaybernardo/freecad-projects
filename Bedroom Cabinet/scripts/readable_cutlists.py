@@ -123,19 +123,19 @@ def cut_pages(folder, si, sheet, settings, project):
     count = math.ceil(len(sheet['cuts'])/16)
     for page in range(count):
         svg = start(f'{project.upper()} | SHEET {si:02d} | SAW STEPS {page+1} / {count}',
-                    f'Trim {settings["Trim"]:g} mm each edge first. Kerf = {settings["Kerf"]:g} mm; consumes positive X / Y after coordinate.',
+                    f'Trim {settings["Trim"]:g} mm each edge first. Planned kerf {settings["Kerf"]:g} mm. Place blade on the waste side of the line.',
                     'A4 landscape | 12 pt tables | Follow steps in order | 2026-11-17')
-        label(svg, 10, 34, 'Coordinates from original stock origin. X along stock length; Y along stock width. All in mm.')
-        table_header(svg, [15,15,35,35,25,152], ['Step','Axis','Coordinate','Cut span','Target','Parent region: X / Y / length / width'])
+        label(svg, 10, 34, 'From edge = measure from the current piece’s left (X) or top (Y) edge. X follows sheet length. All in mm.')
+        table_header(svg, [15,15,32,30,27,24,134], ['Step','Axis','From edge','Sheet pos.','Cut span','Target','Parent region: X / Y / length / width'])
         for row, c in enumerate(sheet['cuts'][page*16:(page+1)*16]):
             y = 49+row*8.5
             svg.append(f'<rect x="10" y="{y}" width="277" height="8.5" fill="{"#f1f5f7" if row%2==0 else "white"}"/>')
-            values = [page*16+row+1, c['axis'], f'{c["at"]:g}', f'{c["span"]:g}', c['panel'], ' / '.join(f'{v:g}' for v in c['region'])]
+            values = [page*16+row+1, c['axis'], f'{c["from_edge"]:g}', f'{c["at"]:g}', f'{c["span"]:g}', c['panel'], ' / '.join(f'{v:g}' for v in c['region'])]
             x = 10
-            for width, value in zip([15,15,35,35,25,152], values):
+            for width, value in zip([15,15,32,30,27,24,134], values):
                 label(svg, x+1.5, y+5.7, value)
                 x += width
-        label(svg, 10, 193, 'Label each panel with its target ID immediately. See SawCuts.csv for parent-region names.')
+        label(svg, 10, 193, 'Use sheet positions only for matching kerf. For narrower cuts use From edge. For wider cuts recheck layout.')
         paths.append(save(svg, folder/f'Sheet_{si:02d}_Saw_{page+1:02d}.svg'))
     return paths
 

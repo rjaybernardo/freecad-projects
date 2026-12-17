@@ -55,7 +55,7 @@ for i,(head,notes) in enumerate([
 ('01    Square the frame',['Set C006 and C028 on the floor, 1300 apart inside.','Front edges sit 18 behind the closed drawer faces.','Join both 650 backs. Check diagonals and wall restraint.']),
 ('02    Fit the worktop and tower',['Set D01 against the backs from 620.4 to 700.4 high.','Fit C040 on the ends and rear support. Confirm joints.','Keep 10 clear above the tower. Fit C053 at setback 63.']),
 ('03    Set the TV ledge',['Fit the divider above the tower, 800 from the left inside.','Check all four rib connections and the divider load path.','Verify anchoring, ventilation and TV restraint before loading.']),
-('04    Check stock before cutting',['Each blank assumes 1 band where marked and 4 saw kerf.','Check 18 total including both faces. Layer gauges unknown.','Use the blank column. No added laminate allowance.'])]):
+('04    Check stock before cutting',['Allow 3.2 mm kerf per cut and 1 mm band where marked.','Check 18 total including both faces. Layer gauges unknown.','Use the blank column. No added laminate allowance.'])]):
     y=127+108*i
     t(350,y,head,15,acp,1)
     for j,line in enumerate(notes):t(350,y+23+18*j,line,11)

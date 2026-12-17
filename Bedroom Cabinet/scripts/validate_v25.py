@@ -61,9 +61,15 @@ for name,count in [('Makeup',4),('Remaining',5),('Full',8)]:
             assert p[axis]==float(ref['Blank_'+key])==float(r['blank_'+axis])
         assert p['x']>=5 and p['y']>=5 and p['x']+p['l']<=2435.001 and p['y']+p['w']<=1215.001
     for sheet in sheets:
+        for cut in sheet['cuts']:
+            axis='XY'.index(cut['axis'])
+            ref=next(p for p in sheet['panels'] if p['id']==cut['panel'])
+            assert cut['kerf']==3.2
+            assert cut['from_edge']==ref['lw'[axis]]
+            assert abs(cut['from_edge']+cut['region'][axis]-cut['at'])<.001
         for p,q in itertools.combinations(sheet['panels'],2):
-            assert max(p['x']-q['x']-q['l'],q['x']-p['x']-p['l'],p['y']-q['y']-q['w'],q['y']-p['y']-p['w'])>=3.999
+            assert max(p['x']-q['x']-q['l'],q['x']-p['x']-p['l'],p['y']-q['y']-q['w'],q['y']-p['y']-p['w'])>=3.2-.001
 assert plans['Makeup']=={r['ID'] for r in first}
 assert not plans['Makeup'] & plans['Remaining']
 assert plans['Makeup']|plans['Remaining']==plans['Full']=={r['ID'] for r in full}
-print('PASS • 50 centre + 56 later = 106 panels. Four 350 mm sweeps clear. Fixed grain, 4 mm kerf and 5 mm trim checked.')
+print('PASS • 50 centre + 56 later = 106 panels. Four 350 mm sweeps clear. Fixed grain, 3.2 mm kerf and 5 mm trim checked.')

@@ -2,7 +2,7 @@
 import csv, shutil, tempfile, subprocess, random, json, readable_cutlists
 from pathlib import Path
 from PySide6 import QtCore, QtGui, QtSvg
-DEFAULTS={'StockLength':2440.,'StockWidth':1220.,'Trim':5.,'Kerf':4.,'EdgeBand':1.,'AllowRotation':1}
+DEFAULTS={'StockLength':2440.,'StockWidth':1220.,'Trim':5.,'Kerf':3.2,'EdgeBand':1.,'AllowRotation':1}
 def export_letter(paths, filename):
     writer = QtGui.QPdfWriter(str(filename))
     writer.setResolution(300)
@@ -67,7 +67,7 @@ def nest(panels,settings):
                 if ww>0 and hh>0:s['free'].append({'x':xx,'y':yy,'w':ww,'h':hh,'node':node})
             def cut(axis,at,span,child):
                 region=[x,y,rw,rh] if child=='1' else ([x,y,pw,rh] if vertical else [x,y,rw,ph])
-                s['cuts'].append({'parent':nid if child=='1' else nid+'a','axis':axis,'at':at/10,'span':span/10,'kerf':kerf/10,'panel':p['id'],'region':[v/10 for v in region]})
+                s['cuts'].append({'parent':nid if child=='1' else nid+'a','axis':axis,'from_edge':(at-region[0 if axis=='X' else 1])/10,'at':at/10,'span':span/10,'kerf':kerf/10,'panel':p['id'],'region':[v/10 for v in region]})
             if vertical:
                 if rw>pw:cut('X',x+pw,rh,'1')
                 if rh>ph:cut('Y',y+ph,pw,'2')

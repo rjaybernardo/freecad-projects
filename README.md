@@ -32,7 +32,9 @@ Use **Makeup + Remaining** for separate purchases. The **Full** layout nests the
 
 ## Shop notes
 
-- Use **¾-inch plyboard, 18 mm total including both laminated faces** for all panels and drawer bottoms. Core and individual face thicknesses are unknown. Check total stock thickness and actual band before sawing. All layouts use 2440 × 1220 stock, 5 trim per edge, 4 kerf, 1 band and fixed grain. Cut the **blank** sizes. Each ID is one panel.
+**Blade allowance · 3.2 mm per cut.** The Shopee blade width is unverified. Use the **From edge** column on each fresh piece and keep the kerf on the waste side. Check final blank dimensions, including any last strip. Use sheet coordinates only for a matching kerf. If the blade cuts wider, recheck the layout first. Use these maps and labels together. Match earlier cuts by panel ID.
+
+- Use **¾-inch plyboard, 18 mm total including both laminated faces** for all panels and drawer bottoms. Core and individual face thicknesses are unknown. Check total stock thickness and actual band before sawing. All layouts use 2440 × 1220 stock, 5 trim per edge, 3.2 mm kerf, 1 band and fixed grain. Cut the **blank** sizes. Each ID is one panel.
 - C006 and C028 now stand on the floor, 1300 apart inside. The finished ends are 2080 × 434. Fit the future 372-wide wardrobe plinths outside these shared ends. Use the same two ends for both stages.
 - Fix D01 upright under the desktop against both rear panels. The desktop underside is 700.4 above the floor. Keep 10 clear above the tower. Confirm the side and back connections independently of the tower.
 - Solid bottoms replace the thin inserts and support strips. Fit C045 at 738.6 × 364 and C058, C063 and C068 at 402.6 × 364 each. Set C053 back 63 from the drawer face, leaving 3 behind the moving top grip. All fronts have square, banded edges.
