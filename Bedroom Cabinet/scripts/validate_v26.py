@@ -76,8 +76,18 @@ for name,count in [('Makeup',4),('Remaining',5),('Full',8)]:
         for key,axis in [('L','l'),('W','w')]:
             assert p[axis]==float(ref['Blank_'+key])==float(r['blank_'+axis])
         assert p['x']>=5 and p['y']>=5 and p['x']+p['l']<=2435.001 and p['y']+p['w']<=1215.001
+    if name=='Full':
+        assert sum(len(sheet['cuts']) for sheet in sheets)==171
+        assert sheets[7]['cuts'][0]['panel']=='SPLIT'
+        assert (w/'Full_Cut_Sheets.pdf').read_bytes()==(w/'Plan_B.pdf').read_bytes()
     for sheet in sheets:
         for cut in sheet['cuts']:
+            if cut['panel']=='SPLIT':
+                assert name=='Full' and sheet is sheets[7] and cut is sheet['cuts'][0]
+                assert cut['region']==[5,5,2430,1210] and cut['axis']=='X'
+                assert (cut['from_edge'],cut['at'],cut['span'],cut['kerf'])==(1200,1205,1210,3.2)
+                assert all(p['x']+p['l']<=1205.001 for p in sheet['panels'])
+                continue
             axis='XY'.index(cut['axis'])
             ref=next(p for p in sheet['panels'] if p['id']==cut['panel'])
             assert cut['kerf']==3.2

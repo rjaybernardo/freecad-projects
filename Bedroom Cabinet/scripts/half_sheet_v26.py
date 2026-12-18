@@ -1,4 +1,4 @@
-"""Build the alternate full v26 print packet with freecadcmd. No model edits."""
+"""Build the default full v26 print packet with freecadcmd. No model edits."""
 import csv
 import math
 import shutil
@@ -118,7 +118,7 @@ def index_page(path):
         draw.label(svg, x, y, text, size, font_weight='bold' if bold else 'normal')
     svg.append('<rect x="10" y="32" width="277" height="21" fill="#fff0d9"/>')
     line(14, 40, 'Use uncut stock. Sheet 8 can be a matching 1220 x 1220 half sheet.', 4.8, True)
-    line(14, 48, 'If you started the original v26 layout, continue with that packet. The part locations differ.')
+    line(14, 48, 'Use Plan B for all eight maps. Test the 3.2 mm kerf before cutting. Start on page 2.')
     line(10, 65, 'Sheet index', 5.2, True)
     line(148, 65, 'Sheet 8   /   Full sheet option', 5.2, True)
     for x, text in zip([10, 37, 62, 87, 111], ['Sheet', 'Page', 'Parts', 'Cuts', 'Yield']):
@@ -169,6 +169,10 @@ def marked_pack(folder, number, *args):
                 'On half stock, trim 5 per edge and cut at 1200. Only 6.8 remains on the right. Orange = edge band.').replace(
                 'Use sheet positions only for matching kerf. For narrower cuts use From edge. For wider cuts recheck layout.',
                 'Half sheet option only | Step 1 starts at 1210 x 1210 after trim. Keep the 1200 side. The right strip is 6.8.'))
+    for page in pages:
+        page.write_text(page.read_text().replace(
+            'Use sheet positions only for matching kerf. For narrower cuts use From edge. For wider cuts recheck layout.',
+            'Measure from the current edge. If the kerf differs from 3.2 mm, check the layout before cutting.'))
     return pages
 
 
@@ -181,7 +185,11 @@ with tempfile.TemporaryDirectory() as directory:
     finally:
         draw.sheet_pack = original_pack
     layout.export_letter([index_page(tmp/'index.svg')], tmp/'index.pdf')
-    pages = [tmp/'index.pdf', *sorted(tmp.glob('Sheet_*.pdf')), workshop/'Divider_Joint.pdf']
-    subprocess.run(['pdfunite', *map(str, pages), str(tmp/'Plan_B.pdf')], check=True)
-    shutil.copyfile(tmp/'Plan_B.pdf', workshop/'Plan_B.pdf')
+    full_dir = workshop/'Full'
+    full_dir.mkdir(exist_ok=True)
+    for file in [tmp/'CutSchedule.csv', tmp/'Layout.json', *sorted(tmp.glob('Sheet_*.pdf'))]:
+        shutil.copyfile(file, full_dir/file.name)
+    shutil.copyfile(tmp/'index.pdf', full_dir/'Index.pdf')
+    from plan_b_packet import assemble
+    assemble(workshop)
     print('Plan B complete')

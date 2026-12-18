@@ -36,7 +36,7 @@ def start(name):
     p=c.Context(doc)
 def end():p.show_page();doc.finish()
 start('Frame')
-page('01   /   Makeup and TV centre     •     48 panels on 4 sheets','18 mm finished plyboard, laminated both sides    /    floor to top 2080    /    outside 1336    /    depth 470')
+page('01   /   Makeup and TV centre     •     48 centre panels','18 mm finished plyboard, laminated both sides    /    floor to top 2080    /    outside 1336    /    depth 470')
 # Front elevation, floor at 530
 def rect(x,z,l,h,fill):box(50+x*.197,530-(z+h)*.197,l*.197,h*.197,fill)
 rect(0,0,1336,2080,'f9f3e9')
@@ -203,13 +203,15 @@ for i,r in enumerate(csv.DictReader((s/'hardware_makeup_v26.csv').open())):
 end()
 def join(out,files):
     subprocess.run(['pdfunite',*files,out],check=True)
-for label in ['Makeup','Remaining','Full']:
+for label in ['Makeup','Remaining']:
     maps=w/label/('Cabinet_v26_'+label+'_Cut_List_Per_Plywood_Sheet.pdf')
     if label=='Remaining':
         join(w/'Remaining.pdf',[maps])
         continue
     join(w/(label+'_Cut_Sheets.pdf'),[maps,w/'Divider_Joint.pdf'])
     sections=['Frame','Drawer_Bottoms','Drawer_Grip_Section','TV_Reinforcement','Divider_Joint','Makeup_Hardware','Motion_Fit']
-    if label=='Full':sections[5:6]=['Hardware','LED_Order']
     join(w/(label+'.pdf'),[w/(n+'.pdf') for n in sections]+[maps])
 join(w/'Both_Orders.pdf',[w/'Bed_LED_Order.pdf',w/'LED_Order.pdf'])
+
+from plan_b_packet import assemble
+assemble(w)

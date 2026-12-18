@@ -1,10 +1,10 @@
 # Full makeup cabinet v26
 
-**[Print the eight-sheet cut list](Bedroom%20Cabinet/workshop/cabinet/v26/Full_Cut_Sheets.pdf)** · **[Open the full FreeCAD model](Bedroom%20Cabinet/models/cabinet/Bedroom_Cabinet_Modern_v26.FCStd)** · [Workshop packet](Bedroom%20Cabinet/workshop/cabinet/v26/Full.pdf)
+**[Print Plan B · 36 pages](Bedroom%20Cabinet/workshop/cabinet/v26/Plan_B.pdf)** · [Sheet 1](Bedroom%20Cabinet/workshop/cabinet/v26/Full/Sheet_01.pdf) · [Workshop packet · 43 pages](Bedroom%20Cabinet/workshop/cabinet/v26/Full.pdf) · **[Open the full FreeCAD model](Bedroom%20Cabinet/models/cabinet/Bedroom_Cabinet_Modern_v26.FCStd)**
 
-**[Plan B for uncut stock · 36-page PDF](Bedroom%20Cabinet/workshop/cabinet/v26/Plan_B.pdf)** fits the full cabinet on seven full sheets plus one matching 1220 × 1220 mm half sheet. If using eight full sheets, save the 1226.8 × 1210 mm offcut on sheet 8. **Use one packet throughout.** If you started the original plan, continue with its sheet maps.
+**Plan B is the default for the full cabinet.** All 104 parts fit on seven 2440 × 1220 mm sheets plus one matching 1220 × 1220 mm half sheet. If using eight full sheets, keep the 1226.8 × 1210 mm offcut from sheet 8.
 
-**104 parts · 8 sheets · 18 December 2026.** Both wardrobes, the makeup table, drawer tower, TV bay and overhead cabinets are included. The two continuous TV supports and the notched divider are now in both FreeCAD models.
+Both wardrobes, the makeup table, drawer tower, TV bay and overhead cabinets are included. The TV ledge has two continuous ribs and a notched divider.
 
 [Start Here and all screenshots](Bedroom%20Cabinet/START_HERE.md) · [Divider drawing](Bedroom%20Cabinet/workshop/cabinet/v26/Divider_Joint.pdf) · [Hardware](Bedroom%20Cabinet/workshop/cabinet/v26/Hardware.pdf)
 
@@ -18,24 +18,22 @@
 
 ## Cut sheets
 
-**Plan B** uses 171 saw steps after trimming. The sheet index is on page 1, sheet 8 on page 31 and the divider joint on page 36. R01, R02 and C069 stay on sheets 1, 2 and 6. Check the 3.2 mm kerf with a test cut. The half sheet must match the 18 mm double-faced plyboard, with the grain along X. After 5 mm trim on each edge, take 1200 × 1210 mm from the left side.
+Use the Plan B maps and their matching parts tables for all **171 saw steps** after trimming. Both PDFs start with the same 36 pages. Assembly, hardware and lighting follow on pages 37–43 of the workshop packet.
+
+| Sheet | Parts | Cuts | Start page | Sheet | Parts | Cuts | Start page |
+| --- | ---: | ---: | ---: | --- | ---: | ---: | ---: |
+| [Sheet 01](Bedroom%20Cabinet/workshop/cabinet/v26/Full/Sheet_01.pdf) | 11 | 17 | 2 | [Sheet 05](Bedroom%20Cabinet/workshop/cabinet/v26/Full/Sheet_05.pdf) | 14 | 22 | 15 |
+| [Sheet 02](Bedroom%20Cabinet/workshop/cabinet/v26/Full/Sheet_02.pdf) | 9 | 16 | 6 | [Sheet 06](Bedroom%20Cabinet/workshop/cabinet/v26/Full/Sheet_06.pdf) | 20 | 33 | 20 |
+| [Sheet 03](Bedroom%20Cabinet/workshop/cabinet/v26/Full/Sheet_03.pdf) | 8 | 15 | 9 | [Sheet 07](Bedroom%20Cabinet/workshop/cabinet/v26/Full/Sheet_07.pdf) | 18 | 29 | 26 |
+| [Sheet 04](Bedroom%20Cabinet/workshop/cabinet/v26/Full/Sheet_04.pdf) | 10 | 16 | 12 | [Sheet 08](Bedroom%20Cabinet/workshop/cabinet/v26/Full/Sheet_08.pdf) | 14 | 23 | 31 |
+
+**Before cutting**, check that the plyboard measures 18 mm including both laminated faces. The core and individual laminate thicknesses are unmeasured. Test the 3.2 mm kerf and check the 1 mm edge band. Recheck the layout if either differs. Trim 5 mm from each edge. Cut the blank dimensions with L along the face grain. The bed’s plywood scraps are excluded.
+
+**Sheet 8** starts on page 31. With either stock size, measure 1200 mm along the grain from the trimmed left edge. Use the left 1200 × 1210 mm section for the 14 blanks. A half sheet leaves a 6.8 mm strip on the right. The large green area on the map applies only to a full sheet.
+
+**TV parts** · R01 is item 7 on sheet 1, R02 is item 6 on sheet 2 and C069 is item 5 on sheet 6. Check the joint on page 36 before notching the divider.
 
 **Why seven full sheets alone fall short.** With 3.2 mm spacing and fixed grain, the 2080 mm backs leave at most 346.8 mm for a second part. The 348 mm drawer fronts miss by 1.2 mm. The longest blank that fits is 304.4 mm. The two backs therefore leave at least 42.4 mm unused along each 650 mm width. That takes over 0.055 m², while seven sheets have only 0.024 m² to spare when each blank and trimmed sheet is extended by half a kerf on every edge to account for spacing.
-
-### Original v26 packet and individual sheets
-
-Use the [37-page cutting PDF](Bedroom%20Cabinet/workshop/cabinet/v26/Full_Cut_Sheets.pdf) for numbered maps, blank dimensions, edge banding, saw steps and the divider drawing on page 37. The [44-page workshop packet](Bedroom%20Cabinet/workshop/cabinet/v26/Full.pdf) adds assembly details, hardware and lighting.
-
-| Sheet | Parts | Starts on page | Sheet | Parts | Starts on page |
-| --- | ---: | ---: | --- | ---: | ---: |
-| [Sheet 01](Bedroom%20Cabinet/workshop/cabinet/v26/Full/Sheet_01.pdf) | 7 | 1 | [Sheet 05](Bedroom%20Cabinet/workshop/cabinet/v26/Full/Sheet_05.pdf) | 10 | 13 |
-| [Sheet 02](Bedroom%20Cabinet/workshop/cabinet/v26/Full/Sheet_02.pdf) | 5 | 4 | [Sheet 06](Bedroom%20Cabinet/workshop/cabinet/v26/Full/Sheet_06.pdf) | 13 | 17 |
-| [Sheet 03](Bedroom%20Cabinet/workshop/cabinet/v26/Full/Sheet_03.pdf) | 5 | 7 | [Sheet 07](Bedroom%20Cabinet/workshop/cabinet/v26/Full/Sheet_07.pdf) | 28 | 22 |
-| [Sheet 04](Bedroom%20Cabinet/workshop/cabinet/v26/Full/Sheet_04.pdf) | 7 | 10 | [Sheet 08](Bedroom%20Cabinet/workshop/cabinet/v26/Full/Sheet_08.pdf) | 29 | 30 |
-
-All 104 IDs and 189 saw steps match the previous two-rib PDF. If you started with the original four-rib layout, check existing parts by ID first. Sheets 1 and 2 now include the long ribs. Sheet 6 identifies the divider. Sheet 8 has a different layout.
-
-Use 2440 × 1220 mm sheets of ¾-inch plyboard, **18 mm total including both laminated faces**. The bed’s plywood scraps are excluded. The core and individual laminate thicknesses are unmeasured. Check actual stock and band thickness. Use blank sizes with fixed grain, 1 mm band where marked and 5 mm trim on each edge. The planned blade kerf is 3.2 mm. Check it before using sheet coordinates. For a narrower kerf use the **From edge** dimensions and check the final strip. Recheck the layout if the kerf is wider.
 
 ## TV support
 
@@ -97,7 +95,7 @@ The TV ledge stays solid. Check the four mirror profiles, wiring, driver access 
 
 [Centre · 48 parts on four sheets](Bedroom%20Cabinet/workshop/cabinet/v26/Makeup.pdf) · [Remaining cabinets · 56 parts on five sheets](Bedroom%20Cabinet/workshop/cabinet/v26/Remaining.pdf)
 
-These two separate layouts duplicate the parts in the eight-sheet build. Use one cutting route throughout.
+These separate layouts duplicate the parts already included in Plan B. Keep their sheet numbers separate from the full build.
 
 ## Bed cabinet v9 • built, lighting pending
 
