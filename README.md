@@ -1,6 +1,28 @@
 # Bedroom projects • Makeup and TV cabinet v25
 
-**18 December 2026** · [Makeup build packet · 4 sheets](Bedroom%20Cabinet/workshop/cabinet/v25/Makeup.pdf) · [Sheet labels](Bedroom%20Cabinet/workshop/cabinet/v25/Makeup/CutSchedule.csv) · [Makeup FreeCAD](Bedroom%20Cabinet/models/cabinet/Makeup_TV_v25.FCStd) · [Hardware](Bedroom%20Cabinet/schedules/cabinet/hardware_makeup_v25.csv)
+[Start Here • all screenshots, models and individual sheet PDFs](Bedroom%20Cabinet/START_HERE.md)
+
+**[Open the complete v25 FreeCAD model](Bedroom%20Cabinet/models/cabinet/Bedroom_Cabinet_Modern_v25.FCStd)** · [Eight-sheet workshop PDF](Bedroom%20Cabinet/workshop/cabinet/v25/Full.pdf) · [Cut schedule by sheet](Bedroom%20Cabinet/workshop/cabinet/v25/Full/CutSchedule.csv)
+
+| Complete cabinet | Wardrobe interior |
+| --- | --- |
+| ![Complete cabinet](Bedroom%20Cabinet/screenshots/cabinet_v25/Cabinet_v25_Exterior.png) | ![Wardrobe interior](Bedroom%20Cabinet/screenshots/cabinet_v25/Cabinet_v25_Interior.png) |
+
+## Current build • 18 December 2026
+
+The full cabinet includes both wardrobes, the makeup table, the TV bay, the drawer tower and the overhead cabinets. Use **8 sheets of 18 mm double-faced laminated plyboard for all 106 parts**, including the drawer bottoms. The bed project used plywood. Its scraps are excluded from this cutting plan.
+
+The two shared sides now reach the floor. A rear rail supports the desktop, and the upper drawer grip has 3 mm closing clearance. The four centre drawers cleared a 350 mm travel check in FreeCAD. Confirm the actual slides, joints, wall anchorage and TV support before loading.
+
+| Use | Plyboard parts | Sheets | Drawings and sheet labels |
+| --- | ---: | ---: | --- |
+| Full build · selected | 106 | 8 | [PDF](Bedroom%20Cabinet/workshop/cabinet/v25/Full.pdf) · [CSV](Bedroom%20Cabinet/workshop/cabinet/v25/Full/CutSchedule.csv) |
+| Optional · makeup and TV | 50 | 4 | [PDF](Bedroom%20Cabinet/workshop/cabinet/v25/Makeup.pdf) · [CSV](Bedroom%20Cabinet/workshop/cabinet/v25/Makeup/CutSchedule.csv) |
+| Optional · wardrobes, overheads and scribes | 56 | 5 | [PDF](Bedroom%20Cabinet/workshop/cabinet/v25/Remaining.pdf) · [CSV](Bedroom%20Cabinet/workshop/cabinet/v25/Remaining/CutSchedule.csv) |
+
+Use the **Full** schedule for this build. The other two schedules cover separate purchases and duplicate the same parts.
+
+## Centre details
 
 | Makeup and TV centre | Drawers open |
 | --- | --- |
@@ -9,22 +31,6 @@
 | Frame and floor supports | Rear rail under the desktop |
 | --- | --- |
 | ![Frame and floor supports](Bedroom%20Cabinet/screenshots/cabinet_v25/Cabinet_v25_Frame.png) | ![Rear rail under the desktop](Bedroom%20Cabinet/screenshots/cabinet_v25/Cabinet_v25_Support.png) |
-
-| Complete future assembly | Wardrobe interior |
-| --- | --- |
-| ![Complete future assembly](Bedroom%20Cabinet/screenshots/cabinet_v25/Cabinet_v25_Exterior.png) | ![Wardrobe interior](Bedroom%20Cabinet/screenshots/cabinet_v25/Cabinet_v25_Interior.png) |
-
-## Build the centre first
-
-The makeup and TV centre can be assembled before the wardrobes. It measures **1336 wide × 470 deep × 2080 high** in mm. Leave room for the future side cabinets and verify wall restraint before use. The design has been checked in FreeCAD. Construction and hardware fit have yet to be confirmed.
-
-| Use | Plyboard parts | Sheets | Drawings and sheet labels |
-| --- | ---: | ---: | --- |
-| First stage · makeup and TV | 50 | 4 | [PDF](Bedroom%20Cabinet/workshop/cabinet/v25/Makeup.pdf) · [CSV](Bedroom%20Cabinet/workshop/cabinet/v25/Makeup/CutSchedule.csv) |
-| Later · wardrobes, overheads and scribes | 56 | 5 | [PDF](Bedroom%20Cabinet/workshop/cabinet/v25/Remaining.pdf) · [CSV](Bedroom%20Cabinet/workshop/cabinet/v25/Remaining/CutSchedule.csv) |
-| Alternative · all parts together | 106 | 8 | [PDF](Bedroom%20Cabinet/workshop/cabinet/v25/Full.pdf) · [CSV](Bedroom%20Cabinet/workshop/cabinet/v25/Full/CutSchedule.csv) |
-
-Use **Makeup + Remaining** for separate purchases. The **Full** layout nests the same parts together and saves one sheet. Avoid duplicate cuts. Keep usable offcuts for the second stage. Check any previously cut parts against v25.
 
 [Makeup panel dimensions](Bedroom%20Cabinet/schedules/cabinet/cut_list_makeup_v25.csv) · [Frame](Bedroom%20Cabinet/workshop/cabinet/v25/Frame.pdf) · [Drawer sections](Bedroom%20Cabinet/workshop/cabinet/v25/Drawer_Bottoms.pdf) · [Grip detail](Bedroom%20Cabinet/workshop/cabinet/v25/Drawer_Grip_Section.pdf) · [TV supports](Bedroom%20Cabinet/workshop/cabinet/v25/TV_Reinforcement.pdf)
 

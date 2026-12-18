@@ -1,3 +1,80 @@
-# Bedroom cabinet v25
+# Start here • Bedroom cabinet v25
 
-[Current screenshots and build notes](README.md) · [Makeup workshop packet](workshop/cabinet/v25/Makeup.pdf) · [Cut schedule](workshop/cabinet/v25/Makeup/CutSchedule.csv)
+**[Open the complete v25 FreeCAD model](models/cabinet/Bedroom_Cabinet_Modern_v25.FCStd)** · [Eight-sheet workshop PDF](workshop/cabinet/v25/Full.pdf) · [Cut schedule by sheet](workshop/cabinet/v25/Full/CutSchedule.csv)
+
+| Complete cabinet | Wardrobe interior |
+| --- | --- |
+| ![Complete cabinet](screenshots/cabinet_v25/Cabinet_v25_Exterior.png) | ![Wardrobe interior](screenshots/cabinet_v25/Cabinet_v25_Interior.png) |
+
+## Current build • 18 December 2026
+
+The full cabinet includes both wardrobes, the makeup table, the TV bay, the drawer tower and the overhead cabinets. Use **8 sheets of 18 mm double-faced laminated plyboard for all 106 parts**, including the drawer bottoms. The bed project used plywood. Its scraps are excluded from this cutting plan.
+
+The two shared sides now reach the floor. A rear rail supports the desktop, and the upper drawer grip has 3 mm closing clearance. The four centre drawers cleared a 350 mm travel check in FreeCAD. Confirm the actual slides, joints, wall anchorage and TV support before loading.
+
+[Project notes](README.md) · [Workshop guide](workshop/cabinet/v25/README.md)
+
+## Cutting and hardware
+
+[All 106 panel dimensions](schedules/cabinet/cut_list_v25.csv) · [Hardware list](schedules/cabinet/hardware_cabinet_v25.csv) · [Hardware PDF](workshop/cabinet/v25/Hardware.pdf) · [Cutting maps only](workshop/cabinet/v25/Full/Cabinet_v25_Full_Cut_List_Per_Plywood_Sheet.pdf)
+
+Use the **blank** dimensions. Each 2440 × 1220 mm sheet allows 5 mm trim per edge, 1 mm band where marked and 3.2 mm planned kerf. Check the blade width before using absolute sheet coordinates.
+
+| Sheet | Parts | Sheet | Parts |
+| --- | ---: | --- | ---: |
+| [Sheet 01](workshop/cabinet/v25/Full/Sheet_01.pdf) | 6 | [Sheet 05](workshop/cabinet/v25/Full/Sheet_05.pdf) | 10 |
+| [Sheet 02](workshop/cabinet/v25/Full/Sheet_02.pdf) | 4 | [Sheet 06](workshop/cabinet/v25/Full/Sheet_06.pdf) | 13 |
+| [Sheet 03](workshop/cabinet/v25/Full/Sheet_03.pdf) | 5 | [Sheet 07](workshop/cabinet/v25/Full/Sheet_07.pdf) | 28 |
+| [Sheet 04](workshop/cabinet/v25/Full/Sheet_04.pdf) | 7 | [Sheet 08](workshop/cabinet/v25/Full/Sheet_08.pdf) | 33 |
+
+## Makeup table and TV
+
+[Open the centre only in FreeCAD](models/cabinet/Makeup_TV_v25.FCStd) · [Frame drawing](workshop/cabinet/v25/Frame.pdf) · [TV reinforcement](workshop/cabinet/v25/TV_Reinforcement.pdf)
+
+The centre measures 1336 × 470 × 2080 mm, width × depth × height. The full plan already includes it. Keep the 10 mm gap above the drawer tower open.
+
+| Makeup and TV centre | Drawers open |
+| --- | --- |
+| ![Makeup and TV centre](screenshots/cabinet_v25/Cabinet_v25_Makeup.png) | ![Drawers open](screenshots/cabinet_v25/Cabinet_v25_Open.png) |
+
+| Floor-standing frame | Rear support under the desktop |
+| --- | --- |
+| ![Floor-standing frame](screenshots/cabinet_v25/Cabinet_v25_Frame.png) | ![Rear support under the desktop](screenshots/cabinet_v25/Cabinet_v25_Support.png) |
+
+## Drawer details
+
+[Solid drawer bottoms](workshop/cabinet/v25/Drawer_Bottoms.pdf) · [Square fronts and grips](workshop/cabinet/v25/Drawer_Grip_Section.pdf) · [Light clearance](workshop/cabinet/v25/Motion_Fit.pdf)
+
+| Drawer layout | Grip clearance |
+| --- | --- |
+| ![Drawer layout](screenshots/cabinet_v25/Cabinet_v25_Drawers.png) | ![Grip clearance](screenshots/cabinet_v25/Cabinet_v25_Grips.png) |
+
+| Vanity underside | Drawer light |
+| --- | --- |
+| ![Vanity underside](screenshots/cabinet_v25/Cabinet_v25_Vanity_Base.png) | ![Drawer light](screenshots/cabinet_v25/Cabinet_v25_Drawer_Lamp.png) |
+
+## TV, mirror and lighting
+
+[Lighting order](workshop/cabinet/v25/LED_Order.pdf) · [Mount positions](workshop/cabinet/v25/Mounts.csv) · [Mirror frame close-up](screenshots/cabinet_v25/Cabinet_v25_Mirror.png)
+
+| TV ledge ribs | Mirror lighting |
+| --- | --- |
+| ![TV ledge ribs](screenshots/cabinet_v25/Cabinet_v25_TV_Ribs.png) | ![Mirror lighting](screenshots/cabinet_v25/Cabinet_v25_Lighting.png) |
+
+| Wardrobe lighting | Overhead lighting |
+| --- | --- |
+| ![Wardrobe lighting](screenshots/cabinet_v25/Cabinet_v25_Wardrobe_Motion.png) | ![Overhead lighting](screenshots/cabinet_v25/Cabinet_v25_Upper_Motion.png) |
+
+## Bed cabinet v9 • built, lighting pending
+
+[Bed FreeCAD model](models/bed/Bed_Wall_Unit_v9_B057_Recovery.FCStd) · [Lighting study](models/bed/Bed_v9_Lighting_v24.FCStd) · [Assembly manual](workshop/bed/Assembly_Manual.pdf) · [Bed lighting order](workshop/cabinet/v25/Bed_LED_Order.pdf)
+
+| Bed cabinet | Bed interior |
+| --- | --- |
+| ![Bed cabinet](screenshots/bed_lighting_v24/Bed_v24_Full.png) | ![Bed interior](screenshots/bed_lighting_v24/Bed_v24_Inside.png) |
+
+## Alternative plans and history
+
+The [centre-only plan](workshop/cabinet/v25/Makeup.pdf) and [remaining cabinets](workshop/cabinet/v25/Remaining.pdf) are for separate purchases. Keep them separate from the eight-sheet layout to avoid duplicate cuts.
+
+[Original detailed Start Here](archive/revisions/START_HERE.md) · [Earlier designs and scripts](archive/README.md)
