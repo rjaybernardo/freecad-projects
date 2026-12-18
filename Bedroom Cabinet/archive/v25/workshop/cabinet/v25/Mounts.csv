@@ -1,0 +1,13 @@
+ID,Panel,Length_mm,Axis,Centre_X,Centre_Y,Centre_Z,Note
+U1,C075,300,X,195,100,2362,Mount face centre. Test motion and removal before bonding. Plate and sensor positions illustrative.
+U2,C081,500,X,719.5,100,2362,Mount face centre. Test motion and removal before bonding. Plate and sensor positions illustrative.
+U3,C081,500,X,1360.5,100,2362,Mount face centre. Test motion and removal before bonding. Plate and sensor positions illustrative.
+U4,C089,300,X,1885,100,2362,Mount face centre. Test motion and removal before bonding. Plate and sensor positions illustrative.
+W1,C006,500,Z,372,100,1210,Mount face centre. Test motion and removal before bonding. Plate and sensor positions illustrative.
+W2,C028,500,Z,1708,100,1210,Mount face centre. Test motion and removal before bonding. Plate and sensor positions illustrative.
+D1,C013,200,Y,48.5,232.6,211.6,"Inside moving left wall. Sensor toward front. 65 from front, top 8 below rim. Trial only."
+D2,C018,200,Y,48.5,232.6,381.6,"Inside moving left wall. Sensor toward front. 65 from front, top 8 below rim. Trial only."
+D3,C042,200,Y,420.7,183.0,668.4,"Inside moving left wall. Sensor toward front. 65 from front, top 8 below rim. Trial only."
+D4,C055,200,Y,1238.7,183.0,246.3,"Inside moving left wall. Sensor toward front. 65 from front, top 8 below rim. Trial only."
+D5,C060,200,Y,1238.7,183.0,453.1,"Inside moving left wall. Sensor toward front. 65 from front, top 8 below rim. Trial only."
+D6,C065,200,Y,1238.7,183.0,638.8,"Inside moving left wall. Sensor toward front. 65 from front, top 8 below rim. Trial only."

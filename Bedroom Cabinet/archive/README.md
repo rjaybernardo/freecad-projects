@@ -1,5 +1,5 @@
-# Previous versions
+# Bedroom project history
 
-[Revision history through v24](revisions/README.md) · [Previous designs](revisions/models/cabinet/) · [Build scripts](revisions/scripts/) · [Workshop files](revisions/workshop/cabinet/)
+[Current v26 cabinet](../START_HERE.md) · [v25 models, screenshots and earlier two-rib proposal](v25/START_HERE.md) · [v24 and earlier versions](revisions/README.md)
 
-These are archived references. Use the [current cutting plans](../README.md) for v25.
+Retain these files for reference. V26 includes the revised drawer hardware and two continuous TV supports.

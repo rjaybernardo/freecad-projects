@@ -1,112 +1,102 @@
-# Full makeup cabinet v25
+# Full makeup cabinet v26
 
-**Active project** · Both wardrobes, TV bay, makeup table, drawer tower and overhead cabinets.
+**[Print the eight-sheet cut list](workshop/cabinet/v26/Full_Cut_Sheets.pdf)** · **[Open the full FreeCAD model](models/cabinet/Bedroom_Cabinet_Modern_v26.FCStd)** · [Workshop packet](workshop/cabinet/v26/Full.pdf)
 
-18 mm double-faced laminated plyboard throughout.
+**104 parts · 8 sheets · 18 December 2026.** Both wardrobes, the makeup table, drawer tower, TV bay and overhead cabinets are included. The two continuous TV supports and the notched divider are now in both FreeCAD models.
 
-**[Open printable cut sheets · 104 parts · 8 sheets](workshop/cabinet/v25/Two_Ribs/Full_Cabinet_Two_Ribs.pdf)**
-
-**[Original v25 FreeCAD model · four ribs](models/cabinet/Bedroom_Cabinet_Modern_v25.FCStd)** · [Original four-rib workshop PDF](workshop/cabinet/v25/Full.pdf)
-
-## TV support preview
-
-[Open the two-rib FreeCAD study](workshop/cabinet/v25/Support_Preview/TV_Support_Study.FCStd) · [Dimensioned joint drawing](workshop/cabinet/v25/Support_Preview/TV_Support_Preview.pdf)
-
-The two orange supports each span 1300 mm. They sit in open notches at the top of the teal divider. **Two-rib option · fit review only.** The PDF above includes the notch drawing on page 37. Keep this set separate from the original four-rib packet. Sheets 1 and 2 add R01 and R02. Sheet 6 flags C069. Sheet 8 has a new layout.
-
-| Full cabinet with proposed support | Two continuous ribs |
-| --- | --- |
-| ![Full cabinet with proposed support](screenshots/tv_support_preview/Full_Cabinet.png) | ![Two continuous ribs](screenshots/tv_support_preview/Continuous_Ribs.png) |
-
-| Ribs lifted above the notches | Ribs seated in the divider |
-| --- | --- |
-| ![Ribs lifted above the notches](screenshots/tv_support_preview/Exploded_Joint.png) | ![Ribs seated in the divider](screenshots/tv_support_preview/Seated_Joint.png) |
-
-Each rib measures 1300 × 60 × 18 mm. The notch centres are 135 and 315 mm from the finished front edge. Nominal notches are 18 mm wide and 60 mm deep. The preview has zero fitting allowance. The 10 mm gap above the drawer tower remains. End connections, desktop support, TV restraint and ventilation still need review. No load rating has been established.
-
-[Underside of the ledge](screenshots/tv_support_preview/Under_Ledge.png)   [Divider alone](screenshots/tv_support_preview/Divider_Notches.png)
-
-[Exterior PNG](screenshots/cabinet_v25/Cabinet_v25_Exterior.png) · [Interior PNG](screenshots/cabinet_v25/Cabinet_v25_Interior.png) · [Makeup table PNG](screenshots/cabinet_v25/Cabinet_v25_Makeup.png) · [Drawers open PNG](screenshots/cabinet_v25/Cabinet_v25_Open.png)
+[Project notes](README.md) · [Divider drawing](workshop/cabinet/v26/Divider_Joint.pdf) · [Hardware](workshop/cabinet/v26/Hardware.pdf)
 
 | Complete cabinet | Wardrobe interior |
 | --- | --- |
-| ![Complete cabinet](screenshots/cabinet_v25/Cabinet_v25_Exterior.png) | ![Wardrobe interior](screenshots/cabinet_v25/Cabinet_v25_Interior.png) |
+| ![Complete cabinet](screenshots/cabinet_v26/Cabinet_v26_Exterior.png) | ![Wardrobe interior](screenshots/cabinet_v26/Cabinet_v26_Interior.png) |
 
-## Build summary • 18 December 2026
+| Continuous front and rear ribs | Divider joint with ribs lifted |
+| --- | --- |
+| ![Continuous front and rear ribs](screenshots/cabinet_v26/Cabinet_v26_Continuous_Ribs.png) | ![Divider joint with ribs lifted](screenshots/cabinet_v26/Cabinet_v26_Exploded_Joint.png) |
 
-The full plan includes the solid drawer bottoms and every small part. Keep the bed project’s plywood scraps separate.
+## Cut sheets
 
-The two shared sides now reach the floor. A rear rail supports the desktop, and the upper drawer grip has 3 mm closing clearance. The four centre drawers cleared a 350 mm travel check in FreeCAD. Confirm the actual slides, joints, wall anchorage and TV support before loading.
+Use the [37-page cutting PDF](workshop/cabinet/v26/Full_Cut_Sheets.pdf) for numbered maps, blank dimensions, edge banding, saw steps and the divider drawing on page 37. The [44-page workshop packet](workshop/cabinet/v26/Full.pdf) adds assembly details, hardware and lighting.
 
-[Project notes](README.md) · [Workshop guide](workshop/cabinet/v25/README.md)
+| Sheet | Parts | Starts on page | Sheet | Parts | Starts on page |
+| --- | ---: | ---: | --- | ---: | ---: |
+| [Sheet 01](workshop/cabinet/v26/Full/Sheet_01.pdf) | 7 | 1 | [Sheet 05](workshop/cabinet/v26/Full/Sheet_05.pdf) | 10 | 13 |
+| [Sheet 02](workshop/cabinet/v26/Full/Sheet_02.pdf) | 5 | 4 | [Sheet 06](workshop/cabinet/v26/Full/Sheet_06.pdf) | 13 | 17 |
+| [Sheet 03](workshop/cabinet/v26/Full/Sheet_03.pdf) | 5 | 7 | [Sheet 07](workshop/cabinet/v26/Full/Sheet_07.pdf) | 28 | 22 |
+| [Sheet 04](workshop/cabinet/v26/Full/Sheet_04.pdf) | 7 | 10 | [Sheet 08](workshop/cabinet/v26/Full/Sheet_08.pdf) | 29 | 30 |
 
-## Cutting and hardware
+All 104 IDs and 189 saw steps match the previous two-rib PDF. If you started with the original four-rib layout, check existing parts by ID first. Sheets 1 and 2 now include the long ribs. Sheet 6 identifies the divider. Sheet 8 has a different layout.
 
-**Two-rib option** · Individual sheet PDFs below. See page 37 of the combined PDF for the divider.
+Use 2440 × 1220 mm sheets of ¾-inch plyboard, **18 mm total including both laminated faces**. The bed’s plywood scraps are excluded. The core and individual laminate thicknesses are unmeasured. Check actual stock and band thickness. Use blank sizes with fixed grain, 1 mm band where marked and 5 mm trim on each edge. The planned blade kerf is 3.2 mm. Check it before using sheet coordinates. For a narrower kerf use the **From edge** dimensions and check the final strip. Recheck the layout if the kerf is wider.
 
-[Two-rib cutting PDF](workshop/cabinet/v25/Two_Ribs/Full_Cabinet_Two_Ribs.pdf) · [Original four-rib hardware PDF](workshop/cabinet/v25/Hardware.pdf)
+## TV support
 
-Use the **blank** dimensions. Each 2440 × 1220 mm sheet allows 5 mm trim per edge, 1 mm band where marked and 3.2 mm planned kerf. Check the blade width before using absolute sheet coordinates.
+[Dimensioned C069 joint](workshop/cabinet/v26/Divider_Joint.pdf) · [Ledge underside](workshop/cabinet/v26/TV_Reinforcement.pdf) · [Hardware and fit checks](workshop/cabinet/v26/Hardware.pdf)
 
-| Sheet | Parts | Sheet | Parts |
-| --- | ---: | --- | ---: |
-| [Sheet 01](workshop/cabinet/v25/Two_Ribs/Sheet_01.pdf) | 7 | [Sheet 05](workshop/cabinet/v25/Two_Ribs/Sheet_05.pdf) | 10 |
-| [Sheet 02](workshop/cabinet/v25/Two_Ribs/Sheet_02.pdf) | 5 | [Sheet 06](workshop/cabinet/v25/Two_Ribs/Sheet_06.pdf) | 13 |
-| [Sheet 03](workshop/cabinet/v25/Two_Ribs/Sheet_03.pdf) | 5 | [Sheet 07](workshop/cabinet/v25/Two_Ribs/Sheet_07.pdf) | 28 |
-| [Sheet 04](workshop/cabinet/v25/Two_Ribs/Sheet_04.pdf) | 7 | [Sheet 08](workshop/cabinet/v25/Two_Ribs/Sheet_08.pdf) | 29 |
+- **R01 and R02** each have a 1300 × 59 mm blank and one lower long edge band. Each finished rib stands 60 mm high and is 18 mm thick. Check all four outer end connections and the two divider seats.
+- **C069** has a 563.6 × 451 mm blank. Band its front edge to finish at 452 mm depth. Measure 135 and 315 mm from that finished front edge to the notch centres. The two open top notches are nominally 18 mm wide and 60 mm deep through the divider. The model assumes zero fitting clearance. Test the fit against actual banded stock before machining.
+- **Before loading the TV**, verify the joints, desktop support, anchorage, actual foot positions, TV restraint and manufacturer ventilation requirements. The modeled gaps are about 34 mm per side and 32 mm above. The divider bears on the desktop. There is a 10 mm gap above the drawer tower. Geometry checks do not establish a load rating.
+
+| Joint seated | Divider without ribs |
+| --- | --- |
+| ![Joint seated](screenshots/cabinet_v26/Cabinet_v26_Seated_Joint.png) | ![Divider without ribs](screenshots/cabinet_v26/Cabinet_v26_Divider_Notches.png) |
+
+| Underside of the ledge | Mirror lighting |
+| --- | --- |
+| ![Underside of the ledge](screenshots/cabinet_v26/Cabinet_v26_TV_Ribs.png) | ![Mirror lighting](screenshots/cabinet_v26/Cabinet_v26_Lighting.png) |
 
 ## Makeup table and TV
 
-[Open the centre only in FreeCAD](models/cabinet/Makeup_TV_v25.FCStd) · [Frame drawing](workshop/cabinet/v25/Frame.pdf) · [TV reinforcement](workshop/cabinet/v25/TV_Reinforcement.pdf)
+[Centre-only FreeCAD model](models/cabinet/Makeup_TV_v26.FCStd) · [Frame and supports](workshop/cabinet/v26/Frame.pdf)
 
-The centre measures 1336 × 470 × 2080 mm, width × depth × height. The full plan already includes it. Keep the 10 mm gap above the drawer tower open.
+C006 and C028 stand on the floor and are shared with the wardrobes. Allow 1300 mm between them. The centre measures 1336 wide × 470 deep × 2080 high. D01 fits upright against both backs below the desktop. Keep the desktop underside 700.4 mm above the floor.
 
-| Makeup and TV centre | Drawers open |
+| Centre assembly | Drawers open |
 | --- | --- |
-| ![Makeup and TV centre](screenshots/cabinet_v25/Cabinet_v25_Makeup.png) | ![Drawers open](screenshots/cabinet_v25/Cabinet_v25_Open.png) |
+| ![Centre assembly](screenshots/cabinet_v26/Cabinet_v26_Makeup.png) | ![Drawers open](screenshots/cabinet_v26/Cabinet_v26_Open.png) |
 
-| Floor-standing frame | Rear support under the desktop |
+| Shared side panels | Desktop support |
 | --- | --- |
-| ![Floor-standing frame](screenshots/cabinet_v25/Cabinet_v25_Frame.png) | ![Rear support under the desktop](screenshots/cabinet_v25/Cabinet_v25_Support.png) |
+| ![Shared side panels](screenshots/cabinet_v26/Cabinet_v26_Frame.png) | ![Desktop support](screenshots/cabinet_v26/Cabinet_v26_Support.png) |
 
 ## Drawer details
 
-[Solid drawer bottoms](workshop/cabinet/v25/Drawer_Bottoms.pdf) · [Square fronts and grips](workshop/cabinet/v25/Drawer_Grip_Section.pdf) · [Light clearance](workshop/cabinet/v25/Motion_Fit.pdf)
+[Solid bottoms](workshop/cabinet/v26/Drawer_Bottoms.pdf) · [Moving grips](workshop/cabinet/v26/Drawer_Grip_Section.pdf) · [Light clearance](workshop/cabinet/v26/Motion_Fit.pdf)
 
-| Drawer layout | Grip clearance |
+Use the same plyboard for all six bottoms. Keep the fronts square and banded. C053 sits 63 mm behind the drawer face for 3 mm clearance to the top grip. All four centre drawers cleared a modeled 350 mm travel check. The 350 mm slides are candidates. Confirm the manufacturer drawing, hole pattern, loaded capacity and actual side clearances before drilling. The centre allows 12.7 mm per side and the wardrobe drawers allow 12.5 mm.
+
+| Moving grips | Underside of vanity drawer |
 | --- | --- |
-| ![Drawer layout](screenshots/cabinet_v25/Cabinet_v25_Drawers.png) | ![Grip clearance](screenshots/cabinet_v25/Cabinet_v25_Grips.png) |
+| ![Moving grips](screenshots/cabinet_v26/Cabinet_v26_Grips.png) | ![Underside of vanity drawer](screenshots/cabinet_v26/Cabinet_v26_Vanity_Base.png) |
 
-| Vanity underside | Drawer light |
+| Drawer layout | Removable light |
 | --- | --- |
-| ![Vanity underside](screenshots/cabinet_v25/Cabinet_v25_Vanity_Base.png) | ![Drawer light](screenshots/cabinet_v25/Cabinet_v25_Drawer_Lamp.png) |
+| ![Drawer layout](screenshots/cabinet_v26/Cabinet_v26_Drawers.png) | ![Removable light](screenshots/cabinet_v26/Cabinet_v26_Drawer_Lamp.png) |
 
-## TV, mirror and lighting
+## Lighting
 
-[Lighting order](workshop/cabinet/v25/LED_Order.pdf) · [Mirror frame close-up](screenshots/cabinet_v25/Cabinet_v25_Mirror.png)
+[Wardrobe and mirror order](workshop/cabinet/v26/LED_Order.pdf) · [Mirror frame](screenshots/cabinet_v26/Cabinet_v26_Mirror.png) · [Both lighting orders](workshop/cabinet/v26/Both_Orders.pdf)
 
-| TV ledge ribs | Mirror lighting |
+The TV ledge stays solid. Check the four mirror profiles, wiring, driver access and independent switch before drilling. The cabinet plan uses 12 removable lights. Check one drawer and one door for fit, detection and charging access first.
+
+![Mirror frame](screenshots/cabinet_v26/Cabinet_v26_Mirror.png)
+
+| Wardrobe light | Overhead lights |
 | --- | --- |
-| ![TV ledge ribs](screenshots/cabinet_v25/Cabinet_v25_TV_Ribs.png) | ![Mirror lighting](screenshots/cabinet_v25/Cabinet_v25_Lighting.png) |
+| ![Wardrobe light](screenshots/cabinet_v26/Cabinet_v26_Wardrobe_Motion.png) | ![Overhead lights](screenshots/cabinet_v26/Cabinet_v26_Upper_Motion.png) |
 
-| Wardrobe lighting | Overhead lighting |
-| --- | --- |
-| ![Wardrobe lighting](screenshots/cabinet_v25/Cabinet_v25_Wardrobe_Motion.png) | ![Overhead lighting](screenshots/cabinet_v25/Cabinet_v25_Upper_Motion.png) |
+## Separate purchases only
 
-**Mirror frame**
+[Centre · 48 parts on four sheets](workshop/cabinet/v26/Makeup.pdf) · [Remaining cabinets · 56 parts on five sheets](workshop/cabinet/v26/Remaining.pdf)
 
-![Mirror frame](screenshots/cabinet_v25/Cabinet_v25_Mirror.png)
+These two separate layouts duplicate the parts in the eight-sheet build. Use one cutting route throughout.
 
 ## Bed cabinet v9 • built, lighting pending
 
-[Bed FreeCAD model](models/bed/Bed_Wall_Unit_v9_B057_Recovery.FCStd) · [Lighting study](models/bed/Bed_v9_Lighting_v24.FCStd) · [Assembly manual](workshop/bed/Assembly_Manual.pdf) · [Bed lighting order](workshop/cabinet/v25/Bed_LED_Order.pdf)
+[Bed model](models/bed/Bed_Wall_Unit_v9_B057_Recovery.FCStd) · [Lighting study](models/bed/Bed_v9_Lighting_v24.FCStd) · [Bed order](workshop/cabinet/v26/Bed_LED_Order.pdf) · [Assembly manual](workshop/bed/Assembly_Manual.pdf)
 
 | Bed cabinet | Bed interior |
 | --- | --- |
 | ![Bed cabinet](screenshots/bed_lighting_v24/Bed_v24_Full.png) | ![Bed interior](screenshots/bed_lighting_v24/Bed_v24_Inside.png) |
 
-## Alternative plans and history
-
-The [centre-only plan](workshop/cabinet/v25/Makeup.pdf) and [remaining cabinets](workshop/cabinet/v25/Remaining.pdf) are for separate purchases. Keep them separate from the eight-sheet layout to avoid duplicate cuts.
-
-[Original detailed Start Here](archive/revisions/START_HERE.md) · [Earlier designs and scripts](archive/README.md)
+[Workshop guide](workshop/cabinet/v26/README.md) · [Earlier designs and scripts](archive/README.md)

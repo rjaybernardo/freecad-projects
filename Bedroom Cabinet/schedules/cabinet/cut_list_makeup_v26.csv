@@ -1,0 +1,49 @@
+ID,Module,Part,Qty,Material,Length_mm,Width_mm,Thickness_mm,Blank_L,Blank_W,Bands_L1_L2_W1_W2,Note,Object
+C006,Centre_TV_Makeup,Shared_End_Left,1,Plyboard 3/4 in double laminated,2080.0,434.0,18,2080.0,433.0,1 0 0 0,Floor to 2080. Front edge Y18. Reuse for future wardrobe. Band front.,Side_R
+C028,Centre_TV_Makeup,Shared_End_Right,1,Plyboard 3/4 in double laminated,2080.0,434.0,18,2080.0,433.0,1 0 0 0,Floor to 2080. Front edge Y18. Reuse for future wardrobe. Band front.,Side_L001
+C037,Centre_TV_Makeup,Back_Panel_L,1,Plyboard 3/4 in double laminated,2080.0,650.0,18,2080.0,650.0,0 0 0 0,Surface mirror frame. Trial-fit clips and leads. No drilling until actual set arrives.,Back_Panel_L
+C038,Centre_TV_Makeup,Back_Panel_R,1,Plyboard 3/4 in double laminated,2080.0,650.0,18,2080.0,650.0,0 0 0 0,Surface mirror frame. Trial-fit clips and leads. No drilling until actual set arrives.,Back_Panel_R
+C039,Centre_TV_Makeup,TV_Ledge,1,Plyboard 3/4 in double laminated,1300.0,452.0,18,1300.0,451.0,1 0 0 0,"Solid ledge over two continuous upright ribs. Check TV bearing, restraint and ventilation.",TV_Ledge
+C040,Centre_TV_Makeup,Table_Top,1,Plyboard 3/4 in double laminated,1300.0,452.0,18,1300.0,451.0,1 0 0 0,,Table_Top
+C041,Centre_TV_Makeup,Table_Drawer_Front,1,Plyboard 3/4 in double laminated,796.0,78.0,18,794.0,76.0,1 1 1 1,Square edges. Band all four sides. Moving grip.,Table_Drawer_Square_Front
+C042,Centre_TV_Makeup,Table_Drawer_Side_L,1,Plyboard 3/4 in double laminated,382.0,88.0,18,382.0,87.0,1 0 0 0,Band the top long edge. Moving 200 mm bar on inside face. No routing.,Table_Drawer_Side_L
+C043,Centre_TV_Makeup,Table_Drawer_Side_R,1,Plyboard 3/4 in double laminated,382.0,88.0,18,382.0,87.0,1 0 0 0,Band the top long edge.,Table_Drawer_Side_R
+C044,Centre_TV_Makeup,Table_Drawer_Back,1,Plyboard 3/4 in double laminated,738.6,88.0,18,738.6,87.0,1 0 0 0,Band the top long edge.,Table_Drawer_Back
+C045,Centre_TV_Makeup,Table_Drawer_Bottom,1,Plyboard 3/4 in double laminated,738.6,364.0,18,738.6,364.0,0 0 0 0,"Flush under box, between sides, front and back. Dry-fit before fixing. Check slide screw locations.",Table_Drawer_Bottom
+C046,Drawer_Tower,Plinth_Front,1,Plyboard 3/4 in double laminated,500.0,70.0,18,500.0,70.0,0 0 0 0,Full-width rail; fasten both end ties to this rail. 70 mm plinth leaves a 10 mm gap below the desktop. Fit the tower upright.,Plinth_Front002
+C047,Drawer_Tower,Plinth_Back,1,Plyboard 3/4 in double laminated,500.0,70.0,18,500.0,70.0,0 0 0 0,Full-width rail; fasten both end ties to this rail. 70 mm plinth leaves a 10 mm gap below the desktop. Fit the tower upright.,Plinth_Back002
+C048,Drawer_Tower,Plinth_End_L,1,Plyboard 3/4 in double laminated,304.4,70.0,18,304.4,70.0,0 0 0 0,Fit between front and rear rails; assemble frame square before fixing to carcass. 70 mm plinth leaves a 10 mm gap below the desktop. Fit the tower upright.,Plinth_End_L002
+C049,Drawer_Tower,Plinth_End_R,1,Plyboard 3/4 in double laminated,304.4,70.0,18,304.4,70.0,0 0 0 0,Fit between front and rear rails; assemble frame square before fixing to carcass. 70 mm plinth leaves a 10 mm gap below the desktop. Fit the tower upright.,Plinth_End_R002
+C050,Drawer_Tower,Side_L,1,Plyboard 3/4 in double laminated,620.4,434.0,18,620.4,433.0,1 0 0 0,,Side_L002
+C051,Drawer_Tower,Side_R,1,Plyboard 3/4 in double laminated,620.4,434.0,18,620.4,433.0,1 0 0 0,,Side_R002
+C052,Drawer_Tower,Bottom,1,Plyboard 3/4 in double laminated,464.0,434.0,18,464.0,434.0,0 0 0 0,,Bottom002
+C053,Drawer_Tower,Top,1,Plyboard 3/4 in double laminated,464.0,389.0,18,464.0,388.0,1 0 0 0,Band front. Set finished front 63 behind drawer face for 3 clearance to C105.,Top002_Recessed
+C054,Drawer_Tower,Drawer_Front,1,Plyboard 3/4 in double laminated,497.0,182.8,18,495.0,180.8,1 1 1 1,Square edges. Band all four sides. Moving grip.,Drawer_1_Square_Front
+C055,Drawer_Tower,Drawer_Side_L,1,Plyboard 3/4 in double laminated,382.0,180.7,18,382.0,179.7,1 0 0 0,Band the top long edge. Moving 200 mm bar on inside face. No routing.,Drawer_1_Side_L001
+C056,Drawer_Tower,Drawer_Side_R,1,Plyboard 3/4 in double laminated,382.0,180.7,18,382.0,179.7,1 0 0 0,Band the top long edge.,Drawer_1_Side_R001
+C057,Drawer_Tower,Drawer_Back,1,Plyboard 3/4 in double laminated,402.6,180.7,18,402.6,179.7,1 0 0 0,Band the top long edge.,Drawer_1_Back001
+C058,Drawer_Tower,Drawer_Bottom,1,Plyboard 3/4 in double laminated,402.6,364.0,18,402.6,364.0,0 0 0 0,"Flush under box, between sides, front and back. Dry-fit before fixing. Check slide screw locations.",Drawer_1_Bottom001
+C059,Drawer_Tower,Drawer_Front,1,Plyboard 3/4 in double laminated,497.0,182.8,18,495.0,180.8,1 1 1 1,Square edges. Band all four sides. Moving grip.,Drawer_2_Square_Front
+C060,Drawer_Tower,Drawer_Side_L,1,Plyboard 3/4 in double laminated,382.0,198.8,18,382.0,197.8,1 0 0 0,Band the top long edge. Moving 200 mm bar on inside face. No routing.,Drawer_2_Side_L001
+C061,Drawer_Tower,Drawer_Side_R,1,Plyboard 3/4 in double laminated,382.0,198.8,18,382.0,197.8,1 0 0 0,Band the top long edge.,Drawer_2_Side_R001
+C062,Drawer_Tower,Drawer_Back,1,Plyboard 3/4 in double laminated,402.6,198.8,18,402.6,197.8,1 0 0 0,Band the top long edge.,Drawer_2_Back001
+C063,Drawer_Tower,Drawer_Bottom,1,Plyboard 3/4 in double laminated,402.6,364.0,18,402.6,364.0,0 0 0 0,"Flush under box, between sides, front and back. Dry-fit before fixing. Check slide screw locations.",Drawer_2_Bottom001
+C064,Drawer_Tower,Drawer_Front,1,Plyboard 3/4 in double laminated,497.0,181.3,18,495.0,179.3,1 1 1 1,Square edges. Band all four sides. Moving grip.,Drawer_3_Square_Front
+C065,Drawer_Tower,Drawer_Side_L,1,Plyboard 3/4 in double laminated,382.0,177.7,18,382.0,176.7,1 0 0 0,Band the top long edge. Moving 200 mm bar on inside face. No routing.,Drawer_3_Side_L
+C066,Drawer_Tower,Drawer_Side_R,1,Plyboard 3/4 in double laminated,382.0,177.7,18,382.0,176.7,1 0 0 0,Band the top long edge.,Drawer_3_Side_R
+C067,Drawer_Tower,Drawer_Back,1,Plyboard 3/4 in double laminated,402.6,177.7,18,402.6,176.7,1 0 0 0,Band the top long edge.,Drawer_3_Back
+C068,Drawer_Tower,Drawer_Bottom,1,Plyboard 3/4 in double laminated,402.6,364.0,18,402.6,364.0,0 0 0 0,"Flush under box, between sides, front and back. Dry-fit before fixing. Check slide screw locations.",Drawer_3_Bottom
+C069,Centre_TV_Makeup,Divider_Notched,1,Plyboard 3/4 in double laminated,563.6,452.0,18,563.6,451.0,1 0 0 0,Band front. Two nominal 18 wide by 60 deep open top notches through thickness. Centres 135 and 315 from finished front. Trial-fit.,Divider_Notched
+C070,Centre_TV_Makeup,Makeup_Shelf_1,1,Plyboard 3/4 in double laminated,482.0,300.0,18,482.0,299.0,1 0 0 0,,Makeup_Shelf_1
+C071,Centre_TV_Makeup,Makeup_Shelf_2,1,Plyboard 3/4 in double laminated,482.0,300.0,18,482.0,299.0,1 0 0 0,,Makeup_Shelf_2
+C102,Centre_TV_Makeup,Table_Drawer_Grip_Strip,1,Plyboard 3/4 in double laminated,738.6,42.0,18,738.6,41.0,1 0 0 0,Moving rear web. Band top.,Table_Drawer_Grip_Strip
+C103,Drawer_Tower,Drawer_1_Grip_Strip,1,Plyboard 3/4 in double laminated,402.6,42.0,18,402.6,41.0,1 0 0 0,Moving rear web. Band top.,Drawer_1_Grip_Strip
+C104,Drawer_Tower,Drawer_2_Grip_Strip,1,Plyboard 3/4 in double laminated,402.6,42.0,18,402.6,41.0,1 0 0 0,Moving rear web. Band top.,Drawer_2_Grip_Strip
+C105,Drawer_Tower,Drawer_3_Grip_Strip,1,Plyboard 3/4 in double laminated,402.6,42.0,18,402.6,41.0,1 0 0 0,Moving rear web. Band top.,Drawer_3_Grip_Strip
+M01,Centre_TV_Makeup,Table_Drawer_Grip_Return,1,Plyboard 3/4 in double laminated,738.6,42.0,18,738.6,42.0,0 0 0 0,Moving lower return. Attach to front and web.,Table_Drawer_Grip_Return
+M02,Drawer_Tower,Drawer_1_Grip_Return,1,Plyboard 3/4 in double laminated,402.6,42.0,18,402.6,42.0,0 0 0 0,Moving lower return. Attach to front and web.,Drawer_1_Grip_Return
+M03,Drawer_Tower,Drawer_2_Grip_Return,1,Plyboard 3/4 in double laminated,402.6,42.0,18,402.6,42.0,0 0 0 0,Moving lower return. Attach to front and web.,Drawer_2_Grip_Return
+M04,Drawer_Tower,Drawer_3_Grip_Return,1,Plyboard 3/4 in double laminated,402.6,42.0,18,402.6,42.0,0 0 0 0,Moving lower return. Attach to front and web.,Drawer_3_Grip_Return
+R01,Centre_TV_Makeup,Continuous_Front_Rib,1,Plyboard 3/4 in double laminated,1300.0,60.0,18,1300.0,59.0,1 0 0 0,Upright. Band lower long edge. Centre 135 from finished front. Verify end connections and divider bearing.,TV_Rib_Continuous_Front
+R02,Centre_TV_Makeup,Continuous_Rear_Rib,1,Plyboard 3/4 in double laminated,1300.0,60.0,18,1300.0,59.0,1 0 0 0,Upright. Band lower long edge. Centre 315 from finished front. Verify end connections and divider bearing.,TV_Rib_Continuous_Rear
+D01,Centre_TV_Makeup,Vanity_Rear_Rail,1,Plyboard 3/4 in double laminated,800.0,80.0,18,800.0,79.0,1 0 0 0,Band lower edge. Fit upright under desktop against both backs. Check joints and fasteners.,Vanity_Rear_Rail
