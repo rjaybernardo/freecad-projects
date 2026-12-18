@@ -1,0 +1,112 @@
+"""FreeCAD GUI study of two continuous TV ribs. Only disposable copies are opened."""
+import FreeCAD as App, FreeCADGui as Gui, Part
+from pathlib import Path
+from PySide import QtCore
+from pivy import coin
+import tempfile, shutil, csv, traceback
+root=Path(__file__).resolve().parents[1]
+out=root/'screenshots/tv_support_preview'
+packet=root/'workshop/cabinet/v25/Support_Preview'
+for p in (out,packet):p.mkdir(exist_ok=True,parents=True)
+model=packet/'TV_Support_Study.FCStd'
+V=App.Vector
+def camera(doc,eye,width,height):
+    view=Gui.activeDocument().activeView()
+    view.setCameraType('Orthographic')
+    direction=V(*eye)
+    direction.normalize()
+    right=V(0,0,1).cross(direction)
+    right.normalize()
+    up=direction.cross(right)
+    bounds=App.BoundBox()
+    for o in doc.Objects:
+        if o.isDerivedFrom('Part::Feature') and o.Visibility:bounds.add(o.Shape.BoundBox)
+    corners=[V(x,y,z) for x in (bounds.XMin,bounds.XMax) for y in (bounds.YMin,bounds.YMax) for z in (bounds.ZMin,bounds.ZMax)]
+    def extent(axis):
+        v=[p.dot(axis) for p in corners]
+        return max(v)-min(v)
+    cam=view.getCameraNode()
+    cam.orientation.setValue(coin.SbRotation(*App.Rotation(right,up,direction,'ZXY').Q))
+    distance=bounds.DiagonalLength*3
+    cam.position.setValue(*(bounds.Center+direction*distance))
+    cam.focalDistance.setValue(distance)
+    cam.nearDistance.setValue(1)
+    cam.farDistance.setValue(distance*3)
+    cam.height.setValue(max(extent(up),extent(right)*height/width)*1.10)
+    Gui.updateGui()
+    return view
+def study(tmp):
+    src=App.openDocument(shutil.copy2(root/'models/cabinet/Bedroom_Cabinet_Modern_v25.FCStd',tmp))
+    try:
+        codes={r['Object']:r['ID'] for r in csv.DictReader((root/'schedules/cabinet/cut_list_v25.csv').open())}
+        shapes={codes.get(o.Name,o.Name):(o.Shape.copy(),o.Label) for o in src.Objects if o.isDerivedFrom('Part::Feature') and o not in src.Reference_Room.OutListRecursive and not o.Name.startswith('TV_Rib')}
+    finally:App.closeDocument(src.Name)
+    div=shapes['C069'][0]
+    for key,y in [('Front',126),('Rear',306)]:
+        rib=Part.makeBox(1300,18,60,V(390,y,1222))
+        assert abs(div.common(rib).Volume-18*18*60)<.001
+        div=div.cut(rib)
+        assert div.isValid() and len(div.Solids)==1
+        for n in ('C006','C028','C039'):
+            assert rib.distToShape(shapes[n][0])[0]<1e-6
+        shapes[key]=(rib,key+' rib • 1300 × 60 × 18')
+    shapes['C069']=(div,'C069 • two open top notches')
+    for key in ['Front','Rear','C069']:
+        a=shapes[key][0]
+        for name,(b,label) in shapes.items():
+            if name!=key and a.BoundBox.intersect(b.BoundBox):assert a.common(b).Volume<.001,(name,key)
+    d=App.newDocument('SupportStudy')
+    try:
+        d.Label='TV support • fit study only'
+        groups={}
+        for n in ('Joint','Ledge','Feet','Case','Other'):
+            groups[n]=d.addObject('App::DocumentObjectGroup',n)
+        for key,(shape,label) in shapes.items():
+            group=('Joint' if key in ['Front','Rear','C069'] else 'Ledge' if key=='C039' else 'Feet' if key.startswith('TV_Foot') else 'Case' if key in ('C006','C028','C040','C037','C038','C070','C071','D01') else 'Other')
+            o=d.addObject('Part::Feature','Study_'+key)
+            o.Label=label if group=='Joint' else key+' • '+label
+            o.Shape=shape
+            groups[group].addObject(o)
+            v=o.ViewObject
+            v.DisplayMode='Flat Lines'
+            v.LineColor=(.13,.16,.19)
+            v.LineWidth=1.4
+            color=(.84,.76,.63)
+            if 'Door' in label or 'Front' in label:color=(.97,.94,.87)
+            if key.startswith('TV_'):color=(.15,.20,.25)
+            if 'Mirror' in key:color=(.68,.80,.83)
+            if 'Motion' in key:color=(.25,.31,.38)
+            if key in ['Front','Rear']:color=(1.,.55,.12)
+            if key=='C069':color=(.17,.60,.62)
+            v.ShapeColor=color
+            o.Visibility=group=='Joint'
+        d.recompute()
+        camera(d,(.52,-1,.60),1600,950)
+        d.saveAs(str(model))
+    finally:App.closeDocument(d.Name)
+    doc=App.openDocument(shutil.copy2(model,tmp))
+    try:
+        parts={o.Name[6:]:o for o in doc.Objects if o.isDerivedFrom('Part::Feature')}
+        assert 'C069' in parts and 'Front' in parts and 'Rear' in parts
+        joint=['Front','Rear','C069']
+        def snap(name,keys,eye,width=1600,height=1000):
+            for k,o in parts.items():o.Visibility=k in keys
+            doc.recompute()
+            camera(doc,eye,width,height).saveImage(str(out/(name+'.png')),width,height,'White')
+        snap('Full_Cabinet',list(parts),(.44,-1,.22),1600,1200)
+        snap('Continuous_Ribs',joint,(.52,-1,.61))
+        snap('Under_Ledge',joint+['C039','TV_Foot_Left','TV_Foot_Right'],(.38,-1,-.54))
+        snap('Divider_Notches',['C069'],(-1,-.36,.39),1100,1240)
+        # Section through the joint for the two detail views, only in this disposable copy.
+        cut=Part.makeBox(334,472,194,V(1032,-10,1088))
+        for key in joint:parts[key].Shape=parts[key].Shape.common(cut)
+        snap('Seated_Joint',joint,(-.95,-.60,.75),1400,1040)
+        for key in ['Front','Rear']:parts[key].Placement.Base+=V(0,0,104)
+        snap('Exploded_Joint',joint,(-1,-.49,.45),1400,1120)
+    finally:App.closeDocument(doc.Name)
+try:
+    with tempfile.TemporaryDirectory() as tmp:study(tmp)
+    (out/'status.txt').write_text('OK')
+except Exception:
+    (out/'status.txt').write_text(traceback.format_exc())
+if not App.listDocuments():QtCore.QTimer.singleShot(200,Gui.getMainWindow().close)

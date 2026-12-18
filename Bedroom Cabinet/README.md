@@ -4,6 +4,24 @@
 
 **[Open the complete v25 FreeCAD model](models/cabinet/Bedroom_Cabinet_Modern_v25.FCStd)** · [Eight-sheet workshop PDF](workshop/cabinet/v25/Full.pdf) · [Cut schedule by sheet](workshop/cabinet/v25/Full/CutSchedule.csv)
 
+## TV support preview
+
+[Open the two-rib FreeCAD study](workshop/cabinet/v25/Support_Preview/TV_Support_Study.FCStd) · [Dimensioned joint drawing](workshop/cabinet/v25/Support_Preview/TV_Support_Preview.pdf)
+
+The two orange supports each span 1300 mm. They sit in open notches at the top of the teal divider. **Preview only.** The v25 cutting sheets still show four separate ribs.
+
+| Full cabinet with proposed support | Two continuous ribs |
+| --- | --- |
+| ![Full cabinet with proposed support](screenshots/tv_support_preview/Full_Cabinet.png) | ![Two continuous ribs](screenshots/tv_support_preview/Continuous_Ribs.png) |
+
+| Ribs lifted above the notches | Ribs seated in the divider |
+| --- | --- |
+| ![Ribs lifted above the notches](screenshots/tv_support_preview/Exploded_Joint.png) | ![Ribs seated in the divider](screenshots/tv_support_preview/Seated_Joint.png) |
+
+Each rib measures 1300 × 60 × 18 mm. The notch centres are 135 and 315 mm from the finished front edge. Nominal notches are 18 mm wide and 60 mm deep. The preview has zero fitting allowance. The 10 mm gap above the drawer tower remains. End connections, desktop support, TV restraint and ventilation still need review. No load rating has been established.
+
+[Underside of the ledge](screenshots/tv_support_preview/Under_Ledge.png)   [Divider alone](screenshots/tv_support_preview/Divider_Notches.png)
+
 | Complete cabinet | Wardrobe interior |
 | --- | --- |
 | ![Complete cabinet](screenshots/cabinet_v25/Cabinet_v25_Exterior.png) | ![Wardrobe interior](screenshots/cabinet_v25/Cabinet_v25_Interior.png) |
