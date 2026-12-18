@@ -2,6 +2,8 @@
 
 **[Print the eight-sheet cut list](workshop/cabinet/v26/Full_Cut_Sheets.pdf)** · **[Open the full FreeCAD model](models/cabinet/Bedroom_Cabinet_Modern_v26.FCStd)** · [Workshop packet](workshop/cabinet/v26/Full.pdf)
 
+**[Plan B for uncut stock · 36-page PDF](workshop/cabinet/v26/Plan_B.pdf)** fits the full cabinet on seven full sheets plus one matching 1220 × 1220 mm half sheet. If using eight full sheets, save the 1226.8 × 1210 mm offcut on sheet 8. **Use one packet throughout.** If you started the original plan, continue with its sheet maps.
+
 **104 parts · 8 sheets · 18 December 2026.** Both wardrobes, the makeup table, drawer tower, TV bay and overhead cabinets are included. The two continuous TV supports and the notched divider are now in both FreeCAD models.
 
 [Start Here and all screenshots](START_HERE.md) · [Divider drawing](workshop/cabinet/v26/Divider_Joint.pdf) · [Hardware](workshop/cabinet/v26/Hardware.pdf)
@@ -15,6 +17,12 @@
 | ![Continuous front and rear ribs](screenshots/cabinet_v26/Cabinet_v26_Continuous_Ribs.png) | ![Divider joint with ribs lifted](screenshots/cabinet_v26/Cabinet_v26_Exploded_Joint.png) |
 
 ## Cut sheets
+
+**Plan B** uses 171 saw steps after trimming. The sheet index is on page 1, sheet 8 on page 31 and the divider joint on page 36. R01, R02 and C069 stay on sheets 1, 2 and 6. Check the 3.2 mm kerf with a test cut. The half sheet must match the 18 mm double-faced plyboard, with the grain along X. After 5 mm trim on each edge, take 1200 × 1210 mm from the left side.
+
+**Why seven full sheets alone fall short.** With 3.2 mm spacing and fixed grain, the 2080 mm backs leave at most 346.8 mm for a second part. The 348 mm drawer fronts miss by 1.2 mm. The longest blank that fits is 304.4 mm. The two backs therefore leave at least 42.4 mm unused along each 650 mm width. That takes over 0.055 m², while seven sheets have only 0.024 m² to spare when each blank and trimmed sheet is extended by half a kerf on every edge to account for spacing.
+
+### Original v26 packet and individual sheets
 
 Use the [37-page cutting PDF](workshop/cabinet/v26/Full_Cut_Sheets.pdf) for numbered maps, blank dimensions, edge banding, saw steps and the divider drawing on page 37. The [44-page workshop packet](workshop/cabinet/v26/Full.pdf) adds assembly details, hardware and lighting.
 
