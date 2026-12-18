@@ -1,14 +1,20 @@
-# Start here • Bedroom cabinet v25
+# Full makeup cabinet v25
 
-**[Open the complete v25 FreeCAD model](models/cabinet/Bedroom_Cabinet_Modern_v25.FCStd)** · [Eight-sheet workshop PDF](workshop/cabinet/v25/Full.pdf) · [Cut schedule by sheet](workshop/cabinet/v25/Full/CutSchedule.csv)
+**Active project** · Both wardrobes, TV bay, makeup table, drawer tower and overhead cabinets.
+
+**8 sheets · 106 parts** · 18 mm double-faced laminated plyboard throughout.
+
+**[Open full makeup cabinet in FreeCAD](models/cabinet/Bedroom_Cabinet_Modern_v25.FCStd)** · [Eight-sheet workshop PDF](workshop/cabinet/v25/Full.pdf) · [Cut schedule by sheet](workshop/cabinet/v25/Full/CutSchedule.csv)
+
+[Exterior PNG](screenshots/cabinet_v25/Cabinet_v25_Exterior.png) · [Interior PNG](screenshots/cabinet_v25/Cabinet_v25_Interior.png) · [Makeup table PNG](screenshots/cabinet_v25/Cabinet_v25_Makeup.png) · [Drawers open PNG](screenshots/cabinet_v25/Cabinet_v25_Open.png)
 
 | Complete cabinet | Wardrobe interior |
 | --- | --- |
 | ![Complete cabinet](screenshots/cabinet_v25/Cabinet_v25_Exterior.png) | ![Wardrobe interior](screenshots/cabinet_v25/Cabinet_v25_Interior.png) |
 
-## Current build • 18 December 2026
+## Build summary • 18 December 2026
 
-The full cabinet includes both wardrobes, the makeup table, the TV bay, the drawer tower and the overhead cabinets. Use **8 sheets of 18 mm double-faced laminated plyboard for all 106 parts**, including the drawer bottoms. The bed project used plywood. Its scraps are excluded from this cutting plan.
+The full plan includes the solid drawer bottoms and every small part. Keep the bed project’s plywood scraps separate.
 
 The two shared sides now reach the floor. A rear rail supports the desktop, and the upper drawer grip has 3 mm closing clearance. The four centre drawers cleared a 350 mm travel check in FreeCAD. Confirm the actual slides, joints, wall anchorage and TV support before loading.
 
@@ -64,6 +70,10 @@ The centre measures 1336 × 470 × 2080 mm, width × depth × height. The full p
 | Wardrobe lighting | Overhead lighting |
 | --- | --- |
 | ![Wardrobe lighting](screenshots/cabinet_v25/Cabinet_v25_Wardrobe_Motion.png) | ![Overhead lighting](screenshots/cabinet_v25/Cabinet_v25_Upper_Motion.png) |
+
+**Mirror frame**
+
+![Mirror frame](screenshots/cabinet_v25/Cabinet_v25_Mirror.png)
 
 ## Bed cabinet v9 • built, lighting pending
 
