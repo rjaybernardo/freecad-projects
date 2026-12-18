@@ -2,15 +2,17 @@
 
 **Active project** · Both wardrobes, TV bay, makeup table, drawer tower and overhead cabinets.
 
-**8 sheets · 106 parts** · 18 mm double-faced laminated plyboard throughout.
+18 mm double-faced laminated plyboard throughout.
 
-**[Open full makeup cabinet in FreeCAD](models/cabinet/Bedroom_Cabinet_Modern_v25.FCStd)** · [Eight-sheet workshop PDF](workshop/cabinet/v25/Full.pdf) · [Cut schedule by sheet](workshop/cabinet/v25/Full/CutSchedule.csv)
+**[Open printable cut sheets · 104 parts · 8 sheets](workshop/cabinet/v25/Two_Ribs/Full_Cabinet_Two_Ribs.pdf)**
+
+**[Original v25 FreeCAD model · four ribs](models/cabinet/Bedroom_Cabinet_Modern_v25.FCStd)** · [Original four-rib workshop PDF](workshop/cabinet/v25/Full.pdf)
 
 ## TV support preview
 
 [Open the two-rib FreeCAD study](workshop/cabinet/v25/Support_Preview/TV_Support_Study.FCStd) · [Dimensioned joint drawing](workshop/cabinet/v25/Support_Preview/TV_Support_Preview.pdf)
 
-The two orange supports each span 1300 mm. They sit in open notches at the top of the teal divider. **Preview only.** The v25 cutting sheets still show four separate ribs.
+The two orange supports each span 1300 mm. They sit in open notches at the top of the teal divider. **Two-rib option · fit review only.** The PDF above includes the notch drawing on page 37. Keep this set separate from the original four-rib packet. Sheets 1 and 2 add R01 and R02. Sheet 6 flags C069. Sheet 8 has a new layout.
 
 | Full cabinet with proposed support | Two continuous ribs |
 | --- | --- |
@@ -40,16 +42,18 @@ The two shared sides now reach the floor. A rear rail supports the desktop, and 
 
 ## Cutting and hardware
 
-[All 106 panel dimensions](schedules/cabinet/cut_list_v25.csv) · [Hardware list](schedules/cabinet/hardware_cabinet_v25.csv) · [Hardware PDF](workshop/cabinet/v25/Hardware.pdf) · [Cutting maps only](workshop/cabinet/v25/Full/Cabinet_v25_Full_Cut_List_Per_Plywood_Sheet.pdf)
+**Two-rib option** · Individual sheet PDFs below. See page 37 of the combined PDF for the divider.
+
+[Two-rib cutting PDF](workshop/cabinet/v25/Two_Ribs/Full_Cabinet_Two_Ribs.pdf) · [Original four-rib hardware PDF](workshop/cabinet/v25/Hardware.pdf)
 
 Use the **blank** dimensions. Each 2440 × 1220 mm sheet allows 5 mm trim per edge, 1 mm band where marked and 3.2 mm planned kerf. Check the blade width before using absolute sheet coordinates.
 
 | Sheet | Parts | Sheet | Parts |
 | --- | ---: | --- | ---: |
-| [Sheet 01](workshop/cabinet/v25/Full/Sheet_01.pdf) | 6 | [Sheet 05](workshop/cabinet/v25/Full/Sheet_05.pdf) | 10 |
-| [Sheet 02](workshop/cabinet/v25/Full/Sheet_02.pdf) | 4 | [Sheet 06](workshop/cabinet/v25/Full/Sheet_06.pdf) | 13 |
-| [Sheet 03](workshop/cabinet/v25/Full/Sheet_03.pdf) | 5 | [Sheet 07](workshop/cabinet/v25/Full/Sheet_07.pdf) | 28 |
-| [Sheet 04](workshop/cabinet/v25/Full/Sheet_04.pdf) | 7 | [Sheet 08](workshop/cabinet/v25/Full/Sheet_08.pdf) | 33 |
+| [Sheet 01](workshop/cabinet/v25/Two_Ribs/Sheet_01.pdf) | 7 | [Sheet 05](workshop/cabinet/v25/Two_Ribs/Sheet_05.pdf) | 10 |
+| [Sheet 02](workshop/cabinet/v25/Two_Ribs/Sheet_02.pdf) | 5 | [Sheet 06](workshop/cabinet/v25/Two_Ribs/Sheet_06.pdf) | 13 |
+| [Sheet 03](workshop/cabinet/v25/Two_Ribs/Sheet_03.pdf) | 5 | [Sheet 07](workshop/cabinet/v25/Two_Ribs/Sheet_07.pdf) | 28 |
+| [Sheet 04](workshop/cabinet/v25/Two_Ribs/Sheet_04.pdf) | 7 | [Sheet 08](workshop/cabinet/v25/Two_Ribs/Sheet_08.pdf) | 29 |
 
 ## Makeup table and TV
 
@@ -79,7 +83,7 @@ The centre measures 1336 × 470 × 2080 mm, width × depth × height. The full p
 
 ## TV, mirror and lighting
 
-[Lighting order](workshop/cabinet/v25/LED_Order.pdf) · [Mount positions](workshop/cabinet/v25/Mounts.csv) · [Mirror frame close-up](screenshots/cabinet_v25/Cabinet_v25_Mirror.png)
+[Lighting order](workshop/cabinet/v25/LED_Order.pdf) · [Mirror frame close-up](screenshots/cabinet_v25/Cabinet_v25_Mirror.png)
 
 | TV ledge ribs | Mirror lighting |
 | --- | --- |
